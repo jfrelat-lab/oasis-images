@@ -5,7 +5,8 @@
   "year": 2024,
   "author": "the Freeciv project; zlib, SDL2_ttf, FreeType and SDL2_gfx from their authors; compiled by PRISM",
   "world": "linux",
-  "machine": { "cpu": "pentium4", "mem": 256 },
+  "thumb": "oasis/thumbs/linux-freeciv.png",
+  "machine": { "cpu": "pentium4", "mem": 32 },
   "layers": [
     { "docker": "i386/busybox@sha256:79b6957454b0506796c042e9e2dfedd996c7efc93e701166d2dc9569bc9cc096", "platform": "linux/386" },
     { "zip": "https://files.freeciv.org/stable/freeciv-2.6.11.zip", "into": "usr/src", "skip": ["freeciv-2.6.11/translations/"] },

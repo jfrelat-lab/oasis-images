@@ -190,6 +190,7 @@
     "world": "linux",
     "year": 2024,
     "author": "the Freeciv project; zlib, SDL2_ttf, FreeType and SDL2_gfx from their authors; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-freeciv.png",
     "output": "window",
     "tags": [
       "PRISM",
