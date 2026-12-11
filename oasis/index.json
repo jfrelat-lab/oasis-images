@@ -137,6 +137,22 @@
     "shelf": false
   },
   {
+    "name": "linux/doom-twin",
+    "title": "id's linuxdoom-1.10 built twice: by gcc 2.7.2 as in 1997, or by PRISM from the same source",
+    "world": "linux",
+    "year": 1997,
+    "author": "id Software, the XFree86 Project, the Debian project, busybox; compiled by gcc 2.7.2 or by PRISM",
+    "thumb": "oasis/thumbs/linux-doom-x11.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "X11",
+      "gcc 2.7.2",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/doom-x11-hle",
     "title": "id's X11 DOOM with Xlib in JavaScript — the same 1997 build, no X server",
     "world": "linux",
