@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "Freeciv 2.6.11, its server and SDL2 client compiled from the project's source by PRISM",
+  "tags": ["PRISM", "C", "SDL2", "strategy"],
+  "year": 2024,
+  "author": "the Freeciv project; zlib, SDL2_ttf, FreeType and SDL2_gfx from their authors; compiled by PRISM",
+  "world": "linux",
+  "machine": { "cpu": "pentium4", "mem": 256 },
+  "layers": [
+    { "docker": "i386/busybox@sha256:79b6957454b0506796c042e9e2dfedd996c7efc93e701166d2dc9569bc9cc096", "platform": "linux/386" },
+    { "zip": "https://files.freeciv.org/stable/freeciv-2.6.11.zip", "into": "usr/src", "skip": ["freeciv-2.6.11/translations/"] },
+    { "tar": "https://zlib.net/fossils/zlib-1.1.3.tar.gz", "into": "usr/src" },
+    { "tar": "https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz", "into": "usr/src" },
+    { "tar": "https://download.savannah.gnu.org/releases/freetype/freetype-old/freetype-2.3.11.tar.gz", "into": "usr/src" },
+    { "tar": "https://www.ferzkopp.net/Software/SDL2_gfx/SDL2_gfx-1.0.4.tar.gz", "into": "usr/src" },
+    { "file": "oasis/files/freeciv/fc_config.h", "to": "/usr/src/freeciv-2.6.11-generated/gen_headers/fc_config.h" },
+    { "file": "oasis/files/freeciv/freeciv_config.h", "to": "/usr/src/freeciv-2.6.11-generated/gen_headers/freeciv_config.h" },
+    { "file": "oasis/files/freeciv/liblua_config.h", "to": "/usr/src/freeciv-2.6.11-generated/gen_headers/liblua_config.h" },
+    { "file": "oasis/files/freeciv/ftconfig.h", "to": "/usr/src/chromium-bsu-generated/ftconfig.h" },
+    { "file": "oasis/files/freeciv/ftmodule.h", "to": "/usr/src/chromium-bsu-generated/ftmodule.h" }
+  ],
+  "source": [
+    { "prism": "vendor/prism/targets/freeciv-server.json", "src": "/usr/src/freeciv-2.6.11", "to": "/usr/bin/freeciv-server" },
+    { "prism": "vendor/prism/targets/freeciv-sdl2.json", "src": "/usr/src/freeciv-2.6.11", "to": "/usr/bin/freeciv-sdl2" }
+  ],
+  "entry": {
+    "run": "/bin/sh",
+    "args": ["-c", "sleep 100000 | freeciv-server -p 5556 > /tmp/server.log 2>&1 & sleep 5; freeciv-sdl2 -a -n player -s 127.0.0.1 -p 5556"],
+    "cwd": "/usr/src/freeciv-2.6.11",
+    "env": { "PATH": "/usr/sbin:/usr/bin:/sbin:/bin", "HOME": "/root", "TERM": "linux" },
+    "console": "page"
+  },
+  "output": "window",
+  "license": "https://files.freeciv.org/stable/freeciv-2.6.11.zip",
+  "licenseName": "GNU General Public License, version 2 or later (COPYING in the release)",
+  "notes": "The Freeciv project's release, unpacked as it is published, with the four libraries its SDL2 client builds against beside it under /usr/src; the headers its ./configure writes come from the hub (oasis/files/freeciv). PRISM compiles the server and the client from that tree (prism layers with src), and a page runs the bundles published under their keys. The game starts a server and joins it: a local game against the AI."
+}

@@ -169,6 +169,20 @@
     "sound": true
   },
   {
+    "name": "linux/freeciv",
+    "title": "Freeciv 2.6.11, its server and SDL2 client compiled from the project's source by PRISM",
+    "world": "linux",
+    "year": 2024,
+    "author": "the Freeciv project; zlib, SDL2_ttf, FreeType and SDL2_gfx from their authors; compiled by PRISM",
+    "output": "window",
+    "tags": [
+      "PRISM",
+      "C",
+      "SDL2",
+      "strategy"
+    ]
+  },
+  {
     "name": "linux/glquake-1997",
     "title": "GLQuake 0.97 for Linux (id Software, November 1997) — its 3dfx OpenGL, drawn by WebGL",
     "world": "linux",
