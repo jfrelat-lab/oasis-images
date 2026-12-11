@@ -1,0 +1,26 @@
+{
+  "oasis": 1,
+  "title": "PHP 8.6's built-in web server, answering in the page: Docker Hub's i386/php, no server anywhere",
+  "tags": ["PHP", "web", "Docker Hub"],
+  "year": 2026,
+  "author": "the PHP project; the image by Docker Hub's official images (i386/php:cli-alpine)",
+  "world": "linux",
+  "thumb": "oasis/thumbs/linux-php-8.6.png",
+  "machine": { "cpu": "pentium4", "mem": 128 },
+  "layers": [
+    { "docker": "i386/php@sha256:7cbb83fdc90ce177860bc29a0146adfa4be9b00bf425f2431a84539205d57bf4", "platform": "linux/386" },
+    { "file": "oasis/files/php/index.php", "to": "/var/www/index.php" }
+  ],
+  "entry": {
+    "run": "/usr/local/bin/php",
+    "args": ["-S", "0.0.0.0:8080", "-t", "/var/www"],
+    "cmd": 4,
+    "cwd": "/var/www",
+    "env": { "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin", "PHP_INI_DIR": "/usr/local/etc/php", "HOME": "/root", "TERM": "linux" },
+    "console": "page"
+  },
+  "output": "window",
+  "license": "https://www.php.net/license/",
+  "licenseName": "PHP License v3.01 (the interpreter); Alpine's packages under their own",
+  "notes": "Docker Hub's official i386/php:cli-alpine, pinned by its digest, with one page beside it (oasis/files/php/index.php). The entry is PHP's built-in web server: Preview :8080 shows what it answers, each request a connection to the machine's port, served by the real php binary. The same image runs PHP from a terminal: node tools/oasis.mjs run linux/php-8.6 -r 'echo PHP_VERSION;' (the words given replace the server's)"
+}
