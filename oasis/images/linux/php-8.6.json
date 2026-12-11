@@ -20,7 +20,6 @@
     "console": "page"
   },
   "output": "window",
-  "license": "https://www.php.net/license/",
   "licenseName": "PHP License v3.01 (the interpreter); Alpine's packages under their own",
   "notes": "Docker Hub's official i386/php:cli-alpine, pinned by its digest, with one page beside it (oasis/files/php/index.php). The entry is PHP's built-in web server: Preview :8080 shows what it answers, each request a connection to the machine's port, served by the real php binary. The same image runs PHP from a terminal: node tools/oasis.mjs run linux/php-8.6 -r 'echo PHP_VERSION;' (the words given replace the server's)"
 }
