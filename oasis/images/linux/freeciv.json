@@ -9,9 +9,9 @@
   "layers": [
     { "docker": "i386/busybox@sha256:79b6957454b0506796c042e9e2dfedd996c7efc93e701166d2dc9569bc9cc096", "platform": "linux/386" },
     { "zip": "https://files.freeciv.org/stable/freeciv-2.6.11.zip", "into": "usr/src", "skip": ["freeciv-2.6.11/translations/"] },
-    { "tar": "https://zlib.net/fossils/zlib-1.1.3.tar.gz", "into": "usr/src" },
-    { "tar": "https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz", "into": "usr/src" },
-    { "tar": "https://download.savannah.gnu.org/releases/freetype/freetype-old/freetype-2.3.11.tar.gz", "into": "usr/src" },
+    { "tar": "https://zlib.net/fossils/zlib-1.1.3.tar.gz", "into": "usr/src", "integrity": "sha256-yuWEe8DhzxE9P3DQN0ANo+R8Lit7HJawsIRHpfu5BvQ=" },
+    { "tar": "https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.12.tar.gz", "into": "usr/src", "integrity": "sha256-hyhgVEPqHMpcrVAdw03AyxUTXR5XVVHabRUdIT01b24=" },
+    { "tar": "https://download-mirror.savannah.gnu.org/releases/freetype/freetype-old/freetype-2.3.11.tar.gz", "into": "usr/src", "integrity": "sha256-zT2FIQVJJl3CBfWggWhrDM/rhI8yAv/cZTJGfDUzSe8=" },
     { "tar": "https://www.ferzkopp.net/Software/SDL2_gfx/SDL2_gfx-1.0.4.tar.gz", "into": "usr/src" },
     { "file": "oasis/files/freeciv/fc_config.h", "to": "/usr/src/freeciv-2.6.11-generated/gen_headers/fc_config.h" },
     { "file": "oasis/files/freeciv/freeciv_config.h", "to": "/usr/src/freeciv-2.6.11-generated/gen_headers/freeciv_config.h" },
