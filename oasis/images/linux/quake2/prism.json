@@ -1,0 +1,75 @@
+{
+  "oasis": 1,
+  "title": "Quake II 3.21 for X11, compiled by PRISM from id's GPL source",
+  "tags": [
+    "game",
+    "X11",
+    "PRISM"
+  ],
+  "year": 2001,
+  "author": "id Software; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "hz": 100,
+    "hle": [
+      "x11"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/quake2/q2-314-demo-x86.exe",
+      "files": {
+        "Install/Data/baseq2/pak0.pak": "/usr/games/quake2/baseq2/pak0.pak",
+        "license.txt": "/usr/games/quake2/license.txt"
+      }
+    },
+    {
+      "file": "oasis/files/quake2.conf",
+      "to": "/etc/quake2.conf"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/tmp/.X11-unix",
+        "/root"
+      ]
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/q2source-3.21.zip",
+      "into": "usr/src"
+    },
+    {
+      "prism": "vendor/prism/targets/quake2.json",
+      "to": "/usr/games/quake2/quake2",
+      "src": "/usr/src/quake2-3.21"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/quake2/quake2",
+    "cwd": "/usr/games/quake2",
+    "args": [
+      "+set",
+      "vid_ref",
+      "softx",
+      "+set",
+      "cd_nocd",
+      "1"
+    ],
+    "env": {
+      "HOME": "/root",
+      "DISPLAY": ":0",
+      "PATH": "/usr/bin:/bin"
+    }
+  },
+  "output": "window",
+  "sound": true,
+  "license": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/quake2/q2-314-demo-x86.exe",
+  "licenseName": "the engine: GNU GPL v2 (q2source-3.21.zip, December 2001); the data: id Software's Quake II demo licence",
+  "notes": "Quake II 3.21's Linux client, ref_soft on X11 and the game module, from id's GPL release on idgames, compiled by PRISM with C_ONLY, id's own portable build; three modules linked as the real build's three shared objects. pak0.pak from the March 1998 demo, its licence beside it.",
+  "thumb": "oasis/thumbs/linux-quake2-x11-1998.png"
+}

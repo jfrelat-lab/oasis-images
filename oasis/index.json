@@ -446,6 +446,21 @@
     "sound": true
   },
   {
+    "name": "linux/quake2:prism",
+    "title": "Quake II 3.21 for X11, compiled by PRISM from id's GPL source",
+    "world": "linux",
+    "year": 2001,
+    "author": "id Software; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-quake2-x11-1998.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "X11",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/quake2-1998",
     "title": "Quake II 3.20 for Linux (SVGAlib) — id Software, with the 1998 demo's data",
     "world": "linux",
