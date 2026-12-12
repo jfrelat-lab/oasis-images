@@ -1,0 +1,46 @@
+{
+  "oasis": 1,
+  "title": "id's linuxdoom-1.10 compiled by PRISM from the same source",
+  "tags": [
+    "game",
+    "X11",
+    "PRISM"
+  ],
+  "year": 1997,
+  "author": "id Software, busybox; compiled by PRISM",
+  "thumb": "oasis/thumbs/linux-doom-x11.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "hz": 100,
+    "hle": [
+      "x11"
+    ]
+  },
+  "from": "linux/doom:base",
+  "layers": [
+    {
+      "prism": "vendor/prism/targets/doom.json",
+      "to": "/usr/bin/doom-prism",
+      "src": "/usr/src/linuxdoom-1.10"
+    },
+    {
+      "links": {
+        "/usr/bin/doom": "/usr/bin/doom-prism"
+      }
+    }
+  ],
+  "entry": {
+    "run": "/usr/bin/doom",
+    "cwd": "/usr/games/doom",
+    "env": {
+      "HOME": "/root",
+      "DISPLAY": ":0",
+      "PATH": "/usr/X11R6/bin:/usr/bin:/bin:/sbin"
+    }
+  },
+  "output": "window",
+  "sound": true,
+  "notes": "PRISM compiles linuxdoom-1.10 from the tree the base's zip layer lays in /usr/src (a prism layer with src), its bundle published with the site. linux/doom:gcc-1997 is the same source built by gcc 2.7.2. The demo-version warning is DOOM's own: the WAD is 1.8, the engine 1.10."
+}
