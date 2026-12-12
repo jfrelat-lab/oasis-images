@@ -20,6 +20,21 @@
     "shelf": false
   },
   {
+    "name": "linux/abuse:prism",
+    "title": "Abuse 2.00 for X11, compiled by PRISM from Debian 2.0's source",
+    "world": "linux",
+    "year": 1998,
+    "author": "Crack dot Com; Debian packaging by Joey Hess; compiled by PRISM",
+    "thumb": "oasis/thumbs/win32-abuse-1996.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "X11",
+      "PRISM"
+    ],
+    "sound": false
+  },
+  {
     "name": "linux/blender-2009",
     "title": "Blender 2.49b (2009) — Debian squeeze's, Xlib, GLX and OpenGL in JavaScript",
     "world": "linux",
@@ -383,6 +398,21 @@
       "C",
       "HLE"
     ]
+  },
+  {
+    "name": "linux/quake:prism",
+    "title": "Quake for X11, compiled by PRISM from id's GPL source",
+    "world": "linux",
+    "year": 1999,
+    "author": "id Software; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-quake-x11-1997.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "X11",
+      "PRISM"
+    ],
+    "sound": true
   },
   {
     "name": "linux/quake-1997",

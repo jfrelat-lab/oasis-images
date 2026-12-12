@@ -1,0 +1,70 @@
+{
+  "oasis": 1,
+  "title": "Abuse 2.00 for X11, compiled by PRISM from Debian 2.0's source",
+  "tags": [
+    "game",
+    "X11",
+    "PRISM"
+  ],
+  "year": 1998,
+  "author": "Crack dot Com; Debian packaging by Joey Hess; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "hz": 100,
+    "hle": [
+      "x11"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/dists/hamm/main/binary-i386/games/abuse-lib_2.00-5.deb"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/tmp/.X11-unix",
+        "/root"
+      ]
+    },
+    {
+      "tar": "http://archive.debian.org/debian/dists/hamm/main/source/games/abuse_2.00.orig.tar.gz",
+      "into": "usr/src"
+    },
+    {
+      "gz": "http://archive.debian.org/debian/dists/hamm/main/source/games/abuse_2.00-11.diff.gz",
+      "to": "/usr/src/abuse_2.00-11.diff"
+    },
+    {
+      "run": "patch -p1 -i /usr/src/abuse_2.00-11.diff",
+      "cwd": "/usr/src/abuse-2.00.orig"
+    },
+    {
+      "prism": "vendor/prism/targets/abuse.json",
+      "variant": "x11",
+      "to": "/usr/lib/games/abuse/abuse.x11R6",
+      "src": "/usr/src/abuse-2.00.orig"
+    }
+  ],
+  "entry": {
+    "run": "/usr/lib/games/abuse/abuse.x11R6",
+    "args": [
+      "-nosound"
+    ],
+    "cwd": "/var/lib/games/abuse",
+    "env": {
+      "HOME": "/root",
+      "DISPLAY": ":0",
+      "PATH": ".:/bin:/usr/bin"
+    }
+  },
+  "output": "window",
+  "sound": false,
+  "licenseName": "public domain (Crack dot Com's 1997 release of the source and data); Debian's packaging under its own terms",
+  "notes": "Crack dot Com's Abuse 2.00 as Debian 2.0 (hamm) built it: abuse_2.00.orig.tar.gz with Joey Hess's abuse_2.00-11.diff.gz applied by busybox's patch in a run layer, compiled by PRISM as abuse.x11R6 (imlib's X11 port), the data from abuse-lib 2.00-5. Started as debian/wrapper starts it: in /var/lib/games/abuse, with -nosound, since the sound effects (abuse-sfx) were non-free. Click the check mark once the grey ramp is set.",
+  "thumb": "oasis/thumbs/win32-abuse-1996.png"
+}

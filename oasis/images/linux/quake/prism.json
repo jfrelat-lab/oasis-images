@@ -1,0 +1,65 @@
+{
+  "oasis": 1,
+  "title": "Quake for X11, compiled by PRISM from id's GPL source",
+  "tags": [
+    "game",
+    "X11",
+    "PRISM"
+  ],
+  "year": 1999,
+  "author": "id Software; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "hz": 100,
+    "hle": [
+      "x11"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/quake/quake106.zip",
+      "lha": "resource.1",
+      "into": "usr/games/quake",
+      "files": {
+        "ID1/PAK0.PAK": "id1/pak0.pak"
+      }
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/tmp/.X11-unix",
+        "/root"
+      ]
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/q1source.zip",
+      "into": "usr/src/q1source"
+    },
+    {
+      "prism": "vendor/prism/targets/quake.json",
+      "variant": "x11",
+      "to": "/usr/bin/quake",
+      "src": "/usr/src/q1source/WinQuake"
+    }
+  ],
+  "entry": {
+    "run": "/usr/bin/quake",
+    "cwd": "/usr/games/quake",
+    "env": {
+      "HOME": "/root",
+      "DISPLAY": ":0",
+      "PATH": "/usr/bin:/bin"
+    }
+  },
+  "output": "window",
+  "sound": true,
+  "license": "oasis/licenses/quake-shareware.txt",
+  "licenseName": "the engine: GNU GPL v2 (q1source.zip, December 1999); the data: id Software's shareware licence",
+  "notes": "WinQuake's X11 platform (vid_x.c, snd_linux.c) from id's December 1999 GPL release on idgames, compiled by PRISM with id386=0, the engine's own C build; pak0.pak is quake106.zip's shareware episode.",
+  "thumb": "oasis/thumbs/linux-quake-x11-1997.png"
+}
