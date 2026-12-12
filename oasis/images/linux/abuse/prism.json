@@ -65,6 +65,6 @@
   "output": "window",
   "sound": false,
   "licenseName": "public domain (Crack dot Com's 1997 release of the source and data); Debian's packaging under its own terms",
-  "notes": "Crack dot Com's Abuse 2.00 as Debian 2.0 (hamm) built it: abuse_2.00.orig.tar.gz with Joey Hess's abuse_2.00-11.diff.gz applied by busybox's patch in a run layer, compiled by PRISM as abuse.x11R6 (imlib's X11 port), the data from abuse-lib 2.00-5. Started as debian/wrapper starts it: in /var/lib/games/abuse, with -nosound, since the sound effects (abuse-sfx) were non-free. Click the check mark once the grey ramp is set.",
+  "notes": "Crack dot Com's Abuse 2.00 as Debian 2.0 (hamm) built it: abuse_2.00.orig.tar.gz with Joey Hess's abuse_2.00-11.diff.gz applied by busybox's patch in a run layer, compiled by PRISM as abuse.x11R6 (imlib's X11 port), the data from abuse-lib 2.00-5. Started as debian/wrapper starts it: in /var/lib/games/abuse, with -nosound, since the sound effects (abuse-sfx) were non-free. linux/abuse:debian-1998 is Debian's own binary of the same package. Click the check mark once the grey ramp is set.",
   "thumb": "oasis/thumbs/win32-abuse-1996.png"
 }

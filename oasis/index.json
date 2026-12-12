@@ -20,6 +20,21 @@
     "shelf": false
   },
   {
+    "name": "linux/abuse:debian-1998",
+    "title": "Abuse 2.00 for X11, Debian 2.0's own binary",
+    "world": "linux",
+    "year": 1998,
+    "author": "Crack dot Com; Debian packaging by Joey Hess",
+    "thumb": "oasis/thumbs/win32-abuse-1996.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "X11",
+      "Debian 2.0"
+    ],
+    "sound": false
+  },
+  {
     "name": "linux/abuse:prism",
     "title": "Abuse 2.00 for X11, compiled by PRISM from Debian 2.0's source",
     "world": "linux",

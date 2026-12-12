@@ -1,0 +1,81 @@
+{
+  "oasis": 1,
+  "title": "Abuse 2.00 for X11, Debian 2.0's own binary",
+  "tags": [
+    "game",
+    "X11",
+    "Debian 2.0"
+  ],
+  "year": 1998,
+  "author": "Crack dot Com; Debian packaging by Joey Hess",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "hz": 100,
+    "hle": [
+      "x11"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/hamm/main/binary-i386/base/libc6_2.0.7t-1.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/hamm/main/binary-i386/base/ldso_1.9.9-1.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/hamm/main/binary-i386/x11/xlib6g_3.3.2.3-2.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/hamm/main/binary-i386/x11/xfntbase_3.3.2.3-2.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/dists/hamm/main/binary-i386/games/abuse-lib_2.00-5.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/dists/hamm/main/binary-i386/games/abuse_2.00-11.deb"
+    },
+    {
+      "file": "oasis/files/ld.so.conf-x11",
+      "to": "/etc/ld.so.conf"
+    },
+    {
+      "links": {
+        "/sbin/ldconfig": "ldconfig.new",
+        "/lib/ld.so": "ld.so.1.9.9"
+      }
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/tmp/.X11-unix",
+        "/root"
+      ]
+    },
+    {
+      "run": "ldconfig",
+      "cwd": "/"
+    }
+  ],
+  "entry": {
+    "run": "/usr/lib/games/abuse/abuse.x11R6",
+    "args": [
+      "-nosound"
+    ],
+    "cwd": "/var/lib/games/abuse",
+    "env": {
+      "HOME": "/root",
+      "DISPLAY": ":0",
+      "PATH": ".:/bin:/usr/bin"
+    }
+  },
+  "output": "window",
+  "sound": false,
+  "licenseName": "public domain (Crack dot Com's 1997 release of the source and data); Debian's packaging under its own terms",
+  "notes": "Debian 2.0 (hamm)'s abuse 2.00-11, its abuse.x11R6 as Joey Hess's package has it, on Debian's C library and Xlib in JavaScript; the data from abuse-lib 2.00-5. linux/abuse:prism is the same source package compiled by PRISM. Started as debian/wrapper starts it: in /var/lib/games/abuse, with -nosound, since the sound effects (abuse-sfx) were non-free. Click the check mark once the grey ramp is set.",
+  "thumb": "oasis/thumbs/win32-abuse-1996.png"
+}
