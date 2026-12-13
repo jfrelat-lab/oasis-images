@@ -879,6 +879,22 @@
     "sound": true
   },
   {
+    "name": "win32/mines:prism",
+    "title": "Mines — Simon Tatham's Portable Puzzle Collection, its Windows program compiled by PRISM",
+    "world": "win32",
+    "year": 2026,
+    "author": "Simon Tatham; compiled by PRISM",
+    "thumb": "oasis/thumbs/win32-mines-prism.png",
+    "output": "window",
+    "tags": [
+      "Game",
+      "Win32",
+      "GDI",
+      "PRISM"
+    ],
+    "sound": false
+  },
+  {
     "name": "win32/opentyrian-2022",
     "title": "OpenTyrian — Tyrian 2.1 (Eclipse Productions, 1995), OpenTyrian's SDL 2 port for Windows",
     "world": "win32",
@@ -997,6 +1013,23 @@
       "4K intro",
       "OpenGL",
       "GLSL"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/winquake:prism",
+    "title": "WinQuake, compiled by PRISM from id's GPL source",
+    "world": "win32",
+    "year": 1999,
+    "author": "id Software; compiled by PRISM",
+    "thumb": "oasis/thumbs/win32-winquake-1997.png",
+    "output": "window",
+    "tags": [
+      "Game",
+      "Win32",
+      "GDI",
+      "DirectSound",
+      "PRISM"
     ],
     "sound": true
   },

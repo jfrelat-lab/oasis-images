@@ -1,0 +1,38 @@
+{
+  "oasis": 1,
+  "title": "Mines — Simon Tatham's Portable Puzzle Collection, its Windows program compiled by PRISM",
+  "year": 2026,
+  "author": "Simon Tatham; compiled by PRISM",
+  "world": "win32",
+  "machine": {
+    "cpu": "686"
+  },
+  "layers": [
+    {
+      "tar": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.tar.gz",
+      "into": "usr/src",
+      "integrity": "sha256-ZpK9Lwickqf6kSxcbeMqWV0g6v5CLMEw8CfANJGSt+E="
+    },
+    {
+      "prism": "vendor/prism/targets/mines.json",
+      "to": "/mines/mines",
+      "src": "/usr/src/puzzles-20261129.8291b01"
+    }
+  ],
+  "entry": {
+    "run": "/mines/mines",
+    "cwd": "/mines"
+  },
+  "output": "window",
+  "license": "oasis/licenses/puzzles.txt",
+  "licenseName": "MIT",
+  "notes": "Minesweeper with boards that never need a guess, from Simon Tatham's Portable Puzzle Collection (version 20261129.8291b01). Its Windows front end (windows.c) unmodified, compiled from source by PRISM: no .exe here, yet the windows, menus, dialogs and drawing are MIRAGE's user32 and gdi32, as for a Windows program. The same screens as the author's own mines.exe, pixel for pixel. Left click opens a square, right click flags it; the Type menu changes the board.",
+  "tags": [
+    "Game",
+    "Win32",
+    "GDI",
+    "PRISM"
+  ],
+  "sound": false,
+  "thumb": "oasis/thumbs/win32-mines-prism.png"
+}
