@@ -44,7 +44,7 @@
     }
   },
   "output": "window",
-  "notes": "Tux Racer 0.61 and the Tcl 8.4 its scripts run on, compiled from source by PRISM: a process of MIRAGE-LINUX with SDL 1.2, SDL_mixer and OpenGL made in JavaScript, drawn by WebGL2. Its data is Debian's tuxracer-data. linux/tuxracer-2001 is Debian woody's own i386 binary.",
+  "notes": "Tux Racer 0.61 and the Tcl 8.4 its scripts run on, compiled from source by PRISM: a process of MIRAGE-LINUX with SDL 1.2, SDL_mixer and OpenGL made in JavaScript, drawn by WebGL2; its music is played by the real libmikmod, compiled with it. Its data is Debian's tuxracer-data. linux/tuxracer-2001 is Debian woody's own i386 binary.",
   "tags": [
     "game",
     "OpenGL",
