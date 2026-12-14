@@ -388,6 +388,21 @@
     ]
   },
   {
+    "name": "linux/php:prism",
+    "title": "PHP 8.6.0, compiled by PRISM from its source",
+    "world": "linux",
+    "year": 2026,
+    "author": "The PHP Group; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-php-8.6.png",
+    "output": "window",
+    "tags": [
+      "PHP",
+      "web",
+      "Docker Hub",
+      "PRISM"
+    ]
+  },
+  {
     "name": "linux/php-8.6",
     "title": "PHP 8.6's built-in web server, answering in the page: Docker Hub's i386/php, no server anywhere",
     "world": "linux",

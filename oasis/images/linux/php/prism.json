@@ -1,0 +1,57 @@
+{
+  "oasis": 1,
+  "title": "PHP 8.6.0, compiled by PRISM from its source",
+  "year": 2026,
+  "author": "The PHP Group; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 128
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "prism": "vendor/prism/targets/php.json",
+      "to": "/usr/local/bin/php"
+    },
+    {
+      "file": "oasis/files/php/prism.php",
+      "to": "/var/www/index.php"
+    }
+  ],
+  "entry": {
+    "run": "/usr/local/bin/php",
+    "args": [
+      "-S",
+      "0.0.0.0:8080",
+      "-t",
+      "/var/www"
+    ],
+    "cmd": 4,
+    "cwd": "/var/www",
+    "env": {
+      "PATH": "/usr/local/bin:/bin:/usr/bin",
+      "HOME": "/root",
+      "TERM": "linux"
+    },
+    "console": "page"
+  },
+  "output": "window",
+  "notes": "PHP 8.6.0's command line and its built-in web server, compiled from source by PRISM with PCRE, SQLite, PDO, zlib and libxml2: a process of MIRAGE-LINUX, its pages shown in the page. linux/php-8.6 is Docker's i386 build. Not in it: fibers, OpenSSL, cURL, sodium.",
+  "tags": [
+    "PHP",
+    "web",
+    "Docker Hub",
+    "PRISM"
+  ],
+  "thumb": "oasis/thumbs/linux-php-8.6.png",
+  "licenseName": "PHP License v3.01"
+}
