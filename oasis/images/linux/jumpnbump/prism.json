@@ -1,0 +1,48 @@
+{
+  "oasis": 1,
+  "title": "Jump 'n Bump (Brainchild Design, 1998), the DOS game compiled by PRISM",
+  "tags": [
+    "game",
+    "DOS",
+    "PRISM"
+  ],
+  "year": 1998,
+  "author": "Brainchild Design; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "zip": "https://classicdosgames.com/files/games/brainchild/jumpbump.zip",
+      "into": "jumpbump"
+    },
+    {
+      "prism": "vendor/prism/targets/jumpnbump.json",
+      "to": "/jumpbump/jumpbump"
+    }
+  ],
+  "entry": {
+    "run": "/jumpbump/jumpbump",
+    "cwd": "/jumpbump",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin"
+    }
+  },
+  "output": "window",
+  "sound": false,
+  "licenseName": "e-mailware: free to spread and to put on a site (its readme.txt); the authors ask for an e-mail",
+  "notes": "The DOS game's C source (DJGPP), compiled to JavaScript by PRISM: no DOS and no x86 code. The data is the 1998 release's own archive, unmodified, its .EXE unused. Leap over the log and off to the right to play. Dott: the arrows; Jiffy: A, D, W. No sound yet.",
+  "thumb": "oasis/thumbs/linux-jumpnbump.png"
+}

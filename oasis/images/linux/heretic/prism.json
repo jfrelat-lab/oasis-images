@@ -1,0 +1,60 @@
+{
+  "oasis": 1,
+  "title": "Heretic 1.2's shareware episode, compiled by PRISM from Raven's source",
+  "tags": [
+    "game",
+    "DOS",
+    "PRISM"
+  ],
+  "year": 1994,
+  "author": "Raven Software, id Software; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/heretic/htic_v12.zip",
+      "files": {
+        "HERETIC1.WAD": "/heretic/heretic1.wad",
+        "LICENSE.DOC": "/heretic/license.doc"
+      }
+    },
+    {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/source/ravensrc.zip",
+      "into": "usr/src",
+      "unzip": true,
+      "build": true
+    },
+    {
+      "prism": "vendor/prism/targets/heretic.json",
+      "to": "/heretic/heretic",
+      "src": "/usr/src/Heretic"
+    }
+  ],
+  "entry": {
+    "run": "/heretic/heretic",
+    "cwd": "/heretic",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin"
+    }
+  },
+  "output": "window",
+  "sound": false,
+  "licenseName": "source: GPL v2 or later (Raven's release of 2008); HERETIC1.WAD: id Software's shareware licence, free to copy, no commercial use (license.doc beside it)",
+  "notes": "Raven's DOS source (Watcom C), the GPL release of 2008 in ravensrc.zip, compiled to JavaScript by PRISM: no DOS and no x86 code. The data is the shareware 1.2 archive as id published it, its installer's pieces joined in the page. Escape opens the menu. No sound.",
+  "thumb": "oasis/thumbs/linux-heretic.png",
+  "license": "oasis/licenses/heretic-shareware.txt",
+  "caution": "Heretic's shareware episode is under id Software's shareware licence, not a free one: it may be played and passed on free of charge, by electronic means and compressed, and not used commercially. MIRAGE keeps no copy of it: the page fetches htic_v12.zip from idgames, unchanged. The program is compiled from Raven's source, which is under the GPL."
+}
