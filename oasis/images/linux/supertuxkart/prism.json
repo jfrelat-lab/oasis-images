@@ -1,0 +1,50 @@
+{
+  "oasis": 1,
+  "title": "SuperTuxKart 0.6.2a (2009), compiled by PRISM from its source",
+  "year": 2009,
+  "author": "The SuperTuxKart team; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/s/supertuxkart/supertuxkart-data_0.6.2+dfsg1-2_all.deb"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "prism": "vendor/prism/targets/supertuxkart.json",
+      "to": "/usr/games/supertuxkart"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/supertuxkart",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games",
+      "SUPERTUXKART_DATADIR": "/usr/share/games/supertuxkart"
+    }
+  },
+  "output": "window",
+  "notes": "SuperTuxKart 0.6.2a, the last before Irrlicht, with PLIB, Bullet, libvorbis and STLport, compiled from source by PRISM: a process of MIRAGE-LINUX whose SDL 1.2, OpenGL and OpenAL are made in JavaScript, drawn by WebGL2. Its data is Debian squeeze's supertuxkart-data. linux/supertuxkart-2010 is Debian's own i386 binary.",
+  "tags": [
+    "game",
+    "OpenGL",
+    "SDL",
+    "OpenAL",
+    "PRISM"
+  ],
+  "sound": true,
+  "thumb": "oasis/thumbs/linux-supertuxkart-2010.png",
+  "licenseName": "GNU General Public License (SuperTuxKart 0.6.2 and its data)"
+}

@@ -21,6 +21,11 @@
   "from": "linux/doom:base",
   "layers": [
     {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/doomsrc.zip",
+      "member": "linuxdoom-1.10.src.tgz",
+      "into": "usr/src"
+    },
+    {
       "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/base/libc5_5.4.33-6.deb"
     },
     {

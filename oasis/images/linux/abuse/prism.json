@@ -33,15 +33,18 @@
     },
     {
       "tar": "http://archive.debian.org/debian/dists/hamm/main/source/games/abuse_2.00.orig.tar.gz",
-      "into": "usr/src"
+      "into": "usr/src",
+      "build": true
     },
     {
       "gz": "http://archive.debian.org/debian/dists/hamm/main/source/games/abuse_2.00-11.diff.gz",
-      "to": "/usr/src/abuse_2.00-11.diff"
+      "to": "/usr/src/abuse_2.00-11.diff",
+      "build": true
     },
     {
       "run": "patch -p1 -i /usr/src/abuse_2.00-11.diff",
-      "cwd": "/usr/src/abuse-2.00.orig"
+      "cwd": "/usr/src/abuse-2.00.orig",
+      "build": true
     },
     {
       "prism": "vendor/prism/targets/abuse.json",

@@ -75,13 +75,13 @@
     }
   },
   "output": "window",
-  "notes": "Tux Racer 0.61 as Debian woody (2002) packaged it, its own i386 binary: glibc 2.2.5, Tcl 8.3 for its scripts, libstdc++ 2.95 for its terrain's C++. Its libSDL, libGL and libGLU are made in JavaScript: the OpenGL calls go to PRISM's gl.js, drawn by WebGL2. The sound is off for now.",
+  "notes": "Tux Racer 0.61 as Debian woody (2002) packaged it, its own i386 binary: glibc 2.2.5, Tcl 8.3 for its scripts, libstdc++ 2.95 for its terrain's C++. Its libSDL, libGL and libGLU are made in JavaScript: the OpenGL calls go to PRISM's gl.js, drawn by WebGL2. The music is the game's own (Impulse Tracker modules), mixed by its SDL_mixer.",
   "tags": [
     "game",
     "OpenGL",
     "SDL"
   ],
-  "sound": false,
+  "sound": true,
   "thumb": "oasis/thumbs/linux-tuxracer-2001.png",
   "licenseName": "GNU General Public License (Tux Racer 0.61 and its data, as Debian main ships them)"
 }

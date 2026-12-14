@@ -21,6 +21,12 @@
   "from": "linux/doom:base",
   "layers": [
     {
+      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/doomsrc.zip",
+      "member": "linuxdoom-1.10.src.tgz",
+      "into": "usr/src",
+      "build": true
+    },
+    {
       "prism": "vendor/prism/targets/doom.json",
       "to": "/usr/bin/doom-prism",
       "src": "/usr/src/linuxdoom-1.10"
@@ -42,5 +48,5 @@
   },
   "output": "window",
   "sound": true,
-  "notes": "PRISM compiles linuxdoom-1.10 from the tree the base's zip layer lays in /usr/src (a prism layer with src), its bundle published with the site. linux/doom:gcc-1997 is the same source built by gcc 2.7.2. The demo-version warning is DOOM's own: the WAD is 1.8, the engine 1.10."
+  "notes": "PRISM compiles linuxdoom-1.10 from id's doomsrc.zip (a prism layer with src, a build layer below it), its bundle published with the site. linux/doom:gcc-1997 is the same source built by gcc 2.7.2. The demo-version warning is DOOM's own: the WAD is 1.8, the engine 1.10."
 }

@@ -1,0 +1,57 @@
+{
+  "oasis": 1,
+  "title": "Tux Racer 0.61 (Sunspire Studios, 2001), compiled by PRISM from its source",
+  "year": 2001,
+  "author": "Sunspire Studios (Jasmin Patry, Eric Hall, Patrick Gilhuly, Rick Knowles, Mark Riddell); compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/t/tuxracer-data/tuxracer-data_0.61-1_all.deb"
+    },
+    {
+      "file": "oasis/files/tuxracer-options",
+      "to": "/root/.tuxracer/options"
+    },
+    {
+      "links": {
+        "/tuxracer-data-0.61": "/usr/share/games/tuxracer"
+      }
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "prism": "vendor/prism/targets/tuxracer.json",
+      "to": "/usr/games/tuxracer"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/tuxracer",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    }
+  },
+  "output": "window",
+  "notes": "Tux Racer 0.61 and the Tcl 8.4 its scripts run on, compiled from source by PRISM: a process of MIRAGE-LINUX with SDL 1.2, SDL_mixer and OpenGL made in JavaScript, drawn by WebGL2. Its data is Debian's tuxracer-data. linux/tuxracer-2001 is Debian woody's own i386 binary.",
+  "tags": [
+    "game",
+    "OpenGL",
+    "SDL",
+    "PRISM"
+  ],
+  "sound": true,
+  "thumb": "oasis/thumbs/linux-tuxracer-2001.png",
+  "licenseName": "GNU General Public License (Tux Racer 0.61 and its data); Tcl 8.4 under its own BSD-style licence"
+}

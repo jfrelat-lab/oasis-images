@@ -569,6 +569,23 @@
     ]
   },
   {
+    "name": "linux/supertuxkart:prism",
+    "title": "SuperTuxKart 0.6.2a (2009), compiled by PRISM from its source",
+    "world": "linux",
+    "year": 2009,
+    "author": "The SuperTuxKart team; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-supertuxkart-2010.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "SDL",
+      "OpenAL",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/supertuxkart-2010",
     "title": "SuperTuxKart 0.6.2 (2009) — Debian squeeze's, its OpenGL drawn by WebGL",
     "world": "linux",
@@ -585,6 +602,22 @@
     "sound": true
   },
   {
+    "name": "linux/tuxracer:prism",
+    "title": "Tux Racer 0.61 (Sunspire Studios, 2001), compiled by PRISM from its source",
+    "world": "linux",
+    "year": 2001,
+    "author": "Sunspire Studios (Jasmin Patry, Eric Hall, Patrick Gilhuly, Rick Knowles, Mark Riddell); compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-tuxracer-2001.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "SDL",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/tuxracer-2001",
     "title": "Tux Racer 0.61 (Sunspire Studios, 2001) — Debian woody's, its OpenGL drawn by WebGL",
     "world": "linux",
@@ -597,7 +630,7 @@
       "OpenGL",
       "SDL"
     ],
-    "sound": false
+    "sound": true
   },
   {
     "name": "linux/x11-1997",

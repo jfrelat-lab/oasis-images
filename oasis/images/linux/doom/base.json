@@ -1,6 +1,6 @@
 {
   "oasis": 1,
-  "title": "id's linuxdoom-1.10 source and the shareware WAD: the layers linux/doom's tags share",
+  "title": "DOOM's shareware WAD and busybox: the layers linux/doom's tags share",
   "listed": false,
   "author": "id Software, the XFree86 Project, the Debian project, busybox",
   "world": "linux",
@@ -18,12 +18,7 @@
         "/tmp/.X11-unix",
         "/root"
       ]
-    },
-    {
-      "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/doomsrc.zip",
-      "member": "linuxdoom-1.10.src.tgz",
-      "into": "usr/src"
     }
   ],
-  "notes": "No image of its own: busybox, DOOM's shareware WAD and id's doomsrc.zip unpacked in /usr/src. linux/doom:gcc-1997 builds it with Debian 1.3's gcc 2.7.2, linux/doom:prism has PRISM compile it."
+  "notes": "No image of its own: busybox and DOOM's shareware WAD. linux/doom:gcc-1997 builds id's doomsrc.zip with Debian 1.3's gcc 2.7.2, linux/doom:prism has PRISM compile it."
 }

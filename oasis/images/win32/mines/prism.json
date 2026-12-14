@@ -11,7 +11,8 @@
     {
       "tar": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.tar.gz",
       "into": "usr/src",
-      "integrity": "sha256-ZpK9Lwickqf6kSxcbeMqWV0g6v5CLMEw8CfANJGSt+E="
+      "integrity": "sha256-ZpK9Lwickqf6kSxcbeMqWV0g6v5CLMEw8CfANJGSt+E=",
+      "build": true
     },
     {
       "prism": "vendor/prism/targets/mines.json",

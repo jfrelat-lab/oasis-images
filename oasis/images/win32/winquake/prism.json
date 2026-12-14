@@ -18,7 +18,8 @@
     },
     {
       "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/q1source.zip",
-      "into": "usr/src/q1source"
+      "into": "usr/src/q1source",
+      "build": true
     },
     {
       "prism": "vendor/prism/targets/quake.json",

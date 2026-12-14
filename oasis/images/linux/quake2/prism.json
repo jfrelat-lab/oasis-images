@@ -41,7 +41,8 @@
     },
     {
       "zip": "https://ftp.fu-berlin.de/pc/games/idgames/idstuff/source/q2source-3.21.zip",
-      "into": "usr/src"
+      "into": "usr/src",
+      "build": true
     },
     {
       "prism": "vendor/prism/targets/quake2.json",
