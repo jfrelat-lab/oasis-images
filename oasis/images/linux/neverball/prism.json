@@ -1,0 +1,58 @@
+{
+  "oasis": 1,
+  "title": "Neverball 1.6.0 (2014), compiled by PRISM from its source",
+  "year": 2014,
+  "author": "Robert Kooima and the Neverball team; compiled by PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/n/neverball/neverball-common_1.6.0-3_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/n/neverball/neverball-data_1.6.0-3_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fonts-dejavu/fonts-dejavu-core_2.34-1_all.deb"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "links": {
+        "/usr/games/data": "/usr/share/games/neverball"
+      }
+    },
+    {
+      "prism": "vendor/prism/targets/neverball.json",
+      "to": "/usr/games/neverball"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/neverball",
+    "cwd": "/usr/games",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    }
+  },
+  "output": "window",
+  "tags": [
+    "game",
+    "OpenGL",
+    "SDL",
+    "PRISM"
+  ],
+  "notes": "Neverball 1.6.0 with SDL 2, SDL2_ttf, FreeType, libvorbis, libpng and libjpeg, compiled from source by PRISM: a process of MIRAGE-LINUX whose SDL 2 and OpenGL are made in JavaScript, drawn by WebGL2. Its levels and data are Debian 8's neverball-data and neverball-common, built from the same release. Tilt the floor with the mouse.",
+  "licenseName": "GNU General Public License 2 or later (Neverball's code and data; the Octocat ball by GitHub's permission)",
+  "thumb": "oasis/thumbs/linux-neverball.png"
+}

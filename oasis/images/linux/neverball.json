@@ -1,0 +1,98 @@
+{
+  "oasis": 1,
+  "title": "Neverball 1.6.0 (2014) — Debian 8's, its SDL 2 and OpenGL made in JavaScript",
+  "year": 2014,
+  "author": "Robert Kooima and the Neverball team, the Debian project, busybox, PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 256,
+    "hle": [
+      "sdl2",
+      "gl"
+    ],
+    "glExtensions": [
+      "GL_ARB_multitexture",
+      "GL_ARB_vertex_buffer_object",
+      "GL_ARB_point_parameters"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glibc/libc6_2.19-18+deb8u10_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glibc/libc-bin_2.19-18+deb8u10_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.8.dfsg-2+b1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.50-2+deb8u3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/freetype/libfreetype6_2.5.2-3+deb8u2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libs/libsdl2-ttf/libsdl2-ttf-2.0-0_2.0.12+dfsg1-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libphysfs/libphysfs1_2.0.3-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libj/libjpeg-turbo/libjpeg62-turbo_1.3.1-12_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libo/libogg/libogg0_1.3.2-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbis0a_1.3.4-2+deb8u1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbisfile3_1.3.4-2+deb8u1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fonts-dejavu/fonts-dejavu-core_2.34-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/n/neverball/neverball-common_1.6.0-3_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/n/neverball/neverball-data_1.6.0-3_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/n/neverball/neverball_1.6.0-3+b2_i386.deb"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    },
+    {
+      "run": "/sbin/ldconfig",
+      "cwd": "/"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/neverball",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    }
+  },
+  "output": "window",
+  "notes": "Neverball 1.6.0 as Debian 8 (2015) packaged it: its own i386 binary on glibc 2.19, with PhysicsFS, libpng, libjpeg, Ogg Vorbis, and SDL2_ttf over FreeType for its text. Its libSDL2 and libGL are made in JavaScript: PRISM's SDL 2, and its gl.js drawn by WebGL2. linux/neverball:prism is the same release compiled from source by PRISM. Tilt the floor with the mouse.",
+  "tags": [
+    "game",
+    "OpenGL",
+    "SDL"
+  ],
+  "sound": true,
+  "thumb": "oasis/thumbs/linux-neverball.png",
+  "licenseName": "GNU General Public License 2 or later (Neverball's code and data, as Debian main ships them; the Octocat ball by GitHub's permission)"
+}

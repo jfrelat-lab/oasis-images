@@ -364,6 +364,36 @@
     ]
   },
   {
+    "name": "linux/neverball:prism",
+    "title": "Neverball 1.6.0 (2014), compiled by PRISM from its source",
+    "world": "linux",
+    "year": 2014,
+    "author": "Robert Kooima and the Neverball team; compiled by PRISM",
+    "thumb": "oasis/thumbs/linux-neverball.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "SDL",
+      "PRISM"
+    ]
+  },
+  {
+    "name": "linux/neverball",
+    "title": "Neverball 1.6.0 (2014) — Debian 8's, its SDL 2 and OpenGL made in JavaScript",
+    "world": "linux",
+    "year": 2014,
+    "author": "Robert Kooima and the Neverball team, the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-neverball.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "SDL"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/oasis-node",
     "title": "Node.js made by MIRAGE (oasis/node), on BusyBox",
     "world": "linux",
