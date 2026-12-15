@@ -20,6 +20,37 @@
     "shelf": false
   },
   {
+    "name": "dos/heretic:prism",
+    "title": "Heretic 1.2's shareware episode, compiled by PRISM from Raven's source",
+    "world": "dos",
+    "year": 1994,
+    "author": "Raven Software, id Software; compiled by PRISM",
+    "thumb": "oasis/thumbs/dos-heretic.png",
+    "output": "window",
+    "caution": true,
+    "tags": [
+      "game",
+      "DOS",
+      "PRISM"
+    ],
+    "sound": false
+  },
+  {
+    "name": "dos/jumpnbump:prism",
+    "title": "Jump 'n Bump (Brainchild Design, 1998), the DOS game compiled by PRISM",
+    "world": "dos",
+    "year": 1998,
+    "author": "Brainchild Design; compiled by PRISM",
+    "thumb": "oasis/thumbs/dos-jumpnbump.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "PRISM"
+    ],
+    "sound": false
+  },
+  {
     "name": "linux/abuse:debian-1998",
     "title": "Abuse 2.00 for X11, Debian 2.0's own binary",
     "world": "linux",
@@ -259,37 +290,6 @@
       "SVGAlib"
     ],
     "sound": true
-  },
-  {
-    "name": "linux/heretic:prism",
-    "title": "Heretic 1.2's shareware episode, compiled by PRISM from Raven's source",
-    "world": "linux",
-    "year": 1994,
-    "author": "Raven Software, id Software; compiled by PRISM",
-    "thumb": "oasis/thumbs/linux-heretic.png",
-    "output": "window",
-    "caution": true,
-    "tags": [
-      "game",
-      "DOS",
-      "PRISM"
-    ],
-    "sound": false
-  },
-  {
-    "name": "linux/jumpnbump:prism",
-    "title": "Jump 'n Bump (Brainchild Design, 1998), the DOS game compiled by PRISM",
-    "world": "linux",
-    "year": 1998,
-    "author": "Brainchild Design; compiled by PRISM",
-    "thumb": "oasis/thumbs/linux-jumpnbump.png",
-    "output": "window",
-    "tags": [
-      "game",
-      "DOS",
-      "PRISM"
-    ],
-    "sound": false
   },
   {
     "name": "linux/laminator-2009",
