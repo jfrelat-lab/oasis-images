@@ -1,0 +1,35 @@
+{
+  "oasis": 1,
+  "title": "library/node:22-alpine from Docker Hub (linux/amd64)",
+  "year": 2026,
+  "author": "Docker Hub, library/node",
+  "world": "linux",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 256
+  },
+  "layers": [
+    {
+      "docker": "library/node@sha256:ffa7e4953a77541cb9a9fc153ef4a55087b4d2c6af82fe8395b95beff5465f91",
+      "platform": "linux/amd64"
+    }
+  ],
+  "entry": {
+    "run": "/usr/local/bin/docker-entrypoint.sh",
+    "args": [
+      "node"
+    ],
+    "cmd": 1,
+    "cwd": "/",
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "NODE_VERSION": "22.24.0",
+      "YARN_VERSION": "1.22.22",
+      "HOME": "/root",
+      "TERM": "linux"
+    },
+    "console": "page"
+  },
+  "output": "window",
+  "notes": "Imported by node tools/oasis.mjs import docker://library/node:22-alpine: the image's layers pulled from Docker Hub's registry (pinned by sha256:ffa7e4953a77541cb9a9fc153ef4a55087b4d2c6af82fe8395b95beff5465f91) and laid over one another, its whiteouts applied; no Docker."
+}

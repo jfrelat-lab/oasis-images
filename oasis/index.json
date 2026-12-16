@@ -140,6 +140,14 @@
     "output": "window"
   },
   {
+    "name": "linux/docker-node-22-alpine",
+    "title": "library/node:22-alpine from Docker Hub (linux/amd64)",
+    "world": "linux",
+    "year": 2026,
+    "author": "Docker Hub, library/node",
+    "output": "window"
+  },
+  {
     "name": "linux/docker-python-3.12-alpine",
     "title": "i386/python:3.12-alpine from Docker Hub (linux/386)",
     "world": "linux",
