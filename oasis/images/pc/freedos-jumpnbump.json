@@ -1,6 +1,6 @@
 {
   "oasis": 1,
-  "title": "Jump 'n Bump on FreeDOS 1.4 — the 1998 game on drive D:",
+  "title": "Jump 'n Bump on FreeDOS 1.4 — the 1998 game installed on C:",
   "year": 1998,
   "author": "Brainchild Design; The FreeDOS Project",
   "world": "pc",
@@ -8,15 +8,17 @@
   "layers": [
     {
       "zip": "https://classicdosgames.com/files/games/brainchild/jumpbump.zip",
-      "into": "/JUMPBUMP"
+      "into": "/JUMPBUMP",
+      "drive": "C"
     }
   ],
   "entry": {
-    "run": "D:\\JUMPBUMP\\JUMPBUMP.EXE"
+    "cwd": "C:\\JUMPBUMP",
+    "run": "JUMPBUMP"
   },
   "output": "window",
   "thumb": "oasis/thumbs/pc-freedos-jumpnbump.png",
   "licenseName": "e-mailware: free to spread and to put on a site (its readme.txt); the authors ask for an e-mail",
-  "notes": "FreeDOS 1.4 booted on MIRAGE's PC, and the 1998 release of Jump 'n Bump, unmodified, on a second hard disk made in the page from the archive (a FAT16 disk, D:): the x86 game run by a real DOS, as a PC with two disks ran it. At FreeDOS's prompt: D:, CD JUMPBUMP, JUMPBUMP.",
+  "notes": "FreeDOS 1.4 booted on MIRAGE's PC, and the 1998 release of Jump 'n Bump, unmodified, installed in the page on the system's own disk, C:\\JUMPBUMP (its archive's files written into FreeDOS's FAT16 volume, beside its own): the x86 game run by a real DOS, started at its prompt (C:, CD \\JUMPBUMP, JUMPBUMP) as soon as FreeDOS shows it.",
   "tags": ["game", "DOS", "bootable"]
 }
