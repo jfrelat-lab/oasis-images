@@ -1,0 +1,18 @@
+{
+  "oasis": 1,
+  "title": "FreeDOS 1.4 — a whole DOS booted on MIRAGE's PC",
+  "year": 2025,
+  "author": "The FreeDOS Project",
+  "world": "pc",
+  "machine": {
+    "cpu": "586",
+    "mem": 64
+  },
+  "boot": {
+    "hdd": "examples/boot/freedos.img.gz"
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-freedos-1.4.png",
+  "notes": "FreeDOS 1.4 on a 64 MB hard disk (MIRAGE's, built from the FreeDOS project's own packages: EDIT, BASIC, Lua, NASM, a few games), booted by MIRAGE's BIOS as a PC boots it: its own kernel, FreeCOM and drivers, no HLE DOS. The base of the PC world's images: one that says \"from\": \"pc/freedos-1.4\" boots this disk, its own layers a second hard disk, D:.",
+  "tags": ["operating system", "DOS", "bootable"]
+}

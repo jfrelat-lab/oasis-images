@@ -816,6 +816,34 @@
     "sound": true
   },
   {
+    "name": "pc/freedos-1.4",
+    "title": "FreeDOS 1.4 — a whole DOS booted on MIRAGE's PC",
+    "world": "pc",
+    "year": 2025,
+    "author": "The FreeDOS Project",
+    "thumb": "oasis/thumbs/pc-freedos-1.4.png",
+    "output": "window",
+    "tags": [
+      "operating system",
+      "DOS",
+      "bootable"
+    ]
+  },
+  {
+    "name": "pc/freedos-jumpnbump",
+    "title": "Jump 'n Bump on FreeDOS 1.4 — the 1998 game on drive D:",
+    "world": "pc",
+    "year": 1998,
+    "author": "Brainchild Design; The FreeDOS Project",
+    "thumb": "oasis/thumbs/pc-freedos-jumpnbump.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "bootable"
+    ]
+  },
+  {
     "name": "win32/absoluteterritory-2017",
     "title": "Absolute Territory — Prismbeings, 4K for Windows",
     "world": "win32",
