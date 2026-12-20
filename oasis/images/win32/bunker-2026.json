@@ -1,0 +1,25 @@
+{
+  "oasis": 1,
+  "title": "Bunker Era — Smcculloch, 64k intro for 64-bit Windows",
+  "year": 2026,
+  "author": "Smcculloch",
+  "world": "win32",
+  "machine": {
+    "cpu": "x86-64",
+    "mem": 256,
+    "desktop": "1920x1080"
+  },
+  "layers": [
+    {
+      "file": "https://github.com/Smcculloch/bunker-era-64k/releases/download/v0.1.0/bunker.exe",
+      "to": "/bunker/bunker.exe"
+    }
+  ],
+  "entry": {
+    "run": "/bunker/bunker.exe"
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/win32-bunker-2026.png",
+  "notes": "A 64k intro (MIT, release 0.1.0): a real-time tour of the space cities behind Jupiter from Liu Cixin's Death's End, raymarched in GLSL through framebuffers, its help line drawn with wglUseFontBitmaps. One 27 KB PE32+ for 64-bit Windows, run with no Windows on MIRAGE-WIN64: the x86-64 recompiler runs its code, the Win32 API made in JavaScript answers it through the Windows x64 calling convention, and opengl32 hands GL and GLSL to PRISM's gl.js, drawn by WebGL2. F1 stats, F2 vsync, F3 render scale, Space pause, Left/Right seek, Home restart, Esc quit.",
+  "tags": ["64k intro", "Win64", "OpenGL", "GLSL"]
+}

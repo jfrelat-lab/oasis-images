@@ -862,6 +862,21 @@
     "sound": true
   },
   {
+    "name": "win32/bunker-2026",
+    "title": "Bunker Era — Smcculloch, 64k intro for 64-bit Windows",
+    "world": "win32",
+    "year": 2026,
+    "author": "Smcculloch",
+    "thumb": "oasis/thumbs/win32-bunker-2026.png",
+    "output": "window",
+    "tags": [
+      "64k intro",
+      "Win64",
+      "OpenGL",
+      "GLSL"
+    ]
+  },
+  {
     "name": "win32/cdak-2010",
     "title": "cdak — Quite & Orange, 4K for Windows",
     "world": "win32",
