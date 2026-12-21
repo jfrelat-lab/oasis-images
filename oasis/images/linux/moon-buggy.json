@@ -45,7 +45,8 @@
         "usr/share/locale/",
         "usr/share/info/",
         "usr/share/lintian/"
-      ]
+      ],
+      "integrity": "sha256-x9NqAyTc0GEn2Ocw6cIZxZUN75NdoONi/SUGobkr2lU="
     },
     {
       "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses-base_6.5%2B20250216-2_all.deb",
@@ -55,7 +56,8 @@
         "usr/share/locale/",
         "usr/share/info/",
         "usr/share/lintian/"
-      ]
+      ],
+      "integrity": "sha256-GQ53UmCjiXPEFaNq6Z8zrRs36mypmSnXxdU4Q/wj6RQ="
     },
     {
       "deb": "https://deb.debian.org/debian/pool/main/m/moon-buggy/moon-buggy_1.0.51-17_i386.deb",
@@ -65,7 +67,8 @@
         "usr/share/locale/",
         "usr/share/info/",
         "usr/share/lintian/"
-      ]
+      ],
+      "integrity": "sha256-9qgILJHnPB5a9Q8vCKKfokCsco0Z3axlKZuxWO/tf5k="
     }
   ],
   "entry": {
