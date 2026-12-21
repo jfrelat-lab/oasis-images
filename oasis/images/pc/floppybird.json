@@ -4,14 +4,220 @@
   "year": 2014,
   "author": "Mihail Szabolcs",
   "world": "pc",
+  "build": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "links": {
+        "/lib": "usr/lib"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/nasm/nasm_2.16.03-1_i386.deb",
+      "integrity": "sha256-6RcvLvcoOV9sUgfW9KWdXQGNEmKMXm9aDfUZKM1MiqI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/bird.tga",
+      "to": "/src/floppybird/data/bird.tga",
+      "integrity": "sha256-itEDpxXGaiXjzH2HUtBiSN7Dc7/0MkDJiA0/+R1JMHw="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/bush.tga",
+      "to": "/src/floppybird/data/bush.tga",
+      "integrity": "sha256-J/dxe9lDtbfRXmkhEkU4iw7pxwDzYub+kFWbPE/O2WE="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/cloud.tga",
+      "to": "/src/floppybird/data/cloud.tga",
+      "integrity": "sha256-N1J+uezz7xy0Tb3L6ApUhOuGkG54zdF63GKKK3HacLc="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/flats.tga",
+      "to": "/src/floppybird/data/flats.tga",
+      "integrity": "sha256-DzdyiE854jDm5TyLDRX0s1gfRlnt9Qyp5s2ve4wCY6A="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/font.tga",
+      "to": "/src/floppybird/data/font.tga",
+      "integrity": "sha256-vMj4FDP2OAbzDNod/f1/QUNFFenPQMCed5N8X5GeE3I="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/grass.tga",
+      "to": "/src/floppybird/data/grass.tga",
+      "integrity": "sha256-YyMtryusVK6F34JZHbvbEge0KvQTgEtgsGXiF9Fxr7c="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/pipe.tga",
+      "to": "/src/floppybird/data/pipe.tga",
+      "integrity": "sha256-tzu20RGGIitwK60H9vPd6HHmjkU+yUkm2+4hmcZsFco="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/pipe_top.tga",
+      "to": "/src/floppybird/data/pipe_top.tga",
+      "integrity": "sha256-EtSWyQKj8csQsR7VuEG4aRb1ClJc4+iRk9S+Pa2JGgg="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/bird.tga",
+      "to": "/src/floppybird/data/rgb/bird.tga",
+      "integrity": "sha256-3EV7ll0cii6IXeSojzPHPDrybl+cyLMrGarbEkl8Jas="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/bush.tga",
+      "to": "/src/floppybird/data/rgb/bush.tga",
+      "integrity": "sha256-vSr4nFp5MSPhv6MPDVz+V3ucVrF3RyRgJ+M0hyYzd1Y="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/cloud.tga",
+      "to": "/src/floppybird/data/rgb/cloud.tga",
+      "integrity": "sha256-w1TTn2RDMoLKfOKSFpvKJL1xbAfpi7bPeOBG3ysQCSM="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/flats.tga",
+      "to": "/src/floppybird/data/rgb/flats.tga",
+      "integrity": "sha256-phKLzw5zKuXnXxkd6aSimwucg0K2M1wqgbGOUaXThQU="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/font.tga",
+      "to": "/src/floppybird/data/rgb/font.tga",
+      "integrity": "sha256-I/RQoaSOzUaWOVSvNSY0a0Xey4QKrpqwLHvniqvJuME="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/font_old.tga",
+      "to": "/src/floppybird/data/rgb/font_old.tga",
+      "integrity": "sha256-/O0AUvHiv3GZgPpsysk9FewuQwuWtMUmVVaHN5VrxGc="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/grass.tga",
+      "to": "/src/floppybird/data/rgb/grass.tga",
+      "integrity": "sha256-deXMEzs0cwjThHXBIxvuswDlRL4K7a2uwiT8gmTM4ks="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/logo.tga",
+      "to": "/src/floppybird/data/rgb/logo.tga",
+      "integrity": "sha256-UtXrm12VGcmPYuhJ5ndHU8YeG1dDoYm5OmSiZHnYnQM="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/pipe.tga",
+      "to": "/src/floppybird/data/rgb/pipe.tga",
+      "integrity": "sha256-67vgR6z3Q1O+g9v9AfvRFnfWm1vKlissEh/wc+mpe5Y="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/data/rgb/pipe_top.tga",
+      "to": "/src/floppybird/data/rgb/pipe_top.tga",
+      "integrity": "sha256-ru8RdTCsLRv85lRU9raF0xWzDKDgfLdJOEDvwIojEu4="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/boot.asm",
+      "to": "/src/floppybird/src/boot.asm",
+      "integrity": "sha256-qfZ2rRmru2S2EcuMQQu38VnVgd6Rzw9ChO1ewZumu+k="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/background.asm",
+      "to": "/src/floppybird/src/game/background.asm",
+      "integrity": "sha256-Z74Tj0o7zSatNDIejSWOdm0/98tITJrhVZrrcGR/OWM="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/bird.asm",
+      "to": "/src/floppybird/src/game/bird.asm",
+      "integrity": "sha256-AaXElYBjsujwMTRNKtpiP0e+koWLbHxEce9IBpTqNqo="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/bushes.asm",
+      "to": "/src/floppybird/src/game/bushes.asm",
+      "integrity": "sha256-8iXP5SJZDpdzkevW+STyedztEM3zGZtLJCBSg2WG3vk="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/clouds.asm",
+      "to": "/src/floppybird/src/game/clouds.asm",
+      "integrity": "sha256-eda54P/aDZUfEHphXP7g+Sp65FICygSBwXAVen1HUoU="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/data.asm",
+      "to": "/src/floppybird/src/game/data.asm",
+      "integrity": "sha256-pWKOvQ0YiBRFS+JtBfAhB0LY6FBFn0bosfKM5i5+CNw="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/flats.asm",
+      "to": "/src/floppybird/src/game/flats.asm",
+      "integrity": "sha256-VEdxgA902Tj69wwNpw2NIyXntUe2KEJpcfyoWeGxOBY="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/ground.asm",
+      "to": "/src/floppybird/src/game/ground.asm",
+      "integrity": "sha256-Wvein4wvRhgROHqW2y7CcTX5PjSW+afofdKn7GVraqU="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/pipes.asm",
+      "to": "/src/floppybird/src/game/pipes.asm",
+      "integrity": "sha256-BkClyVFnoozb7YYyUVrVPgOwgMIFbeT7UXbuxWhgJDw="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/game/score.asm",
+      "to": "/src/floppybird/src/game/score.asm",
+      "integrity": "sha256-KzmGVP3xmwit9KVnSQ7sDyHGA6icHujAS3keVA/isV8="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/main.asm",
+      "to": "/src/floppybird/src/main.asm",
+      "integrity": "sha256-tHePWQDj5xGJqzZ/l1TkV6JBeUsNAvW24oNh9tX+ntw="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/sys/rnd.asm",
+      "to": "/src/floppybird/src/sys/rnd.asm",
+      "integrity": "sha256-X/0h3THuavZQvqCeglAvystuOzPWRJoAzBP3h+/aegA="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/sys/snd.asm",
+      "to": "/src/floppybird/src/sys/snd.asm",
+      "integrity": "sha256-kzZY9Cp1yk3L+r11tOkVHOlBBQ0bVPNPPkmDxkX4RSA="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/sys/tmr.asm",
+      "to": "/src/floppybird/src/sys/tmr.asm",
+      "integrity": "sha256-cU4XGnjocSSlyoIM4TS8AagdudybNWZtgw/mc5JSyEQ="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/sys/txt.asm",
+      "to": "/src/floppybird/src/sys/txt.asm",
+      "integrity": "sha256-6NRrTG//u1OMryk3iNvfMvHrmyQguWTGiZccH7ezsX8="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/src/sys/vga.asm",
+      "to": "/src/floppybird/src/sys/vga.asm",
+      "integrity": "sha256-MJODe7rfPXvODVCOxVmdkeKS+4Ns0cTRbbDsyf+jQdA="
+    },
+    {
+      "run": "mkdir -p /out && cd /src/floppybird && nasm -isrc/ -f bin -o /out/floppybird.bin src/boot.asm && dd bs=512 count=2880 if=/dev/zero of=/out/floppybird.img 2>/dev/null && dd conv=notrunc if=/out/floppybird.bin of=/out/floppybird.img 2>/dev/null"
+    }
+  ],
   "boot": {
-    "floppy": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/build/iso/floppybird.img",
+    "floppy": "build:/out/floppybird.img",
     "integrity": "sha256-XbG0aeJentp7jA9mbWtlW6sIPIVhipRT7nLxIBzKhA8="
   },
   "output": "window",
   "thumb": "oasis/thumbs/pc-floppybird.png",
   "licenseName": "MIT",
-  "notes": "Flappy Bird as a bootable floppy, in 16-bit real mode. Space flaps. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (icebreaker/floppybird), the 1.44 MB floppy it builds.",
+  "notes": "Flappy Bird on a bootable floppy, in 16-bit real mode: Space flaps. Its author's source and pictures, fetched from his repository (icebreaker/floppybird) and assembled in the page by Debian's nasm 2.16 on MIRAGE-LINUX, padded to a 1.44 MB floppy as his Makefile does, then booted by MIRAGE's BIOS: byte for byte the floppybird.img he publishes, checked by its sha256 (nasm 3.01 orders two prefixes of one instruction the other way).",
   "tags": [
     "boot sector",
     "bootable",
