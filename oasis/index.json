@@ -108,6 +108,20 @@
     ]
   },
   {
+    "name": "linux/craft:prism",
+    "title": "Craft (Michael Fogleman, 2013-2021), a Minecraft clone compiled by PRISM from its source",
+    "world": "linux",
+    "year": 2021,
+    "author": "Michael Fogleman; compiled by PRISM",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "GLFW",
+      "PRISM"
+    ]
+  },
+  {
     "name": "linux/debian-bookworm",
     "title": "Debian 12 (bookworm), i386, from Docker's image",
     "world": "linux",
@@ -370,6 +384,14 @@
       "bash",
       "SVGAlib"
     ]
+  },
+  {
+    "name": "linux/moon-buggy",
+    "title": "Moon-Buggy — drive across the moon, jumping its craters (Debian's, in a terminal)",
+    "world": "linux",
+    "year": 1998,
+    "author": "Jochen Voss; the Debian project",
+    "output": "window"
   },
   {
     "name": "linux/neverball:prism",
