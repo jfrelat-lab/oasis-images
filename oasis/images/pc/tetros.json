@@ -1,0 +1,20 @@
+{
+  "oasis": 1,
+  "title": "TetrOS — Tetris in a 512-byte boot sector",
+  "year": 2016,
+  "author": "Daniel Etzold",
+  "world": "pc",
+  "boot": {
+    "floppy": "https://raw.githubusercontent.com/daniel-e/tetros/f0ebf20cd7bf81c8f7bbd3500892257057b0cee4/tetros.img",
+    "integrity": "sha256-+5wj4f++Je414t1aT2DH55cQ0DGf+oPaif4N2KefKTw="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-tetros.png",
+  "licenseName": "MIT",
+  "notes": "Tetris in a 512-byte boot sector. Arrow keys move, Up rotates. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (daniel-e/tetros), the tetros.img it publishes.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "game"
+  ]
+}

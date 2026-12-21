@@ -1,0 +1,20 @@
+{
+  "oasis": 1,
+  "title": "Floppy Bird — Flappy Bird on a bootable floppy, in 16-bit real mode",
+  "year": 2014,
+  "author": "Mihail Szabolcs",
+  "world": "pc",
+  "boot": {
+    "floppy": "https://raw.githubusercontent.com/icebreaker/floppybird/5c8f3d1fd6e5d8243240d49428bfad36ba95b909/build/iso/floppybird.img",
+    "integrity": "sha256-XbG0aeJentp7jA9mbWtlW6sIPIVhipRT7nLxIBzKhA8="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-floppybird.png",
+  "licenseName": "MIT",
+  "notes": "Flappy Bird as a bootable floppy, in 16-bit real mode. Space flaps. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (icebreaker/floppybird), the 1.44 MB floppy it builds.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "game"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "oasis": 1,
+  "title": "SectorLISP — a LISP with a garbage collector in a boot sector",
+  "year": 2021,
+  "author": "Justine Tunney, Alain Greppin",
+  "world": "pc",
+  "boot": {
+    "floppy": "https://raw.githubusercontent.com/jart/sectorlisp/162c845c1dc3d0ac445951b6ef5af9f660682143/bin/sectorlisp.bin",
+    "integrity": "sha256-DWrRY+d+id59DMLqqVE2VFuyhyQWXGD3EwWoEzXq2VM="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-sectorlisp.png",
+  "licenseName": "ISC",
+  "notes": "A LISP with a garbage collector in a boot sector. Try: (CONS (QUOTE A) (QUOTE B)) Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its authors' repository (jart/sectorlisp), the bin/sectorlisp.bin it publishes.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "language"
+  ]
+}

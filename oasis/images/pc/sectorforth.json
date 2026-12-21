@@ -1,0 +1,20 @@
+{
+  "oasis": 1,
+  "title": "sectorforth — a 16-bit Forth in 512 bytes",
+  "year": 2020,
+  "author": "Cesar Blum",
+  "world": "pc",
+  "boot": {
+    "floppy": "https://github.com/jfrelat-lab/mirage-sources/releases/download/sectorforth-32031ac/sectorforth.img",
+    "integrity": "sha256-0+sYlFEIFWbxB023h8TfR+J5qT5oHYBkvmunDa3RAzI="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-sectorforth.png",
+  "licenseName": "MIT",
+  "notes": "A 16-bit Forth in 512 bytes: eight primitives (@ ! sp@ rp@ 0= + nand exit), and you define the rest. Try: : dup sp@ @ ; Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from assembled with nasm from its author's source (cesarblum/sectorforth, which publishes no binary), published with that source in jfrelat-lab/mirage-sources.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "language"
+  ]
+}

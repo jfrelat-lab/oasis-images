@@ -1,0 +1,21 @@
+{
+  "oasis": 1,
+  "title": "BootChess — chess against the computer in a 512-byte boot sector",
+  "year": 2015,
+  "author": "Olivier Poudade (Baudsurfer/RSi)",
+  "world": "pc",
+  "boot": {
+    "floppy": "http://olivier.poudade.free.fr/arc/BootChess.zip",
+    "integrity": "sha256-tfBBGNa3TDney4e5OUoKGPk6pCQ81Srfo0M7eHlKhPU=",
+    "member": "BootChess.img"
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-bootchess.png",
+  "licenseName": "WTFPL v2",
+  "notes": "Chess against the computer in a 512-byte boot sector. Type a move such as e2e4 and press Enter. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's own archive (olivier.poudade.free.fr, the download pouet.net gives), its BootChess.img: the 487-byte version without queening.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "game"
+  ]
+}

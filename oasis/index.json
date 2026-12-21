@@ -816,6 +816,62 @@
     "sound": true
   },
   {
+    "name": "pc/bootbasic",
+    "title": "bootBASIC — a BASIC interpreter in 512 bytes",
+    "world": "pc",
+    "year": 2019,
+    "author": "Oscar Toledo G.",
+    "thumb": "oasis/thumbs/pc-bootbasic.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "language"
+    ]
+  },
+  {
+    "name": "pc/bootchess",
+    "title": "BootChess — chess against the computer in a 512-byte boot sector",
+    "world": "pc",
+    "year": 2015,
+    "author": "Olivier Poudade (Baudsurfer/RSi)",
+    "thumb": "oasis/thumbs/pc-bootchess.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "game"
+    ]
+  },
+  {
+    "name": "pc/bootrogue",
+    "title": "bootRogue — a roguelike in 510 bytes",
+    "world": "pc",
+    "year": 2019,
+    "author": "Oscar Toledo G.",
+    "thumb": "oasis/thumbs/pc-bootrogue.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "game"
+    ]
+  },
+  {
+    "name": "pc/floppybird",
+    "title": "Floppy Bird — Flappy Bird on a bootable floppy, in 16-bit real mode",
+    "world": "pc",
+    "year": 2014,
+    "author": "Mihail Szabolcs",
+    "thumb": "oasis/thumbs/pc-floppybird.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "game"
+    ]
+  },
+  {
     "name": "pc/freedos-1.4",
     "title": "FreeDOS 1.4 — a whole DOS booted on MIRAGE's PC",
     "world": "pc",
@@ -855,6 +911,48 @@
       "operating system",
       "Linux",
       "bootable"
+    ]
+  },
+  {
+    "name": "pc/sectorforth",
+    "title": "sectorforth — a 16-bit Forth in 512 bytes",
+    "world": "pc",
+    "year": 2020,
+    "author": "Cesar Blum",
+    "thumb": "oasis/thumbs/pc-sectorforth.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "language"
+    ]
+  },
+  {
+    "name": "pc/sectorlisp",
+    "title": "SectorLISP — a LISP with a garbage collector in a boot sector",
+    "world": "pc",
+    "year": 2021,
+    "author": "Justine Tunney, Alain Greppin",
+    "thumb": "oasis/thumbs/pc-sectorlisp.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "language"
+    ]
+  },
+  {
+    "name": "pc/tetros",
+    "title": "TetrOS — Tetris in a 512-byte boot sector",
+    "world": "pc",
+    "year": 2016,
+    "author": "Daniel Etzold",
+    "thumb": "oasis/thumbs/pc-tetros.png",
+    "output": "window",
+    "tags": [
+      "boot sector",
+      "bootable",
+      "game"
     ]
   },
   {

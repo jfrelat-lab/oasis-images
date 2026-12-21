@@ -1,0 +1,20 @@
+{
+  "oasis": 1,
+  "title": "bootRogue — a roguelike in 510 bytes",
+  "year": 2019,
+  "author": "Oscar Toledo G.",
+  "world": "pc",
+  "boot": {
+    "floppy": "https://raw.githubusercontent.com/nanochess/bootRogue/5b275601b6e4ef89d3c5e8d9b8362fb2827e35de/rogue.img",
+    "integrity": "sha256-+i/k64fGy8Pja5aestyP8aza67v/db1ELkWy0aZJnD8="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-bootrogue.png",
+  "licenseName": "BSD-2-Clause",
+  "notes": "A roguelike in 510 bytes: random dungeons, monsters, the amulet. Arrow keys. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootRogue), the rogue.img it publishes.",
+  "tags": [
+    "boot sector",
+    "bootable",
+    "game"
+  ]
+}
