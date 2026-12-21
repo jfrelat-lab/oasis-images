@@ -4,14 +4,55 @@
   "year": 2016,
   "author": "Daniel Etzold",
   "world": "pc",
+  "build": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "links": {
+        "/lib": "usr/lib"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/nasm/nasm_3.01-1_i386.deb",
+      "integrity": "sha256-/NJVt+JzQVRyMLXluAIj+KB0ClLcefK/3pyThDzU0B4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "file": "https://raw.githubusercontent.com/daniel-e/tetros/f0ebf20cd7bf81c8f7bbd3500892257057b0cee4/tetros.asm",
+      "to": "/src/tetros.asm",
+      "integrity": "sha256-0MbFwlFn3dNclPvGMPZary8BSeo4znrNi3//asyRkBg="
+    },
+    {
+      "run": "mkdir -p /out && cd /src && nasm -f bin tetros.asm -o /out/tetros.img"
+    }
+  ],
   "boot": {
-    "floppy": "https://raw.githubusercontent.com/daniel-e/tetros/f0ebf20cd7bf81c8f7bbd3500892257057b0cee4/tetros.img",
+    "floppy": "build:/out/tetros.img",
     "integrity": "sha256-+5wj4f++Je414t1aT2DH55cQ0DGf+oPaif4N2KefKTw="
   },
   "output": "window",
   "thumb": "oasis/thumbs/pc-tetros.png",
   "licenseName": "MIT",
-  "notes": "Tetris in a 512-byte boot sector. Arrow keys move, Up rotates. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (daniel-e/tetros), the tetros.img it publishes.",
+  "notes": "Tetris in a 512-byte boot sector. Arrow keys move, Up rotates. Its author's source, fetched from his repository (daniel-e/tetros) and assembled in the page by Debian's nasm 3.01 on MIRAGE-LINUX before the PC starts, then booted by MIRAGE's BIOS from a floppy: byte for byte the tetros.img he publishes, checked by its sha256.",
   "tags": [
     "boot sector",
     "bootable",

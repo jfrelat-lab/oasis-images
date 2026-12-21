@@ -14,7 +14,7 @@
   "output": "window",
   "thumb": "oasis/thumbs/pc-bootbasic.png",
   "licenseName": "BSD-2-Clause",
-  "notes": "A BASIC interpreter in 512 bytes. At start it types its author's own sample, Pascal's triangle, lists it and runs it for 10 rows; then it is yours: new, 10 print \"hello\", run. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootBASIC), the basic.img it publishes.",
+  "notes": "A BASIC interpreter in 512 bytes. At start it types its author's own sample, Pascal's triangle, lists it and runs it for 10 rows; then it is yours: new, 10 print \"hello\", run. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootBASIC), the basic.img it publishes (Debian's nasm 3.01, 2.16 and 2.15 encode one of its ADDs with a byte less: the author's own nasm was older, so its binary, not a rebuild).",
   "tags": [
     "boot sector",
     "bootable",

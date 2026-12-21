@@ -4,14 +4,55 @@
   "year": 2019,
   "author": "Oscar Toledo G.",
   "world": "pc",
+  "build": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "links": {
+        "/lib": "usr/lib"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/nasm/nasm_3.01-1_i386.deb",
+      "integrity": "sha256-/NJVt+JzQVRyMLXluAIj+KB0ClLcefK/3pyThDzU0B4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "file": "https://raw.githubusercontent.com/nanochess/bootRogue/5b275601b6e4ef89d3c5e8d9b8362fb2827e35de/rogue.asm",
+      "to": "/src/rogue.asm",
+      "integrity": "sha256-tcVH/TkXXnIfG4lLzX4ZYXIss4cNM56UaM+7RaAaEMU="
+    },
+    {
+      "run": "mkdir -p /out && nasm -f bin -o /out/rogue.img /src/rogue.asm"
+    }
+  ],
   "boot": {
-    "floppy": "https://raw.githubusercontent.com/nanochess/bootRogue/5b275601b6e4ef89d3c5e8d9b8362fb2827e35de/rogue.img",
+    "floppy": "build:/out/rogue.img",
     "integrity": "sha256-+i/k64fGy8Pja5aestyP8aza67v/db1ELkWy0aZJnD8="
   },
   "output": "window",
   "thumb": "oasis/thumbs/pc-bootrogue.png",
   "licenseName": "BSD-2-Clause",
-  "notes": "A roguelike in 510 bytes: random dungeons, monsters, the amulet. Arrow keys. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootRogue), the rogue.img it publishes.",
+  "notes": "A roguelike in 510 bytes: random dungeons, monsters, the amulet. Arrow keys. Its author's source, fetched from his repository (nanochess/bootRogue) and assembled in the page by Debian's nasm 3.01 on MIRAGE-LINUX before the PC starts, then booted by MIRAGE's BIOS from a floppy: byte for byte the rogue.img he publishes, checked by its sha256.",
   "tags": [
     "boot sector",
     "bootable",
