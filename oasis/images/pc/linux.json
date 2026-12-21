@@ -9,8 +9,8 @@
     "mem": 64
   },
   "boot": {
-    "kernel": "https://github.com/jfrelat-lab/mirage-sources/releases/download/linux-6.12.120-r2/bzImage",
-    "integrity": "sha256-WelXv6sPcFSkmp+ku4c958LR+92INqnCO13Cwf5qBCE=",
+    "kernel": "https://github.com/jfrelat-lab/mirage-sources/releases/download/linux-6.12.120-r3/bzImage",
+    "integrity": "sha256-cAkx/jIWH9GmvJQg03Q1LP8lxIrHP7WcBkB0zqU4Pro=",
     "cmdline": "pata_legacy.probe_mask=1"
   },
   "entry": {
@@ -19,7 +19,7 @@
   "output": "window",
   "thumb": "oasis/thumbs/pc-linux.png",
   "licenseName": "GPL-2.0 (Linux, BusyBox); the bzImage's release holds their sources and its build scripts",
-  "notes": "Linux 6.12.120 for i686 with BusyBox 1.36.1 built in as its initramfs, one 3 MB bzImage, started by MIRAGE's BIOS through Linux's own boot protocol, as a boot loader does: no disk to boot from, no HLE. The base of the PC world's Linux images: one that says \"from\": \"pc/linux\" gets its layers as the PC's hard disk, mounted on /mnt, where the shell starts. The bzImage is published with its sources (jfrelat-lab/mirage-sources, release linux-6.12.120-r2).",
+  "notes": "Linux 6.12.120 for i686 with BusyBox 1.36.1 built in as its initramfs, one 3 MB bzImage, started by MIRAGE's BIOS through Linux's own boot protocol, as a boot loader does: no disk to boot from, no HLE. The base of the PC world's Linux images: one that says \"from\": \"pc/linux\" gets its layers as the PC's hard disk, mounted on /mnt, where the shell starts. The bzImage is published with its sources (jfrelat-lab/mirage-sources, release linux-6.12.120-r3).",
   "tags": [
     "operating system",
     "Linux",

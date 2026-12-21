@@ -1,0 +1,76 @@
+{
+  "oasis": 1,
+  "title": "Moon-Buggy on MIRAGE Linux — Debian's package on a real Linux kernel",
+  "year": 1998,
+  "author": "Jochen Voss; the Debian project; the Linux kernel and BusyBox projects",
+  "world": "pc",
+  "from": "pc/linux",
+  "layers": [
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/libtinfo6_6.5%2B20250216-2_i386.deb",
+      "integrity": "sha256-NIirCAwHBWst3vgfPXX6xzWOv9Y6wEoiT6h1cRUvObc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/libncurses6_6.5%2B20250216-2_i386.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-x9NqAyTc0GEn2Ocw6cIZxZUN75NdoONi/SUGobkr2lU="
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses-base_6.5%2B20250216-2_all.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-GQ53UmCjiXPEFaNq6Z8zrRs36mypmSnXxdU4Q/wj6RQ="
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/m/moon-buggy/moon-buggy_1.0.51-17_i386.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-9qgILJHnPB5a9Q8vCKKfokCsco0Z3axlKZuxWO/tf5k="
+    }
+  ],
+  "entry": {
+    "run": "TERM=linux TERMINFO=/mnt/usr/share/terminfo /mnt/usr/lib/i386-linux-gnu/ld-linux.so.2 --library-path /mnt/usr/lib/i386-linux-gnu /mnt/usr/games/moon-buggy"
+  },
+  "output": "window",
+  "notes": "The same Debian packages as linux/moon-buggy, but on MIRAGE's own small Linux booted on the PC: a real kernel, its tty and its ELF loader. The packages are on the PC's hard disk (FAT: a library's link is a copy of it), on /mnt; glibc's ld.so starts the game from there. Space jumps, Enter fires, q quits.",
+  "tags": [
+    "game",
+    "Linux",
+    "bootable"
+  ]
+}

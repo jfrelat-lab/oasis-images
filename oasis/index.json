@@ -936,6 +936,19 @@
     ]
   },
   {
+    "name": "pc/moon-buggy",
+    "title": "Moon-Buggy on MIRAGE Linux — Debian's package on a real Linux kernel",
+    "world": "pc",
+    "year": 1998,
+    "author": "Jochen Voss; the Debian project; the Linux kernel and BusyBox projects",
+    "output": "window",
+    "tags": [
+      "game",
+      "Linux",
+      "bootable"
+    ]
+  },
+  {
     "name": "pc/sectorforth",
     "title": "sectorforth — a 16-bit Forth in 512 bytes",
     "world": "pc",
