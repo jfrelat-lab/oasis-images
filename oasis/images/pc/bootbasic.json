@@ -8,10 +8,13 @@
     "floppy": "https://raw.githubusercontent.com/nanochess/bootBASIC/146dc6c0966d2610b6e65fe719c9d4773161ff37/basic.img",
     "integrity": "sha256-ZPz/fizfzT4s04Onff7Ef7bQs/YqAEE33ToHYgt4cCc="
   },
+  "entry": {
+    "keys": "10 input n\n20 i=1\n30 c=1\n40 j=0\n50 t=n-i\n60 if j-t goto 80\n70 goto 110\n80 print \" \";\n90 j=j+1\n100 goto 50\n110 k=1\n120 if k-i-1 goto 140\n130 goto 190\n140 print c;\n150 c=c*(i-k)/k\n160 print \" \";\n170 k=k+1\n180 goto 120\n190 print\n200 i=i+1\n210 if i-n-1 goto 30\nlist\nrun\n10"
+  },
   "output": "window",
   "thumb": "oasis/thumbs/pc-bootbasic.png",
   "licenseName": "BSD-2-Clause",
-  "notes": "A BASIC interpreter in 512 bytes. Try: 10 print \"hello\" then run. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootBASIC), the basic.img it publishes.",
+  "notes": "A BASIC interpreter in 512 bytes. At start it types its author's own sample, Pascal's triangle, lists it and runs it for 10 rows; then it is yours: new, 10 print \"hello\", run. Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from its author's repository (nanochess/bootBASIC), the basic.img it publishes.",
   "tags": [
     "boot sector",
     "bootable",

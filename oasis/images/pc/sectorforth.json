@@ -4,14 +4,86 @@
   "year": 2020,
   "author": "Cesar Blum",
   "world": "pc",
+  "build": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "links": {
+        "/lib": "usr/lib"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/nasm/nasm_3.01-1_i386.deb",
+      "integrity": "sha256-/NJVt+JzQVRyMLXluAIj+KB0ClLcefK/3pyThDzU0B4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/sectorforth.asm",
+      "to": "/src/sectorforth.asm",
+      "integrity": "sha256-hYZF91z1nnAq42WX0RQQF9IeWFVSoslxrv9eiUii3lI="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/examples/01-helloworld.f",
+      "to": "/src/examples/01-helloworld.f",
+      "integrity": "sha256-Xdwc++MVxutXaIhId9aNTS/xYHa+CqqM1ER37Y4j1SY="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/examples/02-quine.f",
+      "to": "/src/examples/02-quine.f",
+      "integrity": "sha256-Z1iD8L7TwQV7eEYZuOQ2cr3AhQFg/we9pCSy7Jqhsu4="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/examples/03-variables.f",
+      "to": "/src/examples/03-variables.f",
+      "integrity": "sha256-RQMrjmUR23rEqq8+kH8zFEwGQ7fYX6f3bG/LWNWhAEc="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/examples/04-debugstack.f",
+      "to": "/src/examples/04-debugstack.f",
+      "integrity": "sha256-Z1caOzH74QtVzVc5RrZ8uxMPWACP9comoivsJdn9T/E="
+    },
+    {
+      "file": "https://raw.githubusercontent.com/cesarblum/sectorforth/32031ac6e77e30817c2f65ba11b1ccda07d564f9/examples/05-fizzbuzz.f",
+      "to": "/src/examples/05-fizzbuzz.f",
+      "integrity": "sha256-11bZUBNLnqIcJbCBsjDdBGHzCuNhUADRdoBUPgsFYJU="
+    },
+    {
+      "run": "mkdir -p /out && nasm -f bin -o /out/sectorforth.img /src/sectorforth.asm"
+    },
+    {
+      "run": "cat /src/examples/*.f | sed -E -e 's/(^|[[:space:]])\\\\([[:space:]].*)?$//' -e 's/(^|[[:space:]])\\( [^)]*\\)/\\1/g' -e 's/[[:space:]]+$//' -e '/^$/d' -e '/^    0 state !$/a ;' > /out/demo.f && echo '10 10 + fizzbuzz' >> /out/demo.f"
+    }
+  ],
   "boot": {
-    "floppy": "https://github.com/jfrelat-lab/mirage-sources/releases/download/sectorforth-32031ac/sectorforth.img",
+    "floppy": "build:/out/sectorforth.img",
     "integrity": "sha256-0+sYlFEIFWbxB023h8TfR+J5qT5oHYBkvmunDa3RAzI="
+  },
+  "entry": {
+    "keysFile": "build:/out/demo.f"
   },
   "output": "window",
   "thumb": "oasis/thumbs/pc-sectorforth.png",
   "licenseName": "MIT",
-  "notes": "A 16-bit Forth in 512 bytes: eight primitives (@ ! sp@ rp@ 0= + nand exit), and you define the rest. Try: : dup sp@ @ ; Booted by MIRAGE's BIOS from a floppy, as a PC boots it; the disk comes from assembled with nasm from its author's source (cesarblum/sectorforth, which publishes no binary), published with that source in jfrelat-lab/mirage-sources.",
+  "notes": "A 16-bit Forth in 512 bytes: eight primitives (@ ! sp@ rp@ 0= + nand exit), and you define the rest. Its author publishes the source only: the page fetches it from his repository and assembles it with Debian's nasm 3.01 (run on MIRAGE-LINUX, before the PC starts; nasm 2.16 encodes XCHG SP,BP the other way), then boots the boot sector it made, checked against the sha256 of the one v86 has served since 2020, byte for byte the same. Then it types its author's five examples, which build numbers, if, loops, strings, variables and . out of those eight words, and end in FizzBuzz (their comments taken out: sectorforth reads none; create given the ; it lacked).",
   "tags": [
     "boot sector",
     "bootable",
