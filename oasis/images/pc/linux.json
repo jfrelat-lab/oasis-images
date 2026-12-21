@@ -1,0 +1,28 @@
+{
+  "oasis": 1,
+  "title": "MIRAGE Linux 6.12 — a small 32-bit Linux booted on MIRAGE's PC",
+  "year": 2026,
+  "author": "The Linux kernel and BusyBox projects; built by MIRAGE",
+  "world": "pc",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "boot": {
+    "kernel": "https://github.com/jfrelat-lab/mirage-sources/releases/download/linux-6.12.120/bzImage",
+    "integrity": "sha256-jeNC75eUOWEa5BXYVgcnhQO2Yr4m8eki2f2p1FH3/RE=",
+    "cmdline": "pata_legacy.probe_mask=1"
+  },
+  "entry": {
+    "run": "uname -a"
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-linux.png",
+  "licenseName": "GPL-2.0 (Linux, BusyBox); the bzImage's release holds their sources and its build scripts",
+  "notes": "Linux 6.12.120 for i686 with BusyBox 1.36.1 built in as its initramfs, one 3 MB bzImage, started by MIRAGE's BIOS through Linux's own boot protocol, as a boot loader does: no disk to boot from, no HLE. The base of the PC world's Linux images: one that says \"from\": \"pc/linux\" gets its layers as the PC's hard disk, mounted on /mnt, where the shell starts. The bzImage is published with its sources (jfrelat-lab/mirage-sources, release linux-6.12.120).",
+  "tags": [
+    "operating system",
+    "Linux",
+    "bootable"
+  ]
+}

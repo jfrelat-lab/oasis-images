@@ -844,6 +844,20 @@
     ]
   },
   {
+    "name": "pc/linux",
+    "title": "MIRAGE Linux 6.12 — a small 32-bit Linux booted on MIRAGE's PC",
+    "world": "pc",
+    "year": 2026,
+    "author": "The Linux kernel and BusyBox projects; built by MIRAGE",
+    "thumb": "oasis/thumbs/pc-linux.png",
+    "output": "window",
+    "tags": [
+      "operating system",
+      "Linux",
+      "bootable"
+    ]
+  },
+  {
     "name": "win32/absoluteterritory-2017",
     "title": "Absolute Territory — Prismbeings, 4K for Windows",
     "world": "win32",
