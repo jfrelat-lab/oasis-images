@@ -297,6 +297,21 @@
     ]
   },
   {
+    "name": "linux/frozen-bubble",
+    "title": "Frozen Bubble 2 — shoot coloured bubbles, Debian's Perl and SDL game",
+    "world": "linux",
+    "year": 2010,
+    "author": "Guillaume Cottenceau, Amaury Amblard-Ladurantie, Matthias Le Bidan, Alexis Younes; the Debian project",
+    "thumb": "oasis/thumbs/linux-frozen-bubble.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "SDL",
+      "Perl"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/glquake-1997",
     "title": "GLQuake 0.97 for Linux (id Software, November 1997) — its 3dfx OpenGL, drawn by WebGL",
     "world": "linux",
@@ -974,6 +989,20 @@
       "game",
       "Linux",
       "bootable"
+    ]
+  },
+  {
+    "name": "pc/oberon",
+    "title": "ETH Oberon — Niklaus Wirth's system, where every text is a command",
+    "world": "pc",
+    "year": 2003,
+    "author": "Niklaus Wirth, Jürg Gutknecht, Pieter Muller and others, ETH Zürich",
+    "thumb": "oasis/thumbs/pc-oberon.png",
+    "output": "window",
+    "tags": [
+      "operating system",
+      "bootable",
+      "programming"
     ]
   },
   {

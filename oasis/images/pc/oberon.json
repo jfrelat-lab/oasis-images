@@ -1,0 +1,24 @@
+{
+  "oasis": 1,
+  "title": "ETH Oberon — Niklaus Wirth's system, where every text is a command",
+  "year": 2003,
+  "author": "Niklaus Wirth, Jürg Gutknecht, Pieter Muller and others, ETH Zürich",
+  "world": "pc",
+  "machine": {
+    "cpu": "686",
+    "mem": 64
+  },
+  "boot": {
+    "hdd": "https://i.copy.sh/oberon.img",
+    "integrity": "sha256-69WCXQE8HDQsj0i0nVoz8+9Hfxd3w2K8Dl2Rt1/9EZY="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-oberon.png",
+  "licenseName": "ETH Oberon License (BSD style)",
+  "notes": "The hard disk of v86's catalogue, booted from v86's own image host: Native Oberon for the PC, its compiler, editor and window system in one language, at 1280x1024. A middle click on a command written in any window, such as System.Directory *.Mod, runs it.",
+  "tags": [
+    "operating system",
+    "bootable",
+    "programming"
+  ]
+}

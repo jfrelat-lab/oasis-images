@@ -1,0 +1,1276 @@
+{
+  "oasis": 1,
+  "title": "Frozen Bubble 2 — shoot coloured bubbles, Debian's Perl and SDL game",
+  "year": 2010,
+  "author": "Guillaume Cottenceau, Amaury Amblard-Ladurantie, Matthias Le Bidan, Alexis Younes; the Debian project",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 256,
+    "hle": [
+      "sdl12",
+      "sdl2"
+    ]
+  },
+  "layers": [
+    {
+      "links": {
+        "/lib": "usr/lib",
+        "/bin": "usr/bin",
+        "/sbin": "usr/sbin"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/frozen-bubble/frozen-bubble_2.212-13%2Bb1_i386.deb",
+      "integrity": "sha256-s+PauJJZt+LeLVxtFsUAZHAnkl2nKIXvM4iPnPykuyI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/d/dash/dash_0.5.12-12_i386.deb",
+      "integrity": "sha256-x7jN+bANZCa4mu4frEgs1t11o+E9uoHURbFQXfv8x4Y=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/perl/perl_5.40.1-6%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-d4shJyP05xFewFkjLg3WFGXXmPwufn8C0IsiCzv7fOc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glib2.0/libglib2.0-0t64_2.84.4-3~deb13u5_i386.deb",
+      "integrity": "sha256-53PpyU88gz/6df6FMcsWyOn0cXzHYgG63/60XBtL9Ww=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sdl-mixer1.2/libsdl-mixer1.2_1.2.12-19%2Bb1_i386.deb",
+      "integrity": "sha256-61vm5sGoip/LOnD4noIzKQrkT6eUlfcX1XNN7MIDgs8=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/frozen-bubble/frozen-bubble-data_2.212-13_all.deb",
+      "integrity": "sha256-7vaJ5NFSl8pFwyYU4PDvM47zC+3JpD3jBzfZ7lKTyqk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/liba/libalien-sdl-perl/libalien-sdl-perl_1.446-4_all.deb",
+      "integrity": "sha256-VZqjYNaAe8QWgERPP2dpyrRB7xtq4A4en5Uwjnzd+mQ=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libc/libcompress-bzip2-perl/libcompress-bzip2-perl_2.28-1%2Bb6_i386.deb",
+      "integrity": "sha256-nDLwS7VYJ77rzwIaD6+/fZ/br33yXMt1DxDsP5iNNlc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libl/liblocale-gettext-perl/liblocale-gettext-perl_1.07-7%2Bb1_i386.deb",
+      "integrity": "sha256-xHj/DnUEah+KUYG2+31c4SPn4OHMU05+SY+qe0+KLQU=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libs/libsdl-perl/libsdl-perl_2.548-5%2Bb1_i386.deb",
+      "integrity": "sha256-xC80ntPkJx3WFuiEYMuO6imcMoIedqgMTKpagpu185Q=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/perl/perl-base_5.40.1-6%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-uWsybc7NVmtWHhgKS9o0xSk5pYB8X9QeOTteoqhHKDY=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/perl/perl-modules-5.40_5.40.1-6%2Bdeb13u1_all.deb",
+      "integrity": "sha256-TEbN2PMTWqHJXwfoF/jl2b5ZBodEGsHCfjqMSUAPNc4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/perl/libperl5.40_5.40.1-6%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-L7LCn/gdWEJqLpZU3e4VOY69amJMaqjSe944iqJcZ98=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_i386.deb",
+      "integrity": "sha256-pMcf2FbSpIp1BaCHtBhuPMoj+UYDwF4/t8eZsn5y92E=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libatomic1_14.2.0-19_i386.deb",
+      "integrity": "sha256-mblzg/e4x2jgS1vtg7OFTFpNnq7SVYYyUI/ejvLseQY=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libf/libffi/libffi8_3.4.8-2_i386.deb",
+      "integrity": "sha256-i6/vs4wyDKJ3lgcMiBWVzgTZAMO1NKwUKklNrx/h2xM=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/u/util-linux/libmount1_2.41.5-0%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-2T4wFNKvFHtKXmMkzijdg/EtA3XHOYxtX54YXrYwRXc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pcre2/libpcre2-8-0_10.46-1~deb13u3_i386.deb",
+      "integrity": "sha256-eoAnm6uAdIjdDvY+BosTbLhivL2nP4U0Uf0uZeRD684=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libs/libselinux/libselinux1_3.8.1-1_i386.deb",
+      "integrity": "sha256-nVYo7/8iigCoBGOECePCZa2lz1zMbrJc83hlF5yUX3Q=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.3.dfsg%2Breally1.3.1-1%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-r65+E5k7RBvO33exSX2BSD7QzsKcLtkKu8A6Ru25N1Q=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/flac/libflac14_1.5.0%2Bds-2_i386.deb",
+      "integrity": "sha256-qDv7eFz33RyZ0i8+H2LW+rpamCvxNGG/MbztTCMFq6U=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fluidsynth/libfluidsynth3_2.4.4%2Bdfsg-1%2Bdeb13u3_i386.deb",
+      "integrity": "sha256-WY+MWv8yW0hp3067fN59uRC6MIaN+SrmMBC5pY+mId8=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libm/libmad/libmad0_0.15.1b-11%2Bb1_i386.deb",
+      "integrity": "sha256-0/da/v6wIukx/IcIsJQM3JzAnRSk6IpIoit/NpAw1wI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libm/libmikmod/libmikmod3_3.3.13-1_i386.deb",
+      "integrity": "sha256-J9WDkEwlhi1rzIXl4hi7L4ygcRcZFHHkQmxlr3egmTk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbisfile3_1.3.7-3_i386.deb",
+      "integrity": "sha256-WV30dlpSOMghNHA1ldkhswpqZuIsUVvQKxKy3vnM6sw=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libc/libcapture-tiny-perl/libcapture-tiny-perl_0.50-1_all.deb",
+      "integrity": "sha256-WR9EdfdSOxTnnmhsNypQvPccUmLOUfCxsxvuEPBFXYw=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libf/libfile-sharedir-perl/libfile-sharedir-perl_1.118-3_all.deb",
+      "integrity": "sha256-fluBfc8/F47d80HBp8zcFD/zJWkdJWYSSPZ/ZDDNU+U=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libf/libfile-which-perl/libfile-which-perl_1.27-2_all.deb",
+      "integrity": "sha256-qwbQRKzUEhTzjzEL/sBVSL7mrn/Ml6OsaDuZMr0dSME=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/b/bzip2/libbz2-1.0_1.0.8-6_i386.deb",
+      "integrity": "sha256-wj3uRQ3O5XQTXL4ATUY74/QTzcAXsi2Cc8XOChin3hA=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sdlgfx/libsdl-gfx1.2-5_2.0.25-12%2Bb2_i386.deb",
+      "integrity": "sha256-WMa7OgoUxkEs0Al9Qvym8bFEJ6OjS7yQsy5zC9t+hz0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sdl-image1.2/libsdl-image1.2_1.2.12-14_i386.deb",
+      "integrity": "sha256-3BJjb9K4rbWSf08nItgrMe4dWi0AHiVa0cpAPdOyeWU=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sdlpango/libsdl-pango1_0.1.2-8%2Bb3_i386.deb",
+      "integrity": "sha256-qHBFgHziS7TsxwgSDb1D3Cux/THOX+A4JIYrPYR4vek=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sdl-ttf2.0/libsdl-ttf2.0-0_2.0.11-6%2Bb2_i386.deb",
+      "integrity": "sha256-FO14Noc4sBaSDXUXctBlp7Ls/qbz3wPuz+2yHqbXadY=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fonts-sil-gentium-basic/fonts-sil-gentium-basic_1.102-1.1_all.deb",
+      "integrity": "sha256-/el9CAtO1l41daQM08/q0yPOp/oQadgSvi1DocIIZq4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libt/libtie-simple-perl/libtie-simple-perl_1.04-4_all.deb",
+      "integrity": "sha256-r9oFVxOAJwXJUg2C4A2iaoa6wglG0iKcs6siR4nWPmo=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libxcrypt/libcrypt1_4.4.38-1_i386.deb",
+      "integrity": "sha256-+h/cTp7L7eT56ViCTTPy0ntoxkCEZEIrb7tpRCU0K5w=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/d/db5.3/libdb5.3t64_5.3.28%2Bdfsg2-9_i386.deb",
+      "integrity": "sha256-GgfMM6rEAmrJ8JZ4JbhtcjrQjPkWuW+jvaomVaQrQ+0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gdbm/libgdbm-compat4t64_1.24-2_i386.deb",
+      "integrity": "sha256-nZXWcYmr6PPByV+5kd4zLHRP/IQo5+a+yohb3pciGlQ=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gdbm/libgdbm6t64_1.24-2_i386.deb",
+      "integrity": "sha256-VY2hPGVdcAxvBGmLvWpkaAqMyLxnUWCE/ylTVvQe1wo=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/u/util-linux/libblkid1_2.41.5-0%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-VB8XLnem6BSK4BcffavRFUXPPcSjtT5NF4LJU4o4j5o=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libo/libogg/libogg0_1.3.5-3%2Bb2_i386.deb",
+      "integrity": "sha256-Tudr+9fJQIVxoNvishIj1LrHWY6TwtUILydSpZMy67w=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/a/alsa-lib/libasound2t64_1.2.14-1%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-jlxWaQl1kkdowyrRJgNOWIjeDfPWvs7XCdoIVm13NQ0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/d/dbus/libdbus-1-3_1.16.2-2_i386.deb",
+      "integrity": "sha256-KmSRpxJF6mhjtYc3Q+4/V7idybNphEGpRwS5NgBQZS4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgomp1_14.2.0-19_i386.deb",
+      "integrity": "sha256-QxBX6T/DAlVnswAGz01QlZeZVVdFTTHux1kDXEPqEps=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libi/libinstpatch/libinstpatch-1.0-2_1.1.6-1%2Bb2_i386.deb",
+      "integrity": "sha256-MaiYXzBZvBjfnYIm4ZRnftmtHBjVSBHRkdw27iEfvn4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/j/jackd2/libjack-jackd2-0_1.9.22~dfsg-4_i386.deb",
+      "integrity": "sha256-FzrGIIK4o/mdlAaeZ8i7n4UfL4WwOQ3CaEWXXUeIjY0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pipewire/libpipewire-0.3-0t64_1.4.2-1_i386.deb",
+      "integrity": "sha256-onTjE58j6IwieY7OeGYPhSChLgtbfgqrV7YuA7yMi9o=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pulseaudio/libpulse0_17.0%2Bdfsg1-2%2Bb1_i386.deb",
+      "integrity": "sha256-7HiH6+kQ6kb2wP2fgT4TOGCDYc5tUFgtfiR0/XU9WC4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/r/readline/libreadline8t64_8.2-6_i386.deb",
+      "integrity": "sha256-h/aO7q3eObySuv+ZKLjTkrSLA6RfgCcXPc/EZnDNGRI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libs/libsndfile/libsndfile1_1.2.2-2%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-AEZU1aeOtxBYaAcyL0EUTlTIyI6jNH8AfEtrDVmzfSE=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libstdc%2B%2B6_14.2.0-19_i386.deb",
+      "integrity": "sha256-tgICYLkql6wzrlinOxbzqzH+12Mum4YffNX8OT+s1u0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/o/openal-soft/libopenal1_1.24.2-1_i386.deb",
+      "integrity": "sha256-7x/6ux3yYkdvTB0gd0MKVgSOZpBLpq2KeMcx1LJ/TlQ=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis0a_1.3.7-3_i386.deb",
+      "integrity": "sha256-Mrbfd2tVBAlzksBARXKOiSDyj+5zoHSIReiYUsbTcsU=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libc/libclass-inspector-perl/libclass-inspector-perl_1.36-3_all.deb",
+      "integrity": "sha256-2STVkK/sncCQ9og4SQHeY4RThiWUsRCFc16gFljugzg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-4_i386.deb",
+      "integrity": "sha256-2Jf4zXx2uFFE1bL5+HmNvO2HZFOdXAcA82pDYR8JzKk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng16-16t64_1.6.48-1%2Bdeb13u6_i386.deb",
+      "integrity": "sha256-CH+Ssx+mxP8EflOclEo/l0MtFba45e9BJ6fhO3JkOEc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/t/tiff/libtiff6_4.7.0-3%2Bdeb13u3_i386.deb",
+      "integrity": "sha256-mjvN3B09Ke+IauF0VGroTo7UPw1dVRNex0Lncamavsw=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libw/libwebp/libwebp7_1.5.0-0.1_i386.deb",
+      "integrity": "sha256-ugjUxPjXgpoIG6xUjURqo3iNirOjLIrJABKibcEmtqk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pango1.0/libpango-1.0-0_1.56.3-1_i386.deb",
+      "integrity": "sha256-AmRjcYhF/fktTWnQs5wPuTM9cgvOAzCHos62RiMIl94=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pango1.0/libpangoft2-1.0-0_1.56.3-1_i386.deb",
+      "integrity": "sha256-Zsqq7EwZoSnoWbmDTOUEYQmbeSxA4bZjddvL4geRQSg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/freetype/libfreetype6_2.13.3%2Bdfsg-1%2Bdeb13u2_i386.deb",
+      "integrity": "sha256-Jx+NcPeEImXs0tW4g+2JonQbTGYOA356bCiNiK2Ao+A=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/a/alsa-lib/libasound2-data_1.2.14-1%2Bdeb13u1_all.deb",
+      "integrity": "sha256-BGiK/f83acD2hVQdrtey9vDLlGeZ3fHVhH3fEf4kVVk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/systemd/libsystemd0_257.13-1~deb13u1_i386.deb",
+      "integrity": "sha256-4DQlmCfhYsTAHvRBK8aixLTD4nRHZ+XAgzgTKg4s8K0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/o/opus/libopus0_1.5.2-2_i386.deb",
+      "integrity": "sha256-6sIWLsMUpG1bk/HXlDNozHcE7GJ2KcNCNh+4EBzGfbs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libs/libsamplerate/libsamplerate0_0.2.2-4%2Bb2_i386.deb",
+      "integrity": "sha256-R5zhT0qXi5vn1J8MPDNRNNcmV1/h9+lohCsuU7jN8xs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/p/pipewire/libspa-0.2-modules_1.4.2-1_i386.deb",
+      "integrity": "sha256-TgeaEu5xzF0zZvRB3zqOaasxj/AjkSQ1EGe22BVwjaM=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/liba/libasyncns/libasyncns0_0.8-6%2Bb5_i386.deb",
+      "integrity": "sha256-V1KNbLItvAB7pDKooylBRPyIFE60nGRcs6jmceNX9BI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libx11/libx11-6_1.8.12-1_i386.deb",
+      "integrity": "sha256-Ck7mf/+zKZlTqb0pjDPk9m0bfy8RLrg+syyOQ1GSd0E=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libx11/libx11-xcb1_1.8.12-1_i386.deb",
+      "integrity": "sha256-wXuhSloci1cz7vjrVOZA3yeBbV+mY2xRLXU3TKUwUCk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libxcb/libxcb1_1.17.0-2%2Bb1_i386.deb",
+      "integrity": "sha256-pMQhzyfvT2azL2UOOsi70SvI7Ci3Cjvl3MVtw0U+jT4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/r/readline/readline-common_8.2-6_all.deb",
+      "integrity": "sha256-936KoL8N5hjxHLCyFlik7WDxd9Y7PPJtf8Nwa20Oqqk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/libtinfo6_6.5%2B20250216-2_i386.deb",
+      "integrity": "sha256-NIirCAwHBWst3vgfPXX6xzWOv9Y6wEoiT6h1cRUvObc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/l/lame/libmp3lame0_3.100-6%2Bb3_i386.deb",
+      "integrity": "sha256-32jNGOL3R/4tk/dAstDfIG2oCtrJ//KiNG+qVpCmb8M=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/m/mpg123/libmpg123-0t64_1.32.10-1%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-QIA3a50+cw9QIFUiI1B+HJNparHXulbaKvzPl5eMcjg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbisenc2_1.3.7-3_i386.deb",
+      "integrity": "sha256-0VvZovk/B0Ld9TsqfPJQOMwqUv9TIyevR+qnejZgEL4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/o/openal-soft/libopenal-data_1.24.2-1_all.deb",
+      "integrity": "sha256-AD+yI/bM04etwoNXAhwkPGBFkYBq+4TcRukGuRHY3jg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libd/libdeflate/libdeflate0_1.23-2_i386.deb",
+      "integrity": "sha256-oY1ilTJNmOfiCdCMGPCkqlggO9JRmWybY4z3LUdCgNE=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/j/jbigkit/libjbig0_2.1-6.1%2Bb2_i386.deb",
+      "integrity": "sha256-UX+Ab+ADHulfREZI5boZsglxXjPEkM05nfzL2+u1wuA=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/l/lerc/liblerc4_4.0.0%2Bds-5_i386.deb",
+      "integrity": "sha256-3Vxy2OS2CYxtNDkj+ub6CGtWDnwbjo6PXotTfm3H6y4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/x/xz-utils/liblzma5_5.8.1-1%2Bdeb13u2_i386.deb",
+      "integrity": "sha256-03dZo4/ogUubLMXICDBkzSkP+qhUCJaGQ75bbxGQO5Y=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd1_1.5.7%2Bdfsg-1_i386.deb",
+      "integrity": "sha256-MF8KtfFlUsRJBrPz9umtPrM/b4V8M0f9872Yer1piak=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libw/libwebp/libsharpyuv0_1.5.0-0.1_i386.deb",
+      "integrity": "sha256-qAWM+WW9xtZrFOR2ma2dpXFAwQCKxHfNc9KoIGuhjoU=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fontconfig/fontconfig_2.15.0-2.3_i386.deb",
+      "integrity": "sha256-gFvzIuyOGCA7vl3Vv6XXZpS4vRjlyb7zt+JOVRx+DjA=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fribidi/libfribidi0_1.0.16-1_i386.deb",
+      "integrity": "sha256-Lc0HTWh1rcV9Te2/YdxrkZKaSvIG10ycbW45KHGE9pc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/h/harfbuzz/libharfbuzz0b_10.2.0-1%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-uaDxrsM1rHi5c1HSHGZo9E3Og1F+OJpuXkx6vymkt7o=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libt/libthai/libthai0_0.1.29-2%2Bb1_i386.deb",
+      "integrity": "sha256-RbM59L5x40o4UgMBPu8bOvW7vW1L0/TbgM+VsoX2ew4=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fontconfig/libfontconfig1_2.15.0-2.3_i386.deb",
+      "integrity": "sha256-0k+q7ik8j3b9aN6hgaySetj7jsGPzfflv2/oR2ePIns=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/b/brotli/libbrotli1_1.1.0-2%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-tobrI7VydmIqhRf3XjGkeeroLXNsrkSehzaV/zhQhhE=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libc/libcap2/libcap2_2.75-10%2Bdeb13u1%2Bb3_i386.deb",
+      "integrity": "sha256-Fc36bKlyx8geSODAMKKzrhassUbMpFZZv3KRn0r5Sus=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libe/libebur128/libebur128-1_1.2.6-1%2Bb2_i386.deb",
+      "integrity": "sha256-F7/WETy6sWO5r7wLN+ARoH4osYYPkWI7KSmKf4xkZfM=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fftw3/libfftw3-single3_3.3.10-2%2Bb1_i386.deb",
+      "integrity": "sha256-7yLB1wRSIJbpjZh9Y+kVb1sX4VuCxHqQB/b2o64r9zg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/l/lilv/liblilv-0-0_0.24.26-1_i386.deb",
+      "integrity": "sha256-GdNclyKrRGuXNLVvAyvajTrJR9F5HaEGHnbTEl5nf0I=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libm/libmysofa/libmysofa1_1.3.3%2Bdfsg-1_i386.deb",
+      "integrity": "sha256-wYfrWFAUnDDugZ7WIas7n2uTtbQ0X/Yn4Z9lZyPyRRA=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/systemd/libudev1_257.13-1~deb13u1_i386.deb",
+      "integrity": "sha256-ughbbpWHqeX1rsBirkk7NZAe4OB66+OuxCYcheh4EvY=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/w/webrtc-audio-processing/libwebrtc-audio-processing-1-3_1.3-3%2Bb1_i386.deb",
+      "integrity": "sha256-LVnO/hkuMsJ50ggtrGiMh+aSgTFUWdnL0/DhnyooAHc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libx11/libx11-data_1.8.12-1_all.deb",
+      "integrity": "sha256-xU+HBpiI+Auk2lhtphR9dMdZjM3YuQkG28QnH6QUxzg=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libxau/libxau6_1.0.11-1_i386.deb",
+      "integrity": "sha256-FkVBWy6otkJo+HlEtzO5+aLyQ/ietzVVEg6vRZ+galc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libx/libxdmcp/libxdmcp6_1.1.5-1_i386.deb",
+      "integrity": "sha256-BrOl2C/Wmx/2bk5o/Uz1X2FoZKKfRWYJofkrJ1thJvc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fontconfig/fontconfig-config_2.15.0-2.3_i386.deb",
+      "integrity": "sha256-A9Dw+0gaTLeIm6Nk7HeiTgosDJh7Khgz9eoKmn1rI68=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/graphite2/libgraphite2-3_1.3.14-2%2Bdeb13u1_i386.deb",
+      "integrity": "sha256-4xzteTn4TsxZODCogqQO6XmEFKCryBU3aYyfHUeyRIk=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libt/libthai/libthai-data_0.1.29-2_all.deb",
+      "integrity": "sha256-/TjUBgKDTVEKKRQL0n/UhIUQXoNPA9zKscAuLtqnlN0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/libd/libdatrie/libdatrie1_0.2.13-3%2Bb1_i386.deb",
+      "integrity": "sha256-97L0qN7YvlVCNATXFL7XF7oqXeNYaTTdBDVgDtfqL9s=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/e/expat/libexpat1_2.9.0-1~deb13u1_i386.deb",
+      "integrity": "sha256-2s6k9XRVIok1VgUr9fOH+6sBnhVHuN1KEg+lk9nR8V0=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/serd/libserd-0-0_0.32.4-1_i386.deb",
+      "integrity": "sha256-ezRKP2kmDGAOnfQgj8HQwZYNfn+m1+UEZnE7ROedO1A=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sord/libsord-0-0_0.16.18-1_i386.deb",
+      "integrity": "sha256-m9uXAv9LAYXPUaoi5Kk65SsKG6iyDUpi2ameTw84RKE=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/s/sratom/libsratom-0-0_0.6.18-1_i386.deb",
+      "integrity": "sha256-U8AcM1ql4UjsOTpx2+fje8AoVhMJIfNA6bYzhOytPwQ=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/z/zix/libzix-0-0_0.6.2-1_i386.deb",
+      "integrity": "sha256-AMA1Svr3pwfzj9TqVtjADa6wHVC5InebYVMECHpzoEE=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/a/abseil/libabsl20240722_20240722.0-4_i386.deb",
+      "integrity": "sha256-R0VUMQMeB6TAMKgypKTjP84pplrfLaAO+LaAy37wM1k=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fonts-dejavu/fonts-dejavu-core_2.37-8_all.deb",
+      "integrity": "sha256-hmNbPSWzZV/BHLPsw69Z8L8ZZDsCuU8t5IvRAlPNuhI=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/f/fonts-dejavu/fonts-dejavu-mono_2.37-8_all.deb",
+      "integrity": "sha256-MAPpil3r/erccECn9xX+n+b7Z/aN6s9gSbVOMPB/wBQ=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "links": {
+        "/usr/bin/sh": "dash"
+      }
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root",
+        "/var/cache/fontconfig"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/frozen-bubble",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    }
+  },
+  "output": "window",
+  "tags": [
+    "game",
+    "SDL",
+    "Perl"
+  ],
+  "sound": true,
+  "licenseName": "GNU General Public License (Frozen Bubble 2.212 and its data, as Debian main ships them)",
+  "thumb": "oasis/thumbs/linux-frozen-bubble.png",
+  "notes": "Debian 13's own packages: the game in Perl, SDL 1.2 and its mixer, image and Pango libraries, and what they need, fetched from Debian; SDL itself is MIRAGE's. The menu comes after a minute or two of loading. Left and Right aim, Up fires; Enter chooses in the menus."
+}
