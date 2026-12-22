@@ -1,0 +1,27 @@
+{
+  "oasis": 1,
+  "title": "Buildroot Linux 6.8 — v86's small Linux, one kernel image",
+  "year": 2024,
+  "author": "The Linux kernel, Buildroot and BusyBox projects; built by v86",
+  "world": "pc",
+  "machine": {
+    "cpu": "686",
+    "mem": 128
+  },
+  "boot": {
+    "kernel": "https://i.copy.sh/buildroot-bzimage68.bin",
+    "integrity": "sha256-UHp1nHCrekkKIzvkVNC1uIvGZ5VqQQtTHLTtwJHi6xw="
+  },
+  "entry": {
+    "run": "uname -a"
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-buildroot.png",
+  "licenseName": "GPL-2.0 (Linux, BusyBox)",
+  "notes": "The bzImage of v86's catalogue (Linux 6.8.12 with a Buildroot initramfs), booted from v86's own image host through Linux's boot protocol, as a boot loader does, to its ~% shell. Its init tries v86's shared folder (9p on /mnt), which MIRAGE's PC does not have: that one line fails, the rest boots.",
+  "tags": [
+    "operating system",
+    "Linux",
+    "bootable"
+  ]
+}

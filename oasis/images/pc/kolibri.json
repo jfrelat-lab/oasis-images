@@ -1,0 +1,24 @@
+{
+  "oasis": 1,
+  "title": "KolibriOS — a graphical OS on one floppy, written in assembly",
+  "year": 2004,
+  "author": "The KolibriOS team",
+  "world": "pc",
+  "machine": {
+    "cpu": "586",
+    "mem": 64
+  },
+  "boot": {
+    "floppy": "https://i.copy.sh/kolibri.img",
+    "integrity": "sha256-8+x01bcOW3qLDQU6GtpzinUVk2a1CvikJ4Rfh+CpG+U="
+  },
+  "output": "window",
+  "thumb": "oasis/thumbs/pc-kolibri.png",
+  "licenseName": "GPL-2.0",
+  "notes": "The 1.44 MB floppy of v86's catalogue, booted from v86's own image host: KolibriOS's kernel, its window manager and desktop, all in FASM assembly, started by MIRAGE's BIOS from the floppy's boot sector.",
+  "tags": [
+    "operating system",
+    "bootable",
+    "floppy"
+  ]
+}

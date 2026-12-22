@@ -880,6 +880,20 @@
     ]
   },
   {
+    "name": "pc/buildroot",
+    "title": "Buildroot Linux 6.8 — v86's small Linux, one kernel image",
+    "world": "pc",
+    "year": 2024,
+    "author": "The Linux kernel, Buildroot and BusyBox projects; built by v86",
+    "thumb": "oasis/thumbs/pc-buildroot.png",
+    "output": "window",
+    "tags": [
+      "operating system",
+      "Linux",
+      "bootable"
+    ]
+  },
+  {
     "name": "pc/floppybird",
     "title": "Floppy Bird — Flappy Bird on a bootable floppy, in 16-bit real mode",
     "world": "pc",
@@ -919,6 +933,20 @@
       "game",
       "DOS",
       "bootable"
+    ]
+  },
+  {
+    "name": "pc/kolibri",
+    "title": "KolibriOS — a graphical OS on one floppy, written in assembly",
+    "world": "pc",
+    "year": 2004,
+    "author": "The KolibriOS team",
+    "thumb": "oasis/thumbs/pc-kolibri.png",
+    "output": "window",
+    "tags": [
+      "operating system",
+      "bootable",
+      "floppy"
     ]
   },
   {
