@@ -1133,6 +1133,20 @@
     ]
   },
   {
+    "name": "win32/candytron-2003",
+    "title": "fr-030: candytron — farbrausch, 64K for Windows",
+    "world": "win32",
+    "year": 2003,
+    "author": "farbrausch, PRISM",
+    "thumb": "oasis/thumbs/win32-candytron-2003.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "Direct3D 9"
+    ],
+    "sound": true
+  },
+  {
     "name": "win32/cdak-2010",
     "title": "cdak — Quite & Orange, 4K for Windows",
     "world": "win32",
@@ -1250,6 +1264,20 @@
     "sound": true
   },
   {
+    "name": "win32/heaven7-2000",
+    "title": "Heaven Seven — Exceed, 64K for Windows",
+    "world": "win32",
+    "year": 2000,
+    "author": "Exceed, PRISM",
+    "thumb": "oasis/thumbs/win32-heaven7-2000.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "ray tracing"
+    ],
+    "sound": true
+  },
+  {
     "name": "win32/jazz2-1998",
     "title": "Jazz Jackrabbit 2 shareware 1.21 — Orange Games for Epic MegaGames, 1998",
     "world": "win32",
@@ -1275,6 +1303,20 @@
     "output": "window",
     "tags": [
       "4K intro",
+      "Direct3D 9"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/masagin-2008",
+    "title": "Masagin — farbrausch & Neuro, for Windows",
+    "world": "win32",
+    "year": 2008,
+    "author": "farbrausch & Neuro, PRISM",
+    "thumb": "oasis/thumbs/win32-masagin-2008.png",
+    "output": "window",
+    "tags": [
+      "demo",
       "Direct3D 9"
     ],
     "sound": true
@@ -1338,6 +1380,48 @@
       "Direct3D 9",
       "HLSL",
       "MIDI"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/poemtoahorse-2002",
+    "title": "fr-019: poemtoahorse — farbrausch, 64K for Windows",
+    "world": "win32",
+    "year": 2002,
+    "author": "farbrausch, PRISM",
+    "thumb": "oasis/thumbs/win32-poemtoahorse-2002.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "Direct3D 8"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/populardemo-2003",
+    "title": "fr-025: the.popular.demo — farbrausch, for Windows",
+    "world": "win32",
+    "year": 2003,
+    "author": "farbrausch, PRISM",
+    "thumb": "oasis/thumbs/win32-populardemo-2003.png",
+    "output": "window",
+    "tags": [
+      "demo",
+      "Direct3D 9"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/product-2000",
+    "title": "fr-08: .the .product — farbrausch, 64K for Windows",
+    "world": "win32",
+    "year": 2000,
+    "author": "farbrausch, PRISM",
+    "thumb": "oasis/thumbs/win32-product-2000.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "Direct3D 8"
     ],
     "sound": true
   },

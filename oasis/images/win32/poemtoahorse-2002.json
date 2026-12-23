@@ -1,0 +1,30 @@
+{
+  "oasis": 1,
+  "title": "fr-019: poemtoahorse — farbrausch, 64K for Windows",
+  "year": 2002,
+  "author": "farbrausch, PRISM",
+  "world": "win32",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 512
+  },
+  "layers": [
+    {
+      "zip": "https://ftp.scene.org/pub/parties/2002/mekkasymposium02/in64/fr-019-final.zip",
+      "files": {
+        "fr-019-v110.exe": "/intro/fr-019-v110.exe"
+      }
+    }
+  ],
+  "entry": {
+    "run": "/intro/fr-019-v110.exe"
+  },
+  "output": "window",
+  "notes": "farbrausch's 64K for Mekka & Symposium 2002. It builds its textures, its objects and its music when it starts: about half a minute of black, then a loading time, then the intro. It draws with Direct3D 8's fixed function, which MIRAGE-WIN32 makes in JavaScript on PRISM's WebGL model.",
+  "thumb": "oasis/thumbs/win32-poemtoahorse-2002.png",
+  "tags": [
+    "64K intro",
+    "Direct3D 8"
+  ],
+  "sound": true
+}
