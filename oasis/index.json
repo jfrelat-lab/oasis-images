@@ -329,6 +329,17 @@
     "sound": true
   },
   {
+    "name": "linux/htop",
+    "title": "htop — the system's processes, live (Debian's, in a terminal)",
+    "world": "linux",
+    "year": 2004,
+    "author": "Hisham Muhammad; the htop dev team; the Debian project",
+    "output": "window",
+    "tags": [
+      "tool"
+    ]
+  },
+  {
     "name": "linux/laminator-2009",
     "title": "Four Dollar Plastic Laminator — SVatG, 1K for Linux",
     "world": "linux",

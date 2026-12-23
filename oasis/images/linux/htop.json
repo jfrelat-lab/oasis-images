@@ -1,0 +1,106 @@
+{
+  "oasis": 1,
+  "title": "htop — the system's processes, live (Debian's, in a terminal)",
+  "year": 2004,
+  "author": "Hisham Muhammad; the htop dev team; the Debian project",
+  "world": "linux",
+  "machine": {
+    "cpu": "686"
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "links": {
+        "/lib": "usr/lib"
+      }
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12%2Bdeb13u5_i386.deb",
+      "integrity": "sha256-iym11ogUqd1MvDfi3brnzvYI5UCDo2nmVF1/zKdugTs=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/",
+        "usr/lib/i386-linux-gnu/gconv/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/libtinfo6_6.5%2B20250216-2_i386.deb",
+      "integrity": "sha256-NIirCAwHBWst3vgfPXX6xzWOv9Y6wEoiT6h1cRUvObc=",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ]
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/libncursesw6_6.5%2B20250216-2_i386.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-TyN9kIiFBwki0jft7q8mHo4hbKNG+naIAoO+NsxEJPs="
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_i386.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-pMcf2FbSpIp1BaCHtBhuPMoj+UYDwF4/t8eZsn5y92E="
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses-base_6.5%2B20250216-2_all.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-GQ53UmCjiXPEFaNq6Z8zrRs36mypmSnXxdU4Q/wj6RQ="
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/h/htop/htop_3.4.1-5_i386.deb",
+      "skip": [
+        "usr/share/doc/",
+        "usr/share/man/",
+        "usr/share/locale/",
+        "usr/share/info/",
+        "usr/share/lintian/"
+      ],
+      "integrity": "sha256-aDrL7NYIYg5R3ZR5G4vG5tD10T6ux7RM2H6dS0gDcsM="
+    }
+  ],
+  "entry": {
+    "run": "/bin/sh",
+    "cwd": "/root",
+    "console": true,
+    "env": {
+      "HOME": "/root",
+      "TERM": "linux",
+      "PATH": "/usr/bin:/bin"
+    },
+    "args": [
+      "-c",
+      "(while :; do seq 1 3000 | sort -r | md5sum; sleep 2; done) > /dev/null &\n(while :; do gzip -c /bin/busybox | wc -c; sleep 5; done) > /dev/null &\n(while :; do sleep 60; done) &\nexec htop"
+    ]
+  },
+  "output": "window",
+  "notes": "Debian's htop package and its libraries, run by MIRAGE-LINUX: no kernel, Linux's system calls and /proc answered in JavaScript. The processes it shows are real ones: a shell started three jobs before it, which sort, compress and sleep in turn. F5 shows them as a tree, F6 chooses the column to sort by, F9 sends a signal, q quits (and ends the machine).",
+  "tags": [
+    "tool"
+  ]
+}
