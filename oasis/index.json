@@ -312,6 +312,19 @@
     "sound": true
   },
   {
+    "name": "linux/gcc-1997",
+    "title": "gcc 2.7.2 — Debian 1.3's C compiler of 1997, with make",
+    "world": "linux",
+    "year": 1997,
+    "author": "the GNU project and the Debian project; busybox",
+    "output": "window",
+    "tags": [
+      "C",
+      "gcc 2.7.2",
+      "shell"
+    ]
+  },
+  {
     "name": "linux/glquake-1997",
     "title": "GLQuake 0.97 for Linux (id Software, November 1997) — its 3dfx OpenGL, drawn by WebGL",
     "world": "linux",
