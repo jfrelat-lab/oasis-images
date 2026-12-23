@@ -6,6 +6,7 @@
   "world": "win32",
   "machine": {
     "cpu": "686",
+    "mem": 768,
     "glVersion": "2.1",
     "desktop": "1152x864"
   },
@@ -25,6 +26,7 @@
     "cwd": "/craft"
   },
   "output": "window",
+  "thumb": "oasis/thumbs/win32-craft.png",
   "notes": "Michael Fogleman's Craft (MIT licence), the program its author built for Windows in January 2014: GLFW 3, GLEW and OpenGL 2's shaders for the picture, SQLite for what you build, libcurl for its online mode, four worker threads making the terrain. MIRAGE gives it Windows; nothing of it was changed or compiled again. W A S D to walk, the mouse to look, Space to jump, Tab to fly, left click to break a block, right click to place one, 1-9 and E to choose it.",
   "tags": [
     "game",

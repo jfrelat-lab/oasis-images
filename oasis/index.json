@@ -317,6 +317,7 @@
     "world": "linux",
     "year": 1997,
     "author": "the GNU project and the Debian project; busybox",
+    "thumb": "oasis/thumbs/linux-gcc-1997.png",
     "output": "window",
     "tags": [
       "C",
@@ -347,6 +348,7 @@
     "world": "linux",
     "year": 2004,
     "author": "Hisham Muhammad; the htop dev team; the Debian project",
+    "thumb": "oasis/thumbs/linux-htop.png",
     "output": "window",
     "tags": [
       "tool"
@@ -1181,6 +1183,7 @@
     "world": "win32",
     "year": 2014,
     "author": "Michael Fogleman",
+    "thumb": "oasis/thumbs/win32-craft.png",
     "output": "window",
     "tags": [
       "game",

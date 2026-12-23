@@ -99,6 +99,7 @@
     ]
   },
   "output": "window",
+  "thumb": "oasis/thumbs/linux-htop.png",
   "notes": "Debian's htop package and its libraries, run by MIRAGE-LINUX: no kernel, Linux's system calls and /proc answered in JavaScript. The processes it shows are real ones: a shell started three jobs before it, which sort, compress and sleep in turn. F5 shows them as a tree, F6 chooses the column to sort by, F9 sends a signal, q quits (and ends the machine).",
   "tags": [
     "tool"
