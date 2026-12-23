@@ -1149,6 +1149,19 @@
     ]
   },
   {
+    "name": "win32/craft",
+    "title": "Craft — a Minecraft-like in a few thousand lines of C (its author's Windows build)",
+    "world": "win32",
+    "year": 2014,
+    "author": "Michael Fogleman",
+    "output": "window",
+    "tags": [
+      "game",
+      "OpenGL",
+      "GLSL"
+    ]
+  },
+  {
     "name": "win32/elevated-2009",
     "title": "Elevated — RGBA & TBC, 4K for Windows",
     "world": "win32",

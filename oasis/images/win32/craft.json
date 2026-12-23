@@ -1,0 +1,34 @@
+{
+  "oasis": 1,
+  "title": "Craft — a Minecraft-like in a few thousand lines of C (its author's Windows build)",
+  "year": 2014,
+  "author": "Michael Fogleman",
+  "world": "win32",
+  "machine": {
+    "cpu": "686",
+    "glVersion": "2.1",
+    "desktop": "1152x864"
+  },
+  "layers": [
+    {
+      "zip": "https://www.michaelfogleman.com/static/Craft.zip",
+      "strip": 1,
+      "skip": [
+        "librtmp.dll",
+        "libssh2.dll"
+      ],
+      "into": "craft"
+    }
+  ],
+  "entry": {
+    "run": "/craft/craft.exe",
+    "cwd": "/craft"
+  },
+  "output": "window",
+  "notes": "Michael Fogleman's Craft (MIT licence), the program its author built for Windows in January 2014: GLFW 3, GLEW and OpenGL 2's shaders for the picture, SQLite for what you build, libcurl for its online mode, four worker threads making the terrain. MIRAGE gives it Windows; nothing of it was changed or compiled again. W A S D to walk, the mouse to look, Space to jump, Tab to fly, left click to break a block, right click to place one, 1-9 and E to choose it.",
+  "tags": [
+    "game",
+    "OpenGL",
+    "GLSL"
+  ]
+}
