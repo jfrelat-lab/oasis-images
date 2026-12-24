@@ -795,6 +795,21 @@
     "sound": true
   },
   {
+    "name": "linux/wesnoth-2006",
+    "title": "The Battle for Wesnoth 1.2 (2006) — Debian's own build, its SDL in JavaScript",
+    "world": "linux",
+    "year": 2006,
+    "author": "David White and the Wesnoth contributors, the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-wesnoth-2006.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "SDL",
+      "strategy"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/x11-1997",
     "title": "X11 of 1997 — XFree86 3.3, xterm and a shell, on an emulated Cirrus GD5446",
     "world": "linux",
