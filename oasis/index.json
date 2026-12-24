@@ -1236,6 +1236,20 @@
     ]
   },
   {
+    "name": "win32/genesis-2003",
+    "title": "Project Genesis — Conspiracy, 64K for Windows",
+    "world": "win32",
+    "year": 2003,
+    "author": "Conspiracy, PRISM",
+    "thumb": "oasis/thumbs/win32-genesis-2003.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
     "name": "win32/glquake-1997",
     "title": "GLQuake 0.95 — id Software, Quake on OpenGL",
     "world": "win32",
@@ -1293,6 +1307,20 @@
       "Win32",
       "GDI",
       "waveOut"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/kings-2004",
+    "title": "Kings of the Playground — Equinox, 64K for Windows",
+    "world": "win32",
+    "year": 2004,
+    "author": "Equinox, PRISM",
+    "thumb": "oasis/thumbs/win32-kings-2004.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "OpenGL"
     ],
     "sound": true
   },
@@ -1488,6 +1516,20 @@
       "OpenGL",
       "GLSL"
     ]
+  },
+  {
+    "name": "win32/sota2004-2004",
+    "title": "State of the Art 2004 invitation — Equinox, 64K for Windows",
+    "world": "win32",
+    "year": 2004,
+    "author": "Equinox, PRISM",
+    "thumb": "oasis/thumbs/win32-sota2004-2004.png",
+    "output": "window",
+    "tags": [
+      "64K intro",
+      "OpenGL"
+    ],
+    "sound": true
   },
   {
     "name": "win32/valleyball-2009",

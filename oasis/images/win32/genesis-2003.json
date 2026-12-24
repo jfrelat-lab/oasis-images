@@ -1,0 +1,30 @@
+{
+  "oasis": 1,
+  "title": "Project Genesis — Conspiracy, 64K for Windows",
+  "year": 2003,
+  "author": "Conspiracy, PRISM",
+  "world": "win32",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 512
+  },
+  "layers": [
+    {
+      "zip": "https://conspiracy.hu/files/cns!pgenesis_final.zip",
+      "files": {
+        "project_genesis.exe": "/intro/project_genesis.exe"
+      }
+    }
+  ],
+  "entry": {
+    "run": "/intro/project_genesis.exe"
+  },
+  "output": "window",
+  "notes": "Conspiracy's 64K, first at Breakpoint 2003: its textures, its models and its music are all made by the program. It draws with OpenGL, thousands of triangles sent one by one, on PRISM's WebGL model, some of its scenes slowly; MIRAGE-WIN32 makes its DLLs in JavaScript.",
+  "thumb": "oasis/thumbs/win32-genesis-2003.png",
+  "tags": [
+    "64K intro",
+    "OpenGL"
+  ],
+  "sound": true
+}
