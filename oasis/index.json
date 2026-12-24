@@ -1164,6 +1164,21 @@
     "sound": true
   },
   {
+    "name": "win32/chaostheory-2006",
+    "title": "Chaos Theory — Conspiracy, 64K for Windows",
+    "world": "win32",
+    "year": 2006,
+    "author": "Conspiracy, PRISM",
+    "thumb": "oasis/thumbs/win32-chaostheory-2006.png",
+    "output": "window",
+    "tags": [
+      "demo",
+      "OpenGL",
+      "64k"
+    ],
+    "sound": true
+  },
+  {
     "name": "win32/chocolux-2008",
     "title": "Chocolux — auld, 1K for Windows",
     "world": "win32",
@@ -1295,6 +1310,20 @@
     "sound": true
   },
   {
+    "name": "win32/iconoclast-2005",
+    "title": "Iconoclast — Andromeda Software Development, for Windows",
+    "world": "win32",
+    "year": 2005,
+    "author": "Andromeda Software Development, PRISM",
+    "thumb": "oasis/thumbs/win32-iconoclast-2005.png",
+    "output": "window",
+    "tags": [
+      "demo",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
     "name": "win32/jazz2-1998",
     "title": "Jazz Jackrabbit 2 shareware 1.21 — Orange Games for Epic MegaGames, 1998",
     "world": "win32",
@@ -1320,6 +1349,20 @@
     "output": "window",
     "tags": [
       "64K intro",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
+    "name": "win32/lifeforce-2007",
+    "title": "Lifeforce — Andromeda Software Development, for Windows",
+    "world": "win32",
+    "year": 2007,
+    "author": "Andromeda Software Development, PRISM",
+    "thumb": "oasis/thumbs/win32-lifeforce-2007.png",
+    "output": "window",
+    "tags": [
+      "demo",
       "OpenGL"
     ],
     "sound": true

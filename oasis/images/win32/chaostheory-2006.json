@@ -1,0 +1,31 @@
+{
+  "oasis": 1,
+  "title": "Chaos Theory — Conspiracy, 64K for Windows",
+  "year": 2006,
+  "author": "Conspiracy, PRISM",
+  "world": "win32",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 512
+  },
+  "layers": [
+    {
+      "zip": "https://conspiracy.hu/files/cns!ct.zip",
+      "files": {
+        "chaostheory.exe": "/intro/chaostheory.exe"
+      }
+    }
+  ],
+  "entry": {
+    "run": "/intro/chaostheory.exe"
+  },
+  "output": "window",
+  "notes": "Conspiracy's 64 kilobytes for Assembly 2006: its textures, its forest and its music are all computed when it starts, for about a minute behind a loading bar. Press Enter in its first window. Its third scene is slow. It draws with OpenGL, off screen through a pbuffer, on PRISM's OpenGL and WebGL2.",
+  "tags": [
+    "demo",
+    "OpenGL",
+    "64k"
+  ],
+  "sound": true,
+  "thumb": "oasis/thumbs/win32-chaostheory-2006.png"
+}

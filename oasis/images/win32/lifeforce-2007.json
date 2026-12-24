@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "Lifeforce — Andromeda Software Development, for Windows",
+  "year": 2007,
+  "author": "Andromeda Software Development, PRISM",
+  "world": "win32",
+  "machine": {
+    "cpu": "pentium4",
+    "mem": 768,
+    "glExtensions": [
+      "GL_ARB_vertex_program",
+      "GL_ARB_fragment_program",
+      "GL_ARB_vertex_buffer_object",
+      "GL_ARB_texture_env_combine",
+      "GL_ARB_texture_env_dot3",
+      "GL_ARB_texture_cube_map"
+    ]
+  },
+  "layers": [
+    {
+      "zip": "https://ftp.scene.org/pub/parties/2007/assembly07/demo/lifeforce_by_andromeda_software_development.zip",
+      "into": "intro"
+    }
+  ],
+  "entry": {
+    "run": "/intro/ASD-LifeForce.exe",
+    "root": "/intro"
+  },
+  "output": "window",
+  "notes": "Andromeda Software Development's demo for Assembly 2007. Press Enter in its first window; it loads for about a minute and a half, and its heaviest scenes are slow. It draws with OpenGL's vertex and fragment programs, off screen too, and plays its music with FMOD: MIRAGE-WIN32 answers its Windows calls, PRISM's OpenGL draws it on WebGL2.",
+  "tags": [
+    "demo",
+    "OpenGL"
+  ],
+  "sound": true,
+  "thumb": "oasis/thumbs/win32-lifeforce-2007.png"
+}
