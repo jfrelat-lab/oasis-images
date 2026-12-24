@@ -117,5 +117,5 @@
   ],
   "licenseName": "GNU General Public License (Battle for Wesnoth 1.2 and its data, as Debian main shipped them)",
   "thumb": "oasis/thumbs/linux-wesnoth-2006.png",
-  "notes": "The turn-based strategy game as Debian packaged version 1.2: its own i386 binary, on Debian squeeze's libraries, with SDL_image, SDL_mixer and FreeType. Its libSDL is made in JavaScript. It takes about half a minute to reach its title and a little more to load a campaign: it reads all its rules as text. Two campaigns are here, Heir to the Throne and The South Guard, the easier one. Everything is played with the mouse; Enter goes on in the dialogs. The music is the game's own. Saved games last until the page is closed."
+  "notes": "The turn-based strategy game as Debian packaged version 1.2: its own i386 binary, on Debian squeeze's libraries, with SDL_image, SDL_mixer and FreeType. Its libSDL is made in JavaScript. It takes about half a minute to reach its title and a little more to load a campaign: it reads all its rules as text. Two campaigns are here, Heir to the Throne and The South Guard, the easier one. Everything is played with the mouse; Enter goes on in the dialogs. The music is the game's own. On the public site, saved games are kept in this browser."
 }
