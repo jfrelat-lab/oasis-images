@@ -716,6 +716,21 @@
     ]
   },
   {
+    "name": "linux/supertux-2005",
+    "title": "SuperTux 0.1.3 (2005) — Debian squeeze's, its OpenGL drawn by WebGL",
+    "world": "linux",
+    "year": 2005,
+    "author": "The SuperTux team, the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-supertux-2005.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "SDL",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/supertuxkart:prism",
     "title": "SuperTuxKart 0.6.2a (2009), compiled by PRISM from its source",
     "world": "linux",
