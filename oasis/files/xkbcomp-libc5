@@ -1,0 +1,8 @@
+#!/bin/sh
+# The 1997 X server compiles its keyboard's map with xkbcomp, of its own packages: a libc5 program, beside programs of
+# 2002 whose X libraries, of the same names, are glibc's. It gets those of 1997.
+L=/tmp/libc5
+mkdir -p $L
+ln -sf /usr/X11R6/lib/libX11.so.6.1 $L/libX11.so.6
+ln -sf /usr/X11R6/lib/libXext.so.6.3 $L/libXext.so.6
+LD_LIBRARY_PATH=$L exec /usr/X11R6/bin/xkbcomp "$@"

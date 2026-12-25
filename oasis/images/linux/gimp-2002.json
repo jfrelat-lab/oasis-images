@@ -1,0 +1,171 @@
+{
+  "oasis": 1,
+  "title": "GIMP 1.2.3 (2002) — Debian woody's, on a real X server",
+  "year": 2002,
+  "author": "Spencer Kimball, Peter Mattis and the GIMP team; the GTK+ team, the XFree86 Project, the Debian project, busybox",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 256,
+    "vga": "cirrus",
+    "pointer": "free",
+    "hz": 100
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/base/libc5_5.4.33-6.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/base/ldso_1.8.12-1.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/x11/xlib6_3.3-4.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/x11/xserver-svga_3.3-4.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/x11/xbase_3.3-4.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/x11/xfntbase_3.3-4.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian-archive/debian/dists/bo/main/binary-i386/x11/xfnt75_3.3-4.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glibc/libc6_2.2.5-11.8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/x/xfree86/xlibs_4.1.0-16woody6_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/x/xfree86/twm_4.1.0-16woody6_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/z/zlib/zlib1g_1.1.4-1.0woody0_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libj/libjpeg6b/libjpeg62_6b-5_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libpng/libpng2_1.0.12-3.woody.9_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/t/tiff/libtiff3g_3.5.5-6.woody5_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/s/slang/slang1_1.4.4-7.2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gpm/libgpmg1_1.19.6-12_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/a/aalib/aalib1_1.4p5-13_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glib1.2/libglib1.2_1.2.10-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gtk+1.2/libgtk1.2-common_1.2.10-11_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gtk+1.2/libgtk1.2_1.2.10-11_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/libgimp1.2_1.2.3-2_i386.deb",
+      "skip": [
+        "usr/lib/gimp/1.2/plug-ins/aa",
+        "usr/lib/gimp/1.2/plug-ins/gap_decode_mpeg",
+        "usr/lib/gimp/1.2/plug-ins/helpbrowser",
+        "usr/lib/gimp/1.2/plug-ins/mpeg"
+      ]
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/gimp1.2_1.2.3-2_i386.deb",
+      "skip": [
+        "usr/lib/gimp/1.2/plug-ins/aa",
+        "usr/lib/gimp/1.2/plug-ins/gap_decode_mpeg",
+        "usr/lib/gimp/1.2/plug-ins/helpbrowser",
+        "usr/lib/gimp/1.2/plug-ins/mpeg"
+      ]
+    },
+    {
+      "file": "oasis/files/XF86Config-cirrus-16",
+      "to": "/etc/X11/XF86Config"
+    },
+    {
+      "file": "oasis/files/ld.so.conf-x11",
+      "to": "/etc/ld.so.conf"
+    },
+    {
+      "file": "oasis/files/twmrc-gimp",
+      "to": "/root/.twmrc"
+    },
+    {
+      "file": "oasis/files/passwd",
+      "to": "/etc/passwd"
+    },
+    {
+      "file": "oasis/files/group",
+      "to": "/etc/group"
+    },
+    {
+      "file": "oasis/files/xkbcomp-libc5",
+      "to": "/etc/X11/xkb/xkbcomp",
+      "mode": "755"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/tmp/.X11-unix",
+        "/root",
+        "/etc/X11/xkb/compiled"
+      ]
+    },
+    {
+      "links": {
+        "/lib/ld-linux.so.1": "ld-linux.so.1.8.12"
+      }
+    },
+    {
+      "run": "ldconfig; sh /usr/share/gimp/1.2/user_install /usr/share/gimp/1.2 /root/.gimp-1.2 /etc/gimp/1.2 >/dev/null; echo '(dont-show-tips)' >> /root/.gimp-1.2/gimprc",
+      "cwd": "/"
+    },
+    {
+      "file": "oasis/files/gimp-sessionrc",
+      "to": "/root/.gimp-1.2/sessionrc"
+    },
+    {
+      "file": "oasis/files/gimp-pluginrc",
+      "to": "/root/.gimp-1.2/pluginrc"
+    }
+  ],
+  "entry": {
+    "run": "/bin/sh",
+    "cwd": "/root",
+    "console": true,
+    "env": {
+      "HOME": "/root",
+      "TERM": "linux",
+      "PATH": "/usr/X11R6/bin:/usr/bin:/bin:/sbin"
+    },
+    "args": [
+      "-c",
+      "XF86_SVGA :0 >/tmp/X.log 2>&1 & until [ -e /tmp/.X11-unix/X0 ]; do sleep 0.1; done; export DISPLAY=:0; twm & exec gimp"
+    ]
+  },
+  "output": "window",
+  "notes": "The GNU Image Manipulation Program as Debian 3.0 shipped it in 2002: its own i386 binary on GTK+ 1.2, talking to XFree86 3.3's real X server of 1997 on the emulated Cirrus card, under twm. File, New makes a picture; the triangle at the corner of its window opens the menus: layers, 150 filters and formats, Script-Fu. The pointer is yours, not captured. Files are kept in /root: on the public site, in this browser. It opens in about 15 seconds. Its help browser, MPEG and ASCII art plug-ins are left out.",
+  "tags": [
+    "graphics",
+    "X11",
+    "GTK",
+    "desktop"
+  ],
+  "licenseName": "GNU General Public License, version 2 or later (GIMP); LGPL 2 or later (GTK+, GLib); XFree86: MIT-style",
+  "thumb": "oasis/thumbs/linux-gimp-2002.png"
+}

@@ -1,0 +1,21 @@
+# twm for GIMP: windows placed without asking, titles in GTK's greys, a click brings a window to the front.
+RandomPlacement
+UsePPosition "on"
+NoGrabServer
+DecorateTransients
+BorderWidth 1
+TitleFont "-adobe-helvetica-bold-r-normal--12-*-*-*-*-*-iso8859-1"
+Color
+{
+    BorderColor "gray30"
+    DefaultBackground "gray84"
+    DefaultForeground "black"
+    TitleBackground "slategray"
+    TitleForeground "white"
+    MenuBackground "gray84"
+    MenuForeground "black"
+}
+Button1 = : title : f.raiselower
+Function "move-or-raise" { f.move f.deltastop f.raise }
+MoveDelta 3
+Button1 = : title|frame : f.function "move-or-raise"

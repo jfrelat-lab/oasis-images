@@ -326,6 +326,21 @@
     ]
   },
   {
+    "name": "linux/gimp-2002",
+    "title": "GIMP 1.2.3 (2002) — Debian woody's, on a real X server",
+    "world": "linux",
+    "year": 2002,
+    "author": "Spencer Kimball, Peter Mattis and the GIMP team; the GTK+ team, the XFree86 Project, the Debian project, busybox",
+    "thumb": "oasis/thumbs/linux-gimp-2002.png",
+    "output": "window",
+    "tags": [
+      "graphics",
+      "X11",
+      "GTK",
+      "desktop"
+    ]
+  },
+  {
     "name": "linux/glquake-1997",
     "title": "GLQuake 0.97 for Linux (id Software, November 1997) — its 3dfx OpenGL, drawn by WebGL",
     "world": "linux",
@@ -518,6 +533,22 @@
       "TypeScript",
       "Node.js"
     ]
+  },
+  {
+    "name": "linux/openarena-2008",
+    "title": "OpenArena 0.7.7 (2008) — Debian's own build, its OpenGL drawn by WebGL",
+    "world": "linux",
+    "year": 2008,
+    "author": "The OpenArena team, on id Software's Quake III Arena engine (1999) as ioquake3 keeps it; the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-openarena-2008.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "shooter",
+      "OpenGL",
+      "3D"
+    ],
+    "sound": true
   },
   {
     "name": "linux/openttd-2010",

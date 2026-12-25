@@ -1,0 +1,14 @@
+# Where GIMP's windows open on a 1024x768 screen: its own file, written here in advance.
+(session-info "toolbox"
+    (position 6 24)
+    (open-on-exit))
+(session-info "lc-dialog"
+    (position 738 24)
+    (size 240 320)
+    (open-on-exit))
+(session-info "tool-options"
+    (position 6 470)
+    (open-on-exit))
+(session-info "brush-select"
+    (position 838 400)
+    (open-on-exit))

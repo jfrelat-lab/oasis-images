@@ -1,0 +1,94 @@
+{
+  "oasis": 1,
+  "title": "OpenArena 0.7.7 (2008) — Debian's own build, its OpenGL drawn by WebGL",
+  "year": 2008,
+  "author": "The OpenArena team, on id Software's Quake III Arena engine (1999) as ioquake3 keeps it; the Debian project, busybox, PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 1024,
+    "hle": [
+      "sdl12",
+      "gl"
+    ],
+    "glExtensions": [
+      "GL_ARB_multitexture",
+      "GL_EXT_texture_env_add"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc6_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc-bin_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libgcc1_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libstdc++6_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.3.4.dfsg-3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libo/libogg/libogg0_1.2.0~dfsg-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbis0a_1.3.1-1+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbisfile3_1.3.1-1+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openal-soft/libopenal1_1.12.854-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openarena-data/openarena-data_0.7.7-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openarena/openarena_0.7.7+dfsg1-1_i386.deb"
+    },
+    {
+      "file": "oasis/files/libempty.so",
+      "to": "/usr/lib/libcurl-gnutls.so.4"
+    },
+    {
+      "mkdir": [
+        "/tmp",
+        "/root"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/openarena",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    },
+    "args": [
+      "+set",
+      "r_mode",
+      "4",
+      "+set",
+      "r_fullscreen",
+      "0"
+    ]
+  },
+  "output": "window",
+  "sound": true,
+  "notes": "The free game on Quake III Arena's engine, as Debian packaged version 0.7.7 in 2008: its own i386 binary, with its maps, music and bots. Its libSDL and libGL are made in JavaScript, drawn by WebGL. The first visit downloads about 280 MB. Click the picture once: the game holds the pointer, Esc lets it go. Single Player, then Fight twice, starts a match against bots; W, A, S and D walk, the mouse aims and fires. Settings are kept: on the public site, in this browser. No network play.",
+  "tags": [
+    "game",
+    "shooter",
+    "OpenGL",
+    "3D"
+  ],
+  "licenseName": "GNU General Public License, version 2 or later",
+  "thumb": "oasis/thumbs/linux-openarena-2008.png"
+}
