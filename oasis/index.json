@@ -795,6 +795,23 @@
     "sound": true
   },
   {
+    "name": "linux/warzone-2010",
+    "title": "Warzone 2100 2.3 (2010) — Debian's own build, its SDL and OpenGL in JavaScript",
+    "world": "linux",
+    "year": 2010,
+    "author": "Pumpkin Studios, the Warzone 2100 Project, the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-warzone-2010.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "SDL",
+      "OpenGL",
+      "3D",
+      "strategy"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/wesnoth-2006",
     "title": "The Battle for Wesnoth 1.2 (2006) — Debian's own build, its SDL in JavaScript",
     "world": "linux",

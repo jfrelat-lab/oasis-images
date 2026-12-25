@@ -1,0 +1,142 @@
+{
+  "oasis": 1,
+  "title": "Warzone 2100 2.3 (2010) — Debian's own build, its SDL and OpenGL in JavaScript",
+  "year": 2010,
+  "author": "Pumpkin Studios, the Warzone 2100 Project, the Debian project, busybox, PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 512,
+    "hle": [
+      "sdl12",
+      "gl"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc6_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc-bin_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libgcc1_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libstdc++6_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.3.4.dfsg-3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.44-1+squeeze4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libo/libogg/libogg0_1.2.0~dfsg-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbis0a_1.3.1-1+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libv/libvorbis/libvorbisfile3_1.3.1-1+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libx/libxau/libxau6_1.0.6-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libx/libxdmcp/libxdmcp6_1.0.3-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libx/libxcb/libxcb1_1.6-1+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libx/libx11/libx11-6_1.3.3-4+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/freetype/libfreetype6_2.4.2-2.1+squeeze4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/t/ttf-dejavu/ttf-dejavu-core_2.31-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openal-soft/libopenal1_1.12.854-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libphysfs/libphysfs1_2.0.1-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/p/popt/libpopt0_1.16-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libt/libtheora/libtheora0_1.1.1+dfsg.1-3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/q/quesoglc/libglc0_0.7.2-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/m/mesa/libglu1-mesa_7.7.1-6_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fontconfig/libfontconfig1_2.8.0-2.1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glee/libglee0d1_5.4.0-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/glew/libglewmx1.5_1.5.4-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fribidi/libfribidi0_0.19.2-1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/expat/libexpat1_2.0.1-7+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fontconfig/fontconfig-config_2.8.0-2.1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/w/warzone2100/warzone2100-data_2.3.4-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/w/warzone2100/warzone2100-music_2.3.4-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/w/warzone2100/warzone2100_2.3.4-1_i386.deb"
+    },
+    {
+      "file": "oasis/files/libempty.so",
+      "to": "/usr/lib/libXmu.so.6"
+    },
+    {
+      "file": "oasis/files/libempty.so",
+      "to": "/usr/lib/libXi.so.6"
+    },
+    {
+      "file": "oasis/files/libempty.so",
+      "to": "/usr/lib/libXext.so.6"
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/warzone2100",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    }
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "SDL",
+    "OpenGL",
+    "3D",
+    "strategy"
+  ],
+  "licenseName": "GNU General Public License, version 2 or later (Warzone 2100 and its data, as Debian main shipped them)",
+  "notes": "The 3D real-time strategy game of 1999, free since 2004, as Debian packaged version 2.3.4: its own i386 binary, on Debian squeeze's libraries, with OpenAL, PhysicsFS and QuesoGLC. Its libSDL and libGL are made in JavaScript, its pictures by WebGL. The menu comes after some fifteen seconds, a campaign half a minute after its choice. Click a unit then the ground to send it there; the hammer builds, the arrow keys move the view, Escape has the options and the saved games. The campaign's films were a separate download, and are skipped. libXmu, libXi and libXext, which libGLEW names and does not call, are an empty library. On the public site, saved games are kept in this browser.",
+  "thumb": "oasis/thumbs/linux-warzone-2010.png"
+}
