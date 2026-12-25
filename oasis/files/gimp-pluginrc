@@ -240,6 +240,26 @@
 		(proc-arg 16 "cyl_top_drawable""Cylinder top face (set these to -1 if not used)")
 		(proc-arg 16 "cyl_bottom_drawable""Cylinder bottom face")))
 
+(plug-in-def "/usr/lib/gimp/1.2/plug-ins/aa" 1018415053
+	(proc-def "file_aa_save" 1
+		"Saves files in various text formats"
+		"Saves files in various text formats"
+		"Tim Newsome <nuisance@cmu.edu>"
+		"Tim Newsome <nuisance@cmu.edu>"
+		"1997"
+		"<Save>/AA"
+		"ansi,txt,text"
+		""
+		""
+		"GRAY*"
+		6 0
+		(proc-arg 0 "run_mode""Interactive, non-interactive")
+		(proc-arg 13 "image""Input image")
+		(proc-arg 16 "drawable""Drawable to save")
+		(proc-arg 4 "filename""The name of the file to save the image in")
+		(proc-arg 4 "raw_filename""The name entered")
+		(proc-arg 4 "file_type""File type to use")))
+
 (plug-in-def "/usr/lib/gimp/1.2/plug-ins/align_layers" 1018415053
 	(proc-def "plug_in_align_layers" 1
 		"Align visible layers"
@@ -1225,6 +1245,50 @@
 		(proc-arg 3 "ymax""ymax fractal image delimiter")
 		(proc-arg 0 "depth""trace depth")
 		(proc-arg 0 "outside_type""outside type(0=WRAP/1=TRANS/2=BLACK/3=WHITE)")))
+
+(plug-in-def "/usr/lib/gimp/1.2/plug-ins/gap_decode_mpeg" 1018415055
+	(proc-def "extension_gap_decode_mpeg" 2
+		"Split MPEG1 movies into animframes and load 1st frame"
+		"Split MPEG1 movies into single frames (image files on disk) and load 1st frame. audio tracks are ignored"
+		"Wolfgang Hofer (hof@gimp.org)"
+		"Wolfgang Hofer"
+		"2000/11/30"
+		"<Toolbox>/Xtns/Split Video to Frames/MPEG1"
+		""
+		""
+		""
+		""
+		7 1
+		(proc-arg 0 "run_mode""Interactive, non-interactive")
+		(proc-arg 4 "filename""The name of the file to load")
+		(proc-arg 4 "raw_filename""The name entered")
+		(proc-arg 0 "first_frame""1st frame to extract (starting at number 1)")
+		(proc-arg 0 "last_frame""last frame to extract (use 0 to load all remaining frames)")
+		(proc-arg 4 "animframe_basename""The name for the single frames _0001.xcf is added")
+		(proc-arg 0 "autoload""TRUE: load 1.st extracted frame on success")
+		(proc-arg 13 "image""Output image"))
+	(proc-def "plug_in_gap_decode_mpeg" 1
+		"Split MPEG1 movies into animframes and load 1st frame"
+		"Split MPEG1 movies into single frames (image files on disk) and load 1st frame. audio tracks are ignored"
+		"Wolfgang Hofer (hof@gimp.org)"
+		"Wolfgang Hofer"
+		"2000/11/30"
+		"<Image>/Video/Split Video to Frames/MPEG1"
+		""
+		""
+		""
+		""
+		9 1
+		(proc-arg 0 "run_mode""Interactive, non-interactive")
+		(proc-arg 13 "image""(unused)")
+		(proc-arg 16 "drawable""(unused)")
+		(proc-arg 4 "filename""The name of the file to load")
+		(proc-arg 4 "raw_filename""The name entered")
+		(proc-arg 0 "first_frame""1st frame to extract (starting at number 1)")
+		(proc-arg 0 "last_frame""last frame to extract (use 0 to load all remaining frames)")
+		(proc-arg 4 "animframe_basename""The name for the single frames _0001.xcf is added")
+		(proc-arg 0 "autoload""TRUE: load 1.st extracted frame on success")
+		(proc-arg 13 "image""Output image")))
 
 (plug-in-def "/usr/lib/gimp/1.2/plug-ins/gap_filter" 1018415053
 	(proc-def "plug_in_wind_Iterator_ALT" 2
@@ -3732,6 +3796,24 @@
 		(proc-arg 4 "filename""The name of the file to save the image in")
 		(proc-arg 4 "raw_filename""The name of the file to save the image in")))
 
+(plug-in-def "/usr/lib/gimp/1.2/plug-ins/helpbrowser" 1018415054
+	(proc-def "extension_gimp_help_browser" 2
+		"Browse the GIMP help pages"
+		"A small and simple HTML browser optimzed for browsing the GIMP help pages."
+		"Sven Neumann <sven@gimp.org>, Michael Natterer <mitch@gimp.org>"
+		"Sven Neumann & Michael Natterer"
+		"1999"
+		""
+		""
+		""
+		""
+		""
+		4 0
+		(proc-arg 0 "run_mode""Interactive")
+		(proc-arg 4 "help_path""")
+		(proc-arg 4 "locale""Language to use")
+		(proc-arg 4 "help_file""Path of a local document to open. Can be relative to GIMP_HELP_PATH.")))
+
 (plug-in-def "/usr/lib/gimp/1.2/plug-ins/hot" 1018415055
 	(proc-def "plug_in_hot" 1
 		"Look for hot NTSC or PAL pixels "
@@ -4106,6 +4188,24 @@
 		(proc-arg 0 "tile_type""Tile geometry: { SQUARES (0), HEXAGONS (1), OCTAGONS (2) }")
 		(proc-arg 0 "tile_surface""Surface characteristics: { SMOOTH (0), ROUGH (1) }")
 		(proc-arg 0 "grout_color""Grout color (black/white or fore/background): { BW (0), FG_BG (1) }")))
+
+(plug-in-def "/usr/lib/gimp/1.2/plug-ins/mpeg" 1018415053
+	(proc-def "file_mpeg_load" 1
+		"Loads MPEG movies"
+		"FIXME: write help for mpeg_load"
+		"Adam D. Moss"
+		"Adam D. Moss"
+		"1997"
+		"<Load>/MPEG"
+		"mpg,mpeg"
+		""
+		"0,long,0x000001b3,0,long,0x000001ba"
+		""
+		3 1
+		(proc-arg 0 "run_mode""Interactive, non-interactive")
+		(proc-arg 4 "filename""The name of the file to load")
+		(proc-arg 4 "raw_filename""The name entered")
+		(proc-arg 13 "image""Output image")))
 
 (plug-in-def "/usr/lib/gimp/1.2/plug-ins/newsprint" 1018415052
 	(proc-def "plug_in_newsprint" 1

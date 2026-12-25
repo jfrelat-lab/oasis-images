@@ -58,6 +58,9 @@
       "deb": "http://archive.debian.org/debian/pool/main/t/tiff/libtiff3g_3.5.5-6.woody5_i386.deb"
     },
     {
+      "deb": "http://archive.debian.org/debian/pool/main/n/ncurses/libncurses5_5.2.20020112a-7_i386.deb"
+    },
+    {
       "deb": "http://archive.debian.org/debian/pool/main/s/slang/slang1_1.4.4-7.2_i386.deb"
     },
     {
@@ -76,22 +79,16 @@
       "deb": "http://archive.debian.org/debian/pool/main/g/gtk+1.2/libgtk1.2_1.2.10-11_i386.deb"
     },
     {
-      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/libgimp1.2_1.2.3-2_i386.deb",
-      "skip": [
-        "usr/lib/gimp/1.2/plug-ins/aa",
-        "usr/lib/gimp/1.2/plug-ins/gap_decode_mpeg",
-        "usr/lib/gimp/1.2/plug-ins/helpbrowser",
-        "usr/lib/gimp/1.2/plug-ins/mpeg"
-      ]
+      "deb": "http://archive.debian.org/debian/pool/main/libm/libmpeg1/libmpeg1_1.3.1-2.1_i386.deb"
     },
     {
-      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/gimp1.2_1.2.3-2_i386.deb",
-      "skip": [
-        "usr/lib/gimp/1.2/plug-ins/aa",
-        "usr/lib/gimp/1.2/plug-ins/gap_decode_mpeg",
-        "usr/lib/gimp/1.2/plug-ins/helpbrowser",
-        "usr/lib/gimp/1.2/plug-ins/mpeg"
-      ]
+      "deb": "http://archive.debian.org/debian/pool/main/g/gnome-libs/libgtkxmhtml1_1.4.1.4-3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/libgimp1.2_1.2.3-2_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gimp1.2/gimp1.2_1.2.3-2_i386.deb"
     },
     {
       "file": "oasis/files/XF86Config-cirrus-16",
@@ -159,7 +156,7 @@
     ]
   },
   "output": "window",
-  "notes": "The GNU Image Manipulation Program as Debian 3.0 shipped it in 2002: its own i386 binary on GTK+ 1.2, talking to XFree86 3.3's real X server of 1997 on the emulated Cirrus card, under twm. File, New makes a picture; the triangle at the corner of its window opens the menus: layers, 150 filters and formats, Script-Fu. The pointer is yours, not captured. Files are kept in /root: on the public site, in this browser. It opens in about 15 seconds. Its help browser, MPEG and ASCII art plug-ins are left out.",
+  "notes": "The GNU Image Manipulation Program as Debian 3.0 shipped it in 2002: its own i386 binary on GTK+ 1.2, talking to XFree86 3.3's real X server of 1997 on the emulated Cirrus card, under twm. File, New makes a picture; the triangle at the corner of its window opens the menus: layers, 150 filters and formats, Script-Fu. The pointer is yours, not captured. Files are kept in /root: on the public site, in this browser. It opens in about 15 seconds.",
   "tags": [
     "graphics",
     "X11",
