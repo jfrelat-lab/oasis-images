@@ -520,6 +520,22 @@
     ]
   },
   {
+    "name": "linux/openttd-2010",
+    "title": "OpenTTD 1.0.4 (2010) — Debian's own build, its SDL in JavaScript",
+    "world": "linux",
+    "year": 2010,
+    "author": "Chris Sawyer's Transport Tycoon Deluxe (1995), remade by the OpenTTD team; the OpenGFX and OpenSFX projects, the Debian project, busybox, PRISM",
+    "thumb": "oasis/thumbs/linux-openttd-2010.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "SDL",
+      "strategy",
+      "simulation"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/php:prism",
     "title": "PHP 8.6.0, compiled by PRISM from its source",
     "world": "linux",

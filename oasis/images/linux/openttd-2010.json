@@ -1,0 +1,98 @@
+{
+  "oasis": 1,
+  "title": "OpenTTD 1.0.4 (2010) — Debian's own build, its SDL in JavaScript",
+  "year": 2010,
+  "author": "Chris Sawyer's Transport Tycoon Deluxe (1995), remade by the OpenTTD team; the OpenGFX and OpenSFX projects, the Debian project, busybox, PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 256,
+    "hle": [
+      "sdl12"
+    ]
+  },
+  "layers": [
+    {
+      "busybox": "https://busybox.net/downloads/binaries/1.35.0-i686-linux-musl/busybox"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc6_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/eglibc/libc-bin_2.11.3-4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libgcc1_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/g/gcc-4.4/libstdc++6_4.4.5-8_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/z/zlib/zlib1g_1.2.3.4.dfsg-3_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/libp/libpng/libpng12-0_1.2.44-1+squeeze4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/freetype/libfreetype6_2.4.2-2.1+squeeze4_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/t/ttf-dejavu/ttf-dejavu-core_2.31-1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fontconfig/libfontconfig1_2.8.0-2.1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/e/expat/libexpat1_2.0.1-7+squeeze1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/f/fontconfig/fontconfig-config_2.8.0-2.1_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/i/icu/libicu44_4.4.1-8+squeeze5_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/l/lzo2/liblzo2-2_2.03-2+deb6u1_i386.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openttd-opengfx/openttd-opengfx_0.2.4-1_all.deb"
+    },
+    {
+      "deb": "https://deb.debian.org/debian/pool/main/o/openttd-opensfx/openttd-opensfx_1.0.3-3_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openttd/openttd-data_1.0.4-7_all.deb"
+    },
+    {
+      "deb": "http://archive.debian.org/debian/pool/main/o/openttd/openttd_1.0.4-7_i386.deb"
+    },
+    {
+      "links": {
+        "/usr/share/games/openttd/data/opensfx": "/usr/share/games/openttd/baseset/opensfx"
+      }
+    }
+  ],
+  "entry": {
+    "run": "/usr/games/openttd",
+    "cwd": "/root",
+    "env": {
+      "HOME": "/root",
+      "PATH": "/bin:/usr/bin:/usr/games"
+    },
+    "args": [
+      "-r",
+      "1024x768"
+    ]
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "SDL",
+    "strategy",
+    "simulation"
+  ],
+  "licenseName": "GNU General Public License, version 2 (OpenTTD, OpenGFX); OpenSFX: CC BY-SA 3.0, GPL-2+ and CDDL 1.1",
+  "notes": "The free remake of Transport Tycoon Deluxe (Chris Sawyer, 1995), as Debian packaged version 1.0.4 in 2010: its own i386 binary on Debian squeeze's libraries, with the free graphics of OpenGFX and the free sounds of OpenSFX (Debian 13's package, linked where the game of 2010 looks). Its libSDL is made in JavaScript. New Game then Generate makes a map; the arrow keys move the view, the bar at the top builds rails, roads, docks and airports. No music yet: the game hands it to a MIDI player of the system's. The disk at the top saves; on the public site, saved games are kept in this browser.",
+  "thumb": "oasis/thumbs/linux-openttd-2010.png"
+}
