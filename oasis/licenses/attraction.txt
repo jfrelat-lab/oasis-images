@@ -1,0 +1,6 @@
+attraction & decay -- dominikr / Desire, Outline 2026.
+Their archive: https://raw.githubusercontent.com/dominikfhnw/demoscene_releases/main/outline2026/attraction_decay.zip
+Its page: https://www.pouet.net/prod.php?which=106201
+
+The authors state no licence. No copy is kept here: the page fetches the archive from them, unchanged,
+when the image is run.

@@ -1,0 +1,29 @@
+{
+  "oasis": 1,
+  "title": "Fractint 20.0",
+  "year": 1999,
+  "author": "The Stone Soup Group",
+  "thumb": "examples/thumbs/fractint.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/frain200.zip"
+    }
+  ],
+  "entry": {
+    "run": "FRACTINT.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "graphics",
+    "DOS",
+    "fractals"
+  ],
+  "notes": "The classic fractal generator. Enter for the menu, then F3 for VGA in 256 colours: it draws the Mandelbrot set; Page Up and Enter zoom.",
+  "license": "examples/licenses/fractint.txt",
+  "licenseName": "freeware"
+}

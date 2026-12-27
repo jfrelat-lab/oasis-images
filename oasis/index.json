@@ -25,8 +25,22 @@
     "tags": [
       "game",
       "DOS"
+    ]
+  },
+  {
+    "name": "dos/difuze",
+    "title": "Difúze — 256-byte intro",
+    "world": "dos",
+    "year": 2010,
+    "author": "Řrřola",
+    "thumb": "examples/thumbs/difuze.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "DOS",
+      "MIDI"
     ],
-    "shelf": false
+    "sound": true
   },
   {
     "name": "dos/doom",
@@ -38,9 +52,40 @@
     "output": "window",
     "tags": [
       "game",
-      "DOS"
+      "DOS",
+      "Sound Blaster"
     ],
-    "shelf": false
+    "sound": true
+  },
+  {
+    "name": "dos/fractint",
+    "title": "Fractint 20.0",
+    "world": "dos",
+    "year": 1999,
+    "author": "The Stone Soup Group",
+    "thumb": "examples/thumbs/fractint.png",
+    "output": "window",
+    "tags": [
+      "graphics",
+      "DOS",
+      "fractals"
+    ],
+    "sound": true
+  },
+  {
+    "name": "dos/helium",
+    "title": "Helium",
+    "world": "dos",
+    "year": 1997,
+    "author": "viznut (ocsa)",
+    "thumb": "examples/thumbs/helium.png",
+    "output": "window",
+    "tags": [
+      "4K intro",
+      "DOS",
+      "AdLib"
+    ],
+    "sound": true
   },
   {
     "name": "dos/heretic:prism",
@@ -59,6 +104,21 @@
     "sound": false
   },
   {
+    "name": "dos/heretic",
+    "title": "Heretic (shareware)",
+    "world": "dos",
+    "year": 1994,
+    "author": "Raven Software, published by id Software",
+    "thumb": "examples/thumbs/heretic.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "Sound Blaster"
+    ],
+    "sound": true
+  },
+  {
     "name": "dos/jumpnbump:prism",
     "title": "Jump 'n Bump (Brainchild Design, 1998), the DOS game compiled by PRISM",
     "world": "dos",
@@ -72,6 +132,93 @@
       "PRISM"
     ],
     "sound": false
+  },
+  {
+    "name": "dos/keen1",
+    "title": "Commander Keen 1 (shareware)",
+    "world": "dos",
+    "year": 1990,
+    "author": "id Software, published by Apogee",
+    "thumb": "examples/thumbs/keen1.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "EGA"
+    ],
+    "sound": true
+  },
+  {
+    "name": "dos/keen4",
+    "title": "Commander Keen 4 (shareware)",
+    "world": "dos",
+    "year": 1991,
+    "author": "id Software, published by Apogee",
+    "thumb": "examples/thumbs/keen4.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "EGA",
+      "AdLib"
+    ],
+    "sound": true
+  },
+  {
+    "name": "dos/puls",
+    "title": "Puls — 256-byte intro",
+    "world": "dos",
+    "year": 2009,
+    "author": "Řrřola",
+    "thumb": "examples/thumbs/puls.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "DOS"
+    ]
+  },
+  {
+    "name": "dos/symetrie",
+    "title": "Symetrie — 256-byte intro",
+    "world": "dos",
+    "year": 2007,
+    "author": "Řrřola",
+    "thumb": "examples/thumbs/symetrie.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "DOS"
+    ]
+  },
+  {
+    "name": "dos/unreal",
+    "title": "Unreal",
+    "world": "dos",
+    "year": 1992,
+    "author": "Future Crew",
+    "thumb": "examples/thumbs/unreal.png",
+    "output": "window",
+    "tags": [
+      "demo",
+      "DOS",
+      "Sound Blaster"
+    ],
+    "sound": true
+  },
+  {
+    "name": "dos/wolf3d",
+    "title": "Wolfenstein 3D (shareware)",
+    "world": "dos",
+    "year": 1992,
+    "author": "id Software, published by Apogee",
+    "thumb": "examples/thumbs/wolf3d.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "DOS",
+      "AdLib"
+    ],
+    "sound": true
   },
   {
     "name": "linux/abuse:debian-1998",
@@ -104,6 +251,33 @@
     "sound": false
   },
   {
+    "name": "linux/apollonian",
+    "title": "Apollonian — 256-byte intro",
+    "world": "linux",
+    "year": 2021,
+    "author": "The Orz",
+    "thumb": "examples/thumbs/apollonian.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "framebuffer"
+    ]
+  },
+  {
+    "name": "linux/attraction",
+    "title": "attraction & decay — 256-byte intro",
+    "world": "linux",
+    "year": 2026,
+    "author": "dominikr / Desire",
+    "thumb": "examples/thumbs/attraction.png",
+    "output": "window",
+    "caution": true,
+    "tags": [
+      "256-byte intro",
+      "framebuffer"
+    ]
+  },
+  {
     "name": "linux/blender-2009",
     "title": "Blender 2.49b (2009) — Debian squeeze's, Xlib, GLX and OpenGL in JavaScript",
     "world": "linux",
@@ -114,6 +288,50 @@
     "tags": [
       "3D",
       "OpenGL"
+    ]
+  },
+  {
+    "name": "linux/blinelfom",
+    "title": "Blin Elfom — 256-byte intro",
+    "world": "linux",
+    "year": 2011,
+    "author": "Ye Olde Laptops Posse (w23, korvin)",
+    "thumb": "examples/thumbs/blinelfom.png",
+    "output": "window",
+    "caution": true,
+    "tags": [
+      "256-byte intro",
+      "framebuffer",
+      "/dev/dsp"
+    ],
+    "sound": true
+  },
+  {
+    "name": "linux/calcspace",
+    "title": "Calculating Space — 256-byte intro",
+    "world": "linux",
+    "year": 2021,
+    "author": "The Orz",
+    "thumb": "examples/thumbs/calcspace.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "AVX",
+      "framebuffer"
+    ]
+  },
+  {
+    "name": "linux/campers",
+    "title": "Campers — 256-byte intro",
+    "world": "linux",
+    "year": 2021,
+    "author": "The Orz",
+    "thumb": "examples/thumbs/campers.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "AVX",
+      "framebuffer"
     ]
   },
   {
@@ -868,6 +1086,20 @@
       "OpenAL"
     ],
     "sound": true
+  },
+  {
+    "name": "linux/thelight",
+    "title": "The light — 256-byte intro",
+    "world": "linux",
+    "year": 2023,
+    "author": "The Orz",
+    "thumb": "examples/thumbs/thelight.png",
+    "output": "window",
+    "tags": [
+      "256-byte intro",
+      "AVX2",
+      "framebuffer"
+    ]
   },
   {
     "name": "linux/tuxracer:prism",

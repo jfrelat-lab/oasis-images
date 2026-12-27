@@ -1,0 +1,30 @@
+{
+  "oasis": 1,
+  "title": "Difúze — 256-byte intro",
+  "year": 2010,
+  "author": "Řrřola",
+  "thumb": "examples/thumbs/difuze.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "file": "examples/intros/difuze.com",
+      "to": "/DIFUZE.COM"
+    }
+  ],
+  "entry": {
+    "run": "DIFUZE.COM"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "256-byte intro",
+    "DOS",
+    "MIDI"
+  ],
+  "notes": "Riverwash 2010: Gray-Scott reaction-diffusion in 256 bytes, sixteen rules from a single line to cells, worms and spirals. Give it a minute to grow. Its music is General MIDI, played by MIRAGE's own synthesizer.",
+  "license": "examples/licenses/rrrola-isc.txt",
+  "licenseName": "ISC"
+}

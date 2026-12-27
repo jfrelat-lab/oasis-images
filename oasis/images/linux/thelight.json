@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "The light — 256-byte intro",
+  "year": 2023,
+  "author": "The Orz",
+  "thumb": "examples/thumbs/thelight.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1920x1080"
+  },
+  "layers": [
+    {
+      "file": "examples/linux/the_light_1920x1080x32",
+      "to": "/w/the_light_1920x1080x32"
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/the_light_1920x1080x32",
+    "cwd": "/w"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "AVX2",
+    "framebuffer"
+  ],
+  "notes": "Outline 2023, 1st in procedural graphics: a light on the horizon of a starry sea, drawn on /dev/fb0. It builds up over a minute.",
+  "license": "examples/licenses/codegolfing-bsd3.txt",
+  "licenseName": "BSD-3-Clause"
+}

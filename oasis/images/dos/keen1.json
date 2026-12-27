@@ -1,0 +1,29 @@
+{
+  "oasis": 1,
+  "title": "Commander Keen 1 (shareware)",
+  "year": 1990,
+  "author": "id Software, published by Apogee",
+  "thumb": "examples/thumbs/keen1.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/1keen.zip"
+    }
+  ],
+  "entry": {
+    "run": "KEEN1.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "DOS",
+    "EGA"
+  ],
+  "notes": "Marooned on Mars, the shareware episode of Invasion of the Vorticons: id's smooth-scrolling EGA platformer, with PC speaker sound. Arrows to walk, Ctrl to jump, Alt for the pogo stick.",
+  "license": "examples/licenses/keen1.txt",
+  "licenseName": "shareware"
+}

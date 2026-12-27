@@ -1,0 +1,28 @@
+{
+  "oasis": 1,
+  "title": "Symetrie — 256-byte intro",
+  "year": 2007,
+  "author": "Řrřola",
+  "thumb": "examples/thumbs/symetrie.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "file": "examples/intros/symetrie.com",
+      "to": "/SYMETRIE.COM"
+    }
+  ],
+  "entry": {
+    "run": "SYMETRIE.COM"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "DOS"
+  ],
+  "notes": "A kaleidoscope of symmetric patterns, in 256 bytes.",
+  "license": "examples/licenses/rrrola-isc.txt",
+  "licenseName": "ISC"
+}

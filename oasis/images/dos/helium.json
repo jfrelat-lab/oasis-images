@@ -1,0 +1,30 @@
+{
+  "oasis": 1,
+  "title": "Helium",
+  "year": 1997,
+  "author": "viznut (ocsa)",
+  "thumb": "examples/thumbs/helium.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "file": "examples/intros/helium.com",
+      "to": "/HELIUM.COM"
+    }
+  ],
+  "entry": {
+    "run": "HELIUM.COM"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "4K intro",
+    "DOS",
+    "AdLib"
+  ],
+  "notes": "Assembly '97: a lonely planet, a story told in text, its own music player.",
+  "license": "examples/licenses/helium-cc0.txt",
+  "licenseName": "CC0"
+}

@@ -1,0 +1,28 @@
+{
+  "oasis": 1,
+  "title": "Puls — 256-byte intro",
+  "year": 2009,
+  "author": "Řrřola",
+  "thumb": "examples/thumbs/puls.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "file": "examples/intros/puls.com",
+      "to": "/PULS.COM"
+    }
+  ],
+  "entry": {
+    "run": "PULS.COM"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "DOS"
+  ],
+  "notes": "Riverwash 2009: a raymarched lattice of spheres in 256 bytes. Each frame takes a moment.",
+  "license": "examples/licenses/rrrola-isc.txt",
+  "licenseName": "ISC"
+}

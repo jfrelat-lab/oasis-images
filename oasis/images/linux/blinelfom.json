@@ -1,0 +1,40 @@
+{
+  "oasis": 1,
+  "title": "Blin Elfom — 256-byte intro",
+  "year": 2011,
+  "author": "Ye Olde Laptops Posse (w23, korvin)",
+  "thumb": "examples/thumbs/blinelfom.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1024x768"
+  },
+  "layers": [
+    {
+      "tar": "https://yolp.omgwtf.ru/yolp_-_blin_elfom.tar.bz2",
+      "into": "w",
+      "integrity": "sha256-m6UJVyvMn5Vw42dj+v2se44GUfWlwu0Yv+Lr8PqlYQA="
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/yolp_-_blin_elfom/yo03_1024x768x32",
+    "cwd": "/w/yolp_-_blin_elfom"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "256-byte intro",
+    "framebuffer",
+    "/dev/dsp"
+  ],
+  "notes": "Alternative Party 2011: 197 bytes that tile green and blue squares and make their own sound on /dev/dsp.",
+  "license": "oasis/licenses/blinelfom.txt",
+  "licenseName": "no licence stated: fetched from its authors’ site",
+  "caution": "Its authors state no licence. No copy of it is kept here: the page fetches it from them, unchanged."
+}

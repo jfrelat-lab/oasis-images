@@ -1,0 +1,32 @@
+{
+  "oasis": 1,
+  "title": "Heretic (shareware)",
+  "year": 1994,
+  "author": "Raven Software, published by id Software",
+  "thumb": "examples/thumbs/heretic.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/htic_v12.zip"
+    },
+    {
+      "file": "examples/games/heretic/HERETIC.CFG"
+    }
+  ],
+  "entry": {
+    "run": "HERETIC.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "DOS",
+    "Sound Blaster"
+  ],
+  "notes": "The first episode of Raven's fantasy DOOM, id's own x86 program from the 1.2 shareware archive, on MIRAGE's DPMI host. Music and effects on the Sound Blaster, set up by a HERETIC.CFG of ours. Arrows to walk, Ctrl to fire, Space for the doors.",
+  "license": "examples/licenses/heretic.txt",
+  "licenseName": "shareware"
+}

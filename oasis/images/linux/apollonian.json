@@ -1,0 +1,36 @@
+{
+  "oasis": 1,
+  "title": "Apollonian — 256-byte intro",
+  "year": 2021,
+  "author": "The Orz",
+  "thumb": "examples/thumbs/apollonian.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1920x1080"
+  },
+  "layers": [
+    {
+      "file": "examples/linux/Apollonian_1920x1080x32",
+      "to": "/w/Apollonian_1920x1080x32"
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/Apollonian_1920x1080x32",
+    "cwd": "/w"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "framebuffer"
+  ],
+  "notes": "Shadow Party 2021: an Apollonian gasket of glowing circles.",
+  "license": "examples/licenses/codegolfing-bsd3.txt",
+  "licenseName": "BSD-3-Clause"
+}

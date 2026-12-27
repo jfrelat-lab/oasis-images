@@ -1,0 +1,38 @@
+{
+  "oasis": 1,
+  "title": "attraction & decay — 256-byte intro",
+  "year": 2026,
+  "author": "dominikr / Desire",
+  "thumb": "examples/thumbs/attraction.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1920x1080"
+  },
+  "layers": [
+    {
+      "zip": "https://raw.githubusercontent.com/dominikfhnw/demoscene_releases/main/outline2026/attraction_decay.zip",
+      "into": "w",
+      "integrity": "sha256-t2M5qcaayuJ1vTCPo5KINtIEy/x81Frl3sIdpJwAGVc="
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/attraction_decay/attraction_decay",
+    "cwd": "/w/attraction_decay"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "framebuffer"
+  ],
+  "notes": "Outline 2026: a Lorenz attractor drawn with the x87 FPU, paced by a timerfd.",
+  "license": "oasis/licenses/attraction.txt",
+  "licenseName": "no licence stated: fetched from its authors’ repository",
+  "caution": "Its authors state no licence. No copy of it is kept here: the page fetches it from them, unchanged."
+}

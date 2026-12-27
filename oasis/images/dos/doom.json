@@ -21,9 +21,12 @@
   },
   "output": "window",
   "license": "examples/licenses/doom.txt",
-  "shelf": false,
   "tags": [
     "game",
-    "DOS"
-  ]
+    "DOS",
+    "Sound Blaster"
+  ],
+  "licenseName": "shareware",
+  "sound": true,
+  "notes": "Episode one, Knee-Deep in the Dead: id's own x86 program from the 1.9 shareware archive, on MIRAGE's DPMI host. Music and effects on the Sound Blaster, set up by a DEFAULT.CFG of ours."
 }

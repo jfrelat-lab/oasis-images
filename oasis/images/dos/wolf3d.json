@@ -1,0 +1,29 @@
+{
+  "oasis": 1,
+  "title": "Wolfenstein 3D (shareware)",
+  "year": 1992,
+  "author": "id Software, published by Apogee",
+  "thumb": "examples/thumbs/wolf3d.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/1wolf14.zip"
+    }
+  ],
+  "entry": {
+    "run": "WOLF3D.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "DOS",
+    "AdLib"
+  ],
+  "notes": "Episode one, Escape from Wolfenstein, from Apogee's 1.4 shareware archive, its installer's pieces joined in the page. Music and effects on the AdLib and the Sound Blaster. Arrows to walk, Ctrl to fire, Space for the doors.",
+  "license": "examples/licenses/wolf3d.txt",
+  "licenseName": "shareware"
+}

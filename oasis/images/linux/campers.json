@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "Campers — 256-byte intro",
+  "year": 2021,
+  "author": "The Orz",
+  "thumb": "examples/thumbs/campers.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1920x1080"
+  },
+  "layers": [
+    {
+      "file": "examples/linux/Campers_1920x1080x32",
+      "to": "/w/Campers_1920x1080x32"
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/Campers_1920x1080x32",
+    "cwd": "/w"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "AVX",
+    "framebuffer"
+  ],
+  "notes": "Outline 2021, procedural graphics: a symmetric flame that builds up, in AVX and BMI2.",
+  "license": "examples/licenses/codegolfing-bsd3.txt",
+  "licenseName": "BSD-3-Clause"
+}

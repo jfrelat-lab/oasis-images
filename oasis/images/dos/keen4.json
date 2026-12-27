@@ -1,0 +1,30 @@
+{
+  "oasis": 1,
+  "title": "Commander Keen 4 (shareware)",
+  "year": 1991,
+  "author": "id Software, published by Apogee",
+  "thumb": "examples/thumbs/keen4.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/4keen.zip"
+    }
+  ],
+  "entry": {
+    "run": "KEEN4E.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "DOS",
+    "EGA",
+    "AdLib"
+  ],
+  "notes": "Secret of the Oracle, the shareware episode of Goodbye Galaxy: EGA parallax and AdLib music. Arrows to walk, Ctrl to jump, Alt for the pogo stick.",
+  "license": "examples/licenses/keen4.txt",
+  "licenseName": "shareware"
+}

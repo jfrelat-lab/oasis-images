@@ -1,0 +1,29 @@
+{
+  "oasis": 1,
+  "title": "Unreal",
+  "year": 1992,
+  "author": "Future Crew",
+  "thumb": "examples/thumbs/unreal.png",
+  "world": "dos",
+  "machine": {
+    "cpu": "586"
+  },
+  "layers": [
+    {
+      "zip": "examples/games/unreal11.zip"
+    }
+  ],
+  "entry": {
+    "run": "UNREAL.EXE"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "demo",
+    "DOS",
+    "Sound Blaster"
+  ],
+  "notes": "Assembly '92: Future Crew's demo, with its Sound Blaster music. Its menu first: Left for the Sound Blaster Pro, then Enter.",
+  "license": "examples/licenses/unreal.txt",
+  "licenseName": "freeware"
+}

@@ -21,9 +21,10 @@
   },
   "output": "window",
   "license": "examples/licenses/cdogs.txt",
-  "shelf": false,
   "tags": [
     "game",
     "DOS"
-  ]
+  ],
+  "licenseName": "freeware",
+  "notes": "Ronny Wester's top-down shooter for one or two players, the sequel to Cyberdogs, on DOS/4GW. Its effects play on the Sound Blaster 16 (a SOUND.CFG of ours sets it up; the sound starts with your first click or key)."
 }

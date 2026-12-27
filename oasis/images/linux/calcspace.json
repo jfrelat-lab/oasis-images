@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "Calculating Space — 256-byte intro",
+  "year": 2021,
+  "author": "The Orz",
+  "thumb": "examples/thumbs/calcspace.png",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 64,
+    "fb": "1920x1080"
+  },
+  "layers": [
+    {
+      "file": "examples/linux/CalculatingSpace_1920x1080x32",
+      "to": "/w/CalculatingSpace_1920x1080x32"
+    },
+    {
+      "mkdir": [
+        "/tmp"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/w/CalculatingSpace_1920x1080x32",
+    "cwd": "/w"
+  },
+  "output": "window",
+  "tags": [
+    "256-byte intro",
+    "AVX",
+    "framebuffer"
+  ],
+  "notes": "Outline 2021, 2nd: shards of light accumulating on /dev/fb0.",
+  "license": "examples/licenses/codegolfing-bsd3.txt",
+  "licenseName": "BSD-3-Clause"
+}
