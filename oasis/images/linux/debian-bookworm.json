@@ -20,5 +20,10 @@
       "TERM": "dumb"
     }
   },
-  "output": "terminal"
+  "output": "terminal",
+  "tags": [
+    "Docker Hub",
+    "shell",
+    "Debian 12"
+  ]
 }

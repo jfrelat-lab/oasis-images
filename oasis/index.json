@@ -7,6 +7,10 @@
     "author": "Ronny Wester",
     "thumb": "examples/thumbs/cdogs.png",
     "output": "window",
+    "tags": [
+      "game",
+      "DOS"
+    ],
     "shelf": false
   },
   {
@@ -17,6 +21,10 @@
     "author": "id Software",
     "thumb": "examples/thumbs/doom.png",
     "output": "window",
+    "tags": [
+      "game",
+      "DOS"
+    ],
     "shelf": false
   },
   {
@@ -127,7 +135,12 @@
     "world": "linux",
     "year": 2023,
     "author": "Debian",
-    "output": "terminal"
+    "output": "terminal",
+    "tags": [
+      "Docker Hub",
+      "shell",
+      "Debian 12"
+    ]
   },
   {
     "name": "linux/docker-alpine",
@@ -135,7 +148,11 @@
     "world": "linux",
     "year": 2026,
     "author": "Docker Hub, i386/alpine",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "shell"
+    ]
   },
   {
     "name": "linux/docker-busybox",
@@ -143,7 +160,12 @@
     "world": "linux",
     "year": 2026,
     "author": "Docker Hub, i386/busybox",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "shell",
+      "BusyBox"
+    ]
   },
   {
     "name": "linux/docker-node-10-alpine",
@@ -151,7 +173,11 @@
     "world": "linux",
     "year": 2021,
     "author": "Docker Hub, i386/node",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "Node.js"
+    ]
   },
   {
     "name": "linux/docker-node-22-alpine",
@@ -159,7 +185,12 @@
     "world": "linux",
     "year": 2026,
     "author": "Docker Hub, library/node",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "Node.js",
+      "64-bit"
+    ]
   },
   {
     "name": "linux/docker-python-3.12-alpine",
@@ -167,7 +198,11 @@
     "world": "linux",
     "year": 2026,
     "author": "Docker Hub, i386/python",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "Python"
+    ]
   },
   {
     "name": "linux/docker-ruby-3.4-alpine",
@@ -175,7 +210,11 @@
     "world": "linux",
     "year": 2026,
     "author": "Docker Hub, i386/ruby",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "Docker Hub",
+      "Ruby"
+    ]
   },
   {
     "name": "linux/doom:gcc-1997",
@@ -290,9 +329,10 @@
     "thumb": "oasis/thumbs/linux-freeciv.png",
     "output": "window",
     "tags": [
+      "game",
       "PRISM",
       "C",
-      "SDL2",
+      "SDL 2",
       "strategy"
     ]
   },
@@ -447,7 +487,11 @@
     "world": "linux",
     "year": 1998,
     "author": "Jochen Voss; the Debian project",
-    "output": "window"
+    "output": "window",
+    "tags": [
+      "game",
+      "terminal"
+    ]
   },
   {
     "name": "linux/neverball:prism",
@@ -842,6 +886,21 @@
     "sound": true
   },
   {
+    "name": "linux/tuxrider",
+    "title": "Tux Rider 1.5.0 (2020) — an Android game with no Android, its Java and its x86 library run in JavaScript",
+    "world": "linux",
+    "year": 2020,
+    "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid; PRISM",
+    "thumb": "oasis/thumbs/linux-tuxrider.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "Android",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
     "name": "linux/warzone-2010",
     "title": "Warzone 2100 2.3 (2010) — Debian's own build, its SDL and OpenGL in JavaScript",
     "world": "linux",
@@ -881,6 +940,11 @@
     "author": "The XFree86 Project, the Debian project, busybox",
     "thumb": "oasis/thumbs/linux-x11-1997.png",
     "output": "window",
+    "tags": [
+      "X11",
+      "desktop",
+      "Cirrus GD5446"
+    ],
     "shelf": false
   },
   {
@@ -1191,7 +1255,7 @@
     "thumb": "oasis/thumbs/win32-abuse-1996.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "GDI",
       "SDL 2"
@@ -1222,8 +1286,8 @@
     "thumb": "oasis/thumbs/win32-bunker-2026.png",
     "output": "window",
     "tags": [
-      "64k intro",
-      "Win64",
+      "64K intro",
+      "64-bit",
       "OpenGL",
       "GLSL"
     ]
@@ -1268,7 +1332,7 @@
     "tags": [
       "demo",
       "OpenGL",
-      "64k"
+      "64K intro"
     ],
     "sound": true
   },
@@ -1367,7 +1431,7 @@
     "thumb": "oasis/thumbs/win32-glquake-1997.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "OpenGL",
       "DirectSound"
@@ -1426,7 +1490,7 @@
     "thumb": "oasis/thumbs/win32-jazz2-1998.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "GDI",
       "waveOut"
@@ -1498,7 +1562,7 @@
     "thumb": "oasis/thumbs/win32-mines-prism.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "GDI",
       "PRISM"
@@ -1514,7 +1578,7 @@
     "thumb": "oasis/thumbs/win32-opentyrian-2022.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "SDL 2"
     ],
@@ -1602,7 +1666,7 @@
     "thumb": "oasis/thumbs/win32-quake2-1998.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "DirectDraw",
       "DirectSound"
@@ -1618,7 +1682,7 @@
     "thumb": "oasis/thumbs/win32-quake2-gl-1998.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "OpenGL",
       "DirectSound"
@@ -1692,7 +1756,7 @@
     "thumb": "oasis/thumbs/win32-winquake-1997.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "GDI",
       "DirectSound",
@@ -1709,7 +1773,7 @@
     "thumb": "oasis/thumbs/win32-winquake-1997.png",
     "output": "window",
     "tags": [
-      "Game",
+      "game",
       "Win32",
       "DirectDraw",
       "GDI",

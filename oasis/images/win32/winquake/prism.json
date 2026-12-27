@@ -38,7 +38,7 @@
   "licenseName": "the engine: GNU GPL v2 (q1source.zip, December 1999); the data: id Software's shareware licence",
   "notes": "The Windows Quake of id's December 1999 GPL release (vid_win.c, in_win.c, snd_win.c), compiled from source by PRISM with id386=0, the engine's own C build: no .exe here, yet its window, messages, mouse and sound go through MIRAGE's Windows. pak0.pak is quake106.zip's shareware episode. win32/winquake-1997 is id's own executable. Click the picture to capture the mouse.",
   "tags": [
-    "Game",
+    "game",
     "Win32",
     "GDI",
     "DirectSound",

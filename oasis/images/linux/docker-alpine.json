@@ -25,5 +25,9 @@
     "console": "page"
   },
   "output": "window",
-  "notes": "Imported by node tools/oasis.mjs import docker://i386/alpine:latest: the image's layers pulled from Docker Hub's registry (pinned by sha256:55d68c85222dd92297b0f8885354739d89f0dc17fc2f903c49dc1d9c129c3d6a) and laid over one another, its whiteouts applied; no Docker."
+  "notes": "Imported by node tools/oasis.mjs import docker://i386/alpine:latest: the image's layers pulled from Docker Hub's registry (pinned by sha256:55d68c85222dd92297b0f8885354739d89f0dc17fc2f903c49dc1d9c129c3d6a) and laid over one another, its whiteouts applied; no Docker.",
+  "tags": [
+    "Docker Hub",
+    "shell"
+  ]
 }

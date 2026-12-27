@@ -21,5 +21,9 @@
   },
   "output": "window",
   "license": "examples/licenses/cdogs.txt",
-  "shelf": false
+  "shelf": false,
+  "tags": [
+    "game",
+    "DOS"
+  ]
 }

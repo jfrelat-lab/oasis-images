@@ -2,9 +2,10 @@
   "oasis": 1,
   "title": "Freeciv 2.6.11, its server and SDL2 client compiled from the project's source by PRISM",
   "tags": [
+    "game",
     "PRISM",
     "C",
-    "SDL2",
+    "SDL 2",
     "strategy"
   ],
   "year": 2024,

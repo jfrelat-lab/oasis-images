@@ -81,5 +81,9 @@
     }
   },
   "output": "window",
-  "notes": "Debian's moon-buggy package and its libraries (glibc, ncurses), run by MIRAGE-LINUX: no kernel, Linux's system calls answered in JavaScript. Space jumps, Enter fires, q quits."
+  "notes": "Debian's moon-buggy package and its libraries (glibc, ncurses), run by MIRAGE-LINUX: no kernel, Linux's system calls answered in JavaScript. Space jumps, Enter fires, q quits.",
+  "tags": [
+    "game",
+    "terminal"
+  ]
 }

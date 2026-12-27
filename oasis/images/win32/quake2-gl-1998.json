@@ -32,7 +32,7 @@
   "notes": "id Software's Quake II demo of March 1998, with its OpenGL renderer: quake2.exe loads ref_gl.dll, which loads opengl32.dll itself and asks it for each OpenGL function by GetProcAddress; MIRAGE-WIN32 makes opengl32.dll in JavaScript and PRISM's gl.js draws on WebGL2. The rest as in the software version: its own DLLs mapped as Windows does, DirectSound, Winsock on an empty network, the licence beside it.",
   "thumb": "oasis/thumbs/win32-quake2-gl-1998.png",
   "tags": [
-    "Game",
+    "game",
     "Win32",
     "OpenGL",
     "DirectSound"

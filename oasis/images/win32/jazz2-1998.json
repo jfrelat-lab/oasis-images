@@ -19,6 +19,11 @@
   "output": "window",
   "notes": "Jazz Jackrabbit 2, created by Orange Games and owned by Epic MegaGames, in its shareware version 1.21 of 1998: try-before-you-buy software, distributed here as Epic's licence (License.txt, beside it) asks, the complete package, unaltered. Its installer, JAZZ2SWF.EXE, is fetched from the Internet Archive's collection of Epic's freely released files and read, not run (src/didi.js: Epic's own format, one zlib stream across the files); the game is then the executable as Epic built it, with MIRAGE-WIN32 answering its Win32 calls in JavaScript: its frames are 8-bit DIB sections that StretchBlt puts in its window, its sound is mixed on a multimedia timer into waveOut, its menus and its splash are ordinary windows. Winsock and IPX report no network, so it plays alone.",
   "thumb": "oasis/thumbs/win32-jazz2-1998.png",
-  "tags": ["Game", "Win32", "GDI", "waveOut"],
+  "tags": [
+    "game",
+    "Win32",
+    "GDI",
+    "waveOut"
+  ],
   "sound": true
 }

@@ -1,0 +1,37 @@
+{
+  "oasis": 1,
+  "title": "Tux Rider 1.5.0 (2020) — an Android game with no Android, its Java and its x86 library run in JavaScript",
+  "year": 2020,
+  "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid; PRISM",
+  "world": "linux",
+  "machine": {
+    "cpu": "686",
+    "mem": 128,
+    "android": true
+  },
+  "layers": [
+    {
+      "zip": "https://f-droid.org/repo/com.drodin.tuxrider_15.apk",
+      "into": "/",
+      "integrity": "sha256-vG8XZ6SfB1K56riHy2w4NekX4ZmpFNQTiPurksRIajw=",
+      "skip": [
+        "lib/arm64-v8a/",
+        "lib/armeabi-v7a/",
+        "lib/x86_64/"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/lib/x86/libtuxrider.so"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "Android",
+    "OpenGL"
+  ],
+  "licenseName": "GNU General Public License, version 2 or later (source: f-droid.org/packages/com.drodin.tuxrider)",
+  "notes": "Tux Racer's descendant for phones, as F-Droid built it for Android in 2020: the APK itself, with no Android under it. Its x86 library runs on MIRAGE, its Java is made JavaScript, and Android's classes, C library and OpenGL ES are JavaScript too. Click to choose in the menus; in a race the left and right arrows lean the phone to steer, up and down tilt it to speed up or brake; F1 changes the view and Escape goes back. Nothing is kept between two visits yet.",
+  "thumb": "oasis/thumbs/linux-tuxrider.png"
+}

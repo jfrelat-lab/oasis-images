@@ -29,7 +29,7 @@
   "licenseName": "MIT",
   "notes": "Minesweeper with boards that never need a guess, from Simon Tatham's Portable Puzzle Collection (version 20261129.8291b01). Its Windows front end (windows.c) unmodified, compiled from source by PRISM: no .exe here, yet the windows, menus, dialogs and drawing are MIRAGE's user32 and gdi32, as for a Windows program. The same screens as the author's own mines.exe, pixel for pixel. Left click opens a square, right click flags it; the Type menu changes the board.",
   "tags": [
-    "Game",
+    "game",
     "Win32",
     "GDI",
     "PRISM"

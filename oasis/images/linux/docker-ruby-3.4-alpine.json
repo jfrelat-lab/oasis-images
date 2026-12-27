@@ -31,5 +31,9 @@
     "console": "page"
   },
   "output": "window",
-  "notes": "CRuby 3.4.13 for i386 on Alpine (musl): irb at the prompt, ruby, gem and bundle in /usr/local/bin. Alpine rather than slim: 41 MB of layers to pull against 70 MB (over the page relay's 64 MiB), the same Ruby. Its x87 is the exact 80-bit one (machine.x87): musl rounds and parses floats with the 64-bit significand. No C compiler: gems with native extensions do not build; no network for x86 processes: gems install from .gem files (gem install --local). Imported by node tools/oasis.mjs import docker://i386/ruby:3-alpine, pinned by digest."
+  "notes": "CRuby 3.4.13 for i386 on Alpine (musl): irb at the prompt, ruby, gem and bundle in /usr/local/bin. Alpine rather than slim: 41 MB of layers to pull against 70 MB (over the page relay's 64 MiB), the same Ruby. Its x87 is the exact 80-bit one (machine.x87): musl rounds and parses floats with the 64-bit significand. No C compiler: gems with native extensions do not build; no network for x86 processes: gems install from .gem files (gem install --local). Imported by node tools/oasis.mjs import docker://i386/ruby:3-alpine, pinned by digest.",
+  "tags": [
+    "Docker Hub",
+    "Ruby"
+  ]
 }

@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| `oasis/images/<world>/<name>.json` | the manifests: `dos/`, `linux/`, `win32/` |
+| `oasis/images/<world>/<name>.json` | the manifests: `dos/`, `linux/` (an Android game too), `win32/`, `pc/` |
 | `oasis/thumbs/` | their pictures, taken by MIRAGE itself |
 | `oasis/files/` | the small files an image adds: a config, a passwd, an XF86Config |
 | `oasis/licenses/` | a programme's terms where its publisher gives no address for them |
@@ -29,8 +29,9 @@ Or in the page: [oasis-images.pages.dev](https://oasis-images.pages.dev).
 1. Write `oasis/images/<world>/<name>.json` (the format: [OASIS's docs/OASIS.md](https://github.com/jfrelat-lab/oasis/blob/main/docs/OASIS.md)). Each remote layer comes from where its authors published it, with its `integrity`.
 2. Run it: `node ../oasis/tools/oasis.mjs run <world>/<name>`, in a terminal or a window.
 3. Name its licence (`license`, `licenseName`), and add a `caution` where the terms are not a free licence.
-4. Add its picture in `oasis/thumbs/` (320 pixels wide, taken from the image running in MIRAGE).
-5. `node ../oasis/tools/oasis.mjs index --public`, then open a pull request. OASIS's CI checks every manifest and the index.
+4. Give it `tags`, `game` or `4K intro` first where it is one: the shelves, the filters and the search use them. Reuse the words other images have.
+5. Add its picture in `oasis/thumbs/` (320 pixels wide, taken from the image running in MIRAGE).
+6. `node ../oasis/tools/oasis.mjs index --public`, then open a pull request. OASIS's CI checks every manifest and the index.
 
 Titles that cannot be published (commercial games) stay on their owner's computer as `oasis/images/<world>/local-*.json`, which git ignores. `index --public` leaves them out.
 
