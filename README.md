@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| `oasis/images/<world>/<name>.json` | the manifests: `dos/`, `linux/` (an Android game too), `win32/`, `pc/` |
+| `oasis/images/<world>/<name>.json` | the manifests: `dos/`, `linux/`, `win32/`, `android/`, `pc/` |
 | `oasis/thumbs/` | their pictures, taken by MIRAGE itself |
 | `oasis/files/` | the small files an image adds: a config, a passwd, an XF86Config |
 | `oasis/licenses/` | a programme's terms where its publisher gives no address for them |

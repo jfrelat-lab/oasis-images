@@ -1,5 +1,20 @@
 [
   {
+    "name": "android/tuxrider",
+    "title": "Tux Rider 1.5.0 (2020) — an Android game with no Android, its Java and its x86 library run in JavaScript",
+    "world": "android",
+    "year": 2020,
+    "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid",
+    "thumb": "oasis/thumbs/android-tuxrider.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "Android",
+      "OpenGL"
+    ],
+    "sound": true
+  },
+  {
     "name": "dos/c-dogs",
     "title": "C-Dogs 1.06",
     "world": "dos",
@@ -882,21 +897,6 @@
       "game",
       "OpenGL",
       "SDL"
-    ],
-    "sound": true
-  },
-  {
-    "name": "linux/tuxrider",
-    "title": "Tux Rider 1.5.0 (2020) — an Android game with no Android, its Java and its x86 library run in JavaScript",
-    "world": "linux",
-    "year": 2020,
-    "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid; PRISM",
-    "thumb": "oasis/thumbs/linux-tuxrider.png",
-    "output": "window",
-    "tags": [
-      "game",
-      "Android",
-      "OpenGL"
     ],
     "sound": true
   },
