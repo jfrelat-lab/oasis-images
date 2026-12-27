@@ -31,6 +31,6 @@
     "OpenGL"
   ],
   "licenseName": "GNU General Public License, version 2 or later (source: f-droid.org/packages/com.drodin.tuxrider)",
-  "notes": "Tux Racer's descendant for phones, as F-Droid built it for Android in 2020: the APK itself, with no Android under it. Its x86 library runs on MIRAGE, its Java is made JavaScript, and Android's classes, C library and OpenGL ES are JavaScript too. Click to choose in the menus; in a race the left and right arrows lean the phone to steer, up and down tilt it to speed up or brake; F1 changes the view and Escape goes back. Nothing is kept between two visits yet.",
+  "notes": "Tux Racer's descendant for phones, as F-Droid built it for Android in 2020: the APK itself, with no Android under it. Its x86 library runs on MIRAGE, its Java is made JavaScript, and Android's classes, C library and OpenGL ES are JavaScript too. Click to choose in the menus; in a race the left and right arrows lean the phone to steer, up and down tilt it to speed up or brake -- or drag the level under the screen. Menu (F1) changes the view, Back (Escape) goes back. Nothing is kept between two visits yet.",
   "thumb": "oasis/thumbs/android-tuxrider.png"
 }
