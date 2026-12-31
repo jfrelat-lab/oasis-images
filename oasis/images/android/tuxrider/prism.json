@@ -1,0 +1,41 @@
+{
+  "oasis": 1,
+  "title": "Tux Rider 1.5.0 (2020), its native library compiled by PRISM from F-Droid's source",
+  "year": 2020,
+  "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid; its library compiled by PRISM",
+  "world": "android",
+  "machine": {
+    "cpu": "686",
+    "mem": 128
+  },
+  "layers": [
+    {
+      "zip": "https://f-droid.org/repo/com.drodin.tuxrider_15.apk",
+      "into": "/",
+      "integrity": "sha256-vG8XZ6SfB1K56riHy2w4NekX4ZmpFNQTiPurksRIajw=",
+      "skip": [
+        "lib/arm64-v8a/",
+        "lib/armeabi-v7a/",
+        "lib/x86_64/"
+      ]
+    },
+    {
+      "prism": "vendor/prism/targets/tuxrider.json",
+      "to": "/lib/x86/libtuxrider.so"
+    }
+  ],
+  "entry": {
+    "run": "/lib/x86/libtuxrider.so"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "Android",
+    "OpenGL",
+    "PRISM"
+  ],
+  "licenseName": "GNU General Public License, version 2 or later (source: f-droid.org/packages/com.drodin.tuxrider); Tcl 8.4 under its own BSD-style licence",
+  "notes": "F-Droid's APK of Tux Rider, its x86 library replaced by the same library compiled by PRISM from F-Droid's source archive (its 83 units and the Tcl 8.4 it runs on, unmodified): no x86 code runs. The application's Java is made JavaScript as in android/tuxrider, and the library talks to it through PRISM's JNI; its OpenGL ES 1 is PRISM's, drawn by WebGL2. Click to choose in the menus; in a race the left and right arrows lean the phone to steer, up and down tilt it to speed up or brake -- or drag the level under the screen. Menu (F1) changes the view, Back (Escape) goes back. Nothing is kept between two visits yet.",
+  "thumb": "oasis/thumbs/android-tuxrider.png"
+}

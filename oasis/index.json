@@ -1,5 +1,21 @@
 [
   {
+    "name": "android/tuxrider:prism",
+    "title": "Tux Rider 1.5.0 (2020), its native library compiled by PRISM from F-Droid's source",
+    "world": "android",
+    "year": 2020,
+    "author": "drodin, after Extreme Tux Racer and Tux Racer (Jasmin Patry, Sunspire Studios); built by F-Droid; its library compiled by PRISM",
+    "thumb": "oasis/thumbs/android-tuxrider.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "Android",
+      "OpenGL",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
     "name": "android/tuxrider",
     "title": "Tux Rider 1.5.0 (2020) — an Android game with no Android, its Java and its x86 library run in JavaScript",
     "world": "android",
