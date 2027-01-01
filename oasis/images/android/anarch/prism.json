@@ -1,0 +1,42 @@
+{
+  "oasis": 1,
+  "title": "Anarch RE 4 (2025), compiled by PRISM from F-Droid's source",
+  "year": 2025,
+  "author": "Miloslav Číž (drummyfish), Anarch; serwin, Anarch RE; built by F-Droid; its code compiled by PRISM",
+  "world": "android",
+  "machine": {
+    "cpu": "686",
+    "mem": 128
+  },
+  "layers": [
+    {
+      "zip": "https://f-droid.org/repo/dev.serwin.AnarchRE_4.apk",
+      "into": "/",
+      "integrity": "sha256-Vf0+wa65U958kzqDWpbtQK2VeaZv9lugfwJ54oPLZc0=",
+      "skip": [
+        "lib/arm64-v8a/",
+        "lib/armeabi-v7a/",
+        "lib/x86_64/",
+        "lib/x86/"
+      ]
+    },
+    {
+      "prism": "vendor/prism/targets/anarch.json",
+      "to": "/lib/x86/libmain.so"
+    }
+  ],
+  "entry": {
+    "run": "/lib/x86/libmain.so"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "Android",
+    "SDL",
+    "PRISM"
+  ],
+  "licenseName": "CC0 1.0 (code and data; source: f-droid.org/packages/dev.serwin.AnarchRE)",
+  "notes": "F-Droid's APK of Anarch RE, its two x86 libraries (the game and SDL 3) replaced by the game compiled by PRISM from F-Droid's source archive, unmodified, over PRISM's SDL 3: no x86 code runs. SDL's own Java runs made JavaScript, as in android/anarch, and talks to PRISM's SDL. Play with the controls on the screen: hold the A button (or drag the pad) rather than click it. Nothing is kept between two visits yet.",
+  "thumb": "oasis/thumbs/android-anarch-prism.png"
+}

@@ -1,0 +1,36 @@
+{
+  "oasis": 1,
+  "title": "Anarch RE 4 (2025) — an Android game with no Android, its Java and its x86 code run in JavaScript",
+  "year": 2025,
+  "author": "Miloslav Číž (drummyfish), Anarch; serwin, Anarch RE; built by F-Droid",
+  "world": "android",
+  "machine": {
+    "cpu": "686",
+    "mem": 128
+  },
+  "layers": [
+    {
+      "zip": "https://f-droid.org/repo/dev.serwin.AnarchRE_4.apk",
+      "into": "/",
+      "integrity": "sha256-Vf0+wa65U958kzqDWpbtQK2VeaZv9lugfwJ54oPLZc0=",
+      "skip": [
+        "lib/arm64-v8a/",
+        "lib/armeabi-v7a/",
+        "lib/x86_64/"
+      ]
+    }
+  ],
+  "entry": {
+    "run": "/lib/x86/libmain.so"
+  },
+  "output": "window",
+  "sound": true,
+  "tags": [
+    "game",
+    "Android",
+    "SDL"
+  ],
+  "licenseName": "CC0 1.0 (code and data; source: f-droid.org/packages/dev.serwin.AnarchRE)",
+  "notes": "drummyfish's Anarch, a public-domain shooter in the style of the 1990s drawn entirely in software, as serwin's Android port Anarch RE and as F-Droid built it: the APK itself, with no Android under it. Its game library (x86) runs on MIRAGE; SDL 3's Java runs made JavaScript; the libSDL3.so it carries is replaced by PRISM's SDL 3 in JavaScript, and Android's classes and C library are JavaScript too. Play with the controls on the screen: hold the A button (or drag the pad) rather than click it, the game reads the buttons once a frame. Nothing is kept between two visits yet.",
+  "thumb": "oasis/thumbs/android-anarch.png"
+}

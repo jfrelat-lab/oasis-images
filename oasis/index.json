@@ -1,5 +1,36 @@
 [
   {
+    "name": "android/anarch:prism",
+    "title": "Anarch RE 4 (2025), compiled by PRISM from F-Droid's source",
+    "world": "android",
+    "year": 2025,
+    "author": "Miloslav Číž (drummyfish), Anarch; serwin, Anarch RE; built by F-Droid; its code compiled by PRISM",
+    "thumb": "oasis/thumbs/android-anarch-prism.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "Android",
+      "SDL",
+      "PRISM"
+    ],
+    "sound": true
+  },
+  {
+    "name": "android/anarch",
+    "title": "Anarch RE 4 (2025) — an Android game with no Android, its Java and its x86 code run in JavaScript",
+    "world": "android",
+    "year": 2025,
+    "author": "Miloslav Číž (drummyfish), Anarch; serwin, Anarch RE; built by F-Droid",
+    "thumb": "oasis/thumbs/android-anarch.png",
+    "output": "window",
+    "tags": [
+      "game",
+      "Android",
+      "SDL"
+    ],
+    "sound": true
+  },
+  {
     "name": "android/tuxrider:prism",
     "title": "Tux Rider 1.5.0 (2020), its native library compiled by PRISM from F-Droid's source",
     "world": "android",
